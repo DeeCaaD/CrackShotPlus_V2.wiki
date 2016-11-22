@@ -33,9 +33,9 @@ If node is asking boolean it is always necessary to put it's value to ```true```
 ```
     Shoot:
         Invisible_Projectiles: <Boolean>
-        Custom_Prepare_Shoot_Sound: <String>-<Integer>-<Integer>,<etc.>
-        Custom_Pre_Shoot_Sound: <String>-<Integer>-<Integer>,<etc.>
-        Custom_Shoot_Sound: <String>-<Integer>-<Integer>,<etc.>
+        Custom_Prepare_Shoot_Sound: <String>-<Double>-<Double>,<etc.>
+        Custom_Pre_Shoot_Sound: <String>-<Double>-<Double>,<etc.>
+        Custom_Shoot_Sound: <String>-<Double>-<Double>,<etc.>
         Trails:
             GUI:
                 Use_GUI_To_Select_Trails: <Boolean>
@@ -114,34 +114,36 @@ Example: ```Custom_Shoot_Sound: "shoot.ak-5-1"```
 
 ### Trails ###
 
-#### Use_GUI_To_Select_Trails ####
+ * Use_GUI_To_Select_Trails
 
-If ```true``` trail will be ```Default_Trail``` if not changed.  
-Note: Using this node players can change weapon's trail using GUI.
+  * If ```true``` trail will be ```Default_Trail``` if not changed.  
+  * Note: Using this node players can change weapon's trail using GUI.
 
-#### Default_Trail ####
+ * Default_Trail
 
-Determines weapon's default trail.  
-Note: Trail names are chosen inside trails folder.
+  * Determines weapon's default trail.  
+  * Note: Trail names are chosen inside trails folder.
 
-#### GUI_Name ####
+ * GUI_Name
 
-Determines trail GUI's name.  
-Note: Don't never use same GUI name in any node.  
-**TIP;** You can change GUI names without making actual seeable change by changing this ```GUI_Name: "&c- &7Trail Inv &c-"``` to ```GUI_Name: "&c&c- &7Trail Iv &c-"```
+  * Determines trail GUI's name.  
+  * Note: Don't never use same GUI name in any node.  
+  * **TIP;** You can change GUI names without making actual seeable change by changing this ```GUI_Name: "&c- &7Trail Inv &c-"``` to ```GUI_Name: "&c&c- &7Trail Iv &c-"```
 
-#### Trail ####
+ * Trail
 
-Determines weapon's trail(s).  
-Note: If you want to use multiple trails put ```,``` between them. For example ```Trail: "Trail1,Trail2,Trail3"```  
-Note: If ```Use_GUI_To_Select_Trails``` is ```true``` then trails listed in this node will be added into GUI to choosing.
+  * Determines weapon's trail(s).  
+  * Note: If you want to use multiple trails put ```,``` between them. For example ```Trail: "Trail1,Trail2,Trail3"```  
+  * Note: If ```Use_GUI_To_Select_Trails``` is ```true``` then trails listed in this node will be added into GUI to choosing.
+
+
 
 # *Scope* #
 ```
     Scope:
         Pumpkin_On_Zoom: <Boolean>
         Scope_Skin: <Boolean>
-        Custom_Scope_Sound: <String>-<Integer>-<Integer>,<etc.>
+        Custom_Scope_Sound: <String>-<Double>-<Double>,<etc.>
         Fog: <Boolean>
         Second_Zoom:
             Amount: <Integer>
@@ -189,15 +191,15 @@ Note: If ```Use_GUI_To_Select_Trails``` is ```true``` then trails listed in this
             Flicker: <Boolean>
         Custom_Sounds:
             Shooter_Location:
-                Headshot: <String>-<Integer>-<Integer>,<etc.>
-                Backstab: <String>-<Integer>-<Integer>,<etc.>
-                Critical_Hit: <String>-<Integer>-<Integer>,<etc.>
-                Hit: <String>-<Integer>-<Integer>,<etc.>
+                Headshot: <String>-<Double>-<Double>,<etc.>
+                Backstab: <String>-<Double>-<Double>,<etc.>
+                Critical_Hit: <String>-<Double>-<Double>,<etc.>
+                Hit: <String>-<Double>-<Double>,<etc.>
             Victim_Location:
-                Headshot: <String>-<Integer>-<Integer>,<etc.>
-                Backstab: <String>-<Integer>-<Integer>,<etc.>
-                Critical_Hit: <String>-<Integer>-<Integer>,<etc.>
-                Hit: <String>-<Integer>-<Integer>,<etc.>
+                Headshot: <String>-<Double>-<Double>,<etc.>
+                Backstab: <String>-<Double>-<Double>,<etc.>
+                Critical_Hit: <String>-<Double>-<Double>,<etc.>
+                Hit: <String>-<Double>-<Double>,<etc.>
         Damage_Increase_Based_On_Armor:
             Helmet:
                 LEATHER_HELMET: <Double>
@@ -248,9 +250,9 @@ Note: If ```Use_GUI_To_Select_Trails``` is ```true``` then trails listed in this
 # *Reload* #
 ```
     Reload:
-        Custom_Pre_Reload_Sound: <String>-<Integer>-<Integer>,<etc.>
-        Custom_Reload_Sound: <String>-<Integer>-<Integer>,<etc.>
-        Custom_Reload_Complete_Sound: <String>-<Integer>-<Integer>,<etc.>
+        Custom_Pre_Reload_Sound: <String>-<Double>-<Double>,<etc.>
+        Custom_Reload_Sound: <String>-<Double>-<Double>,<etc.>
+        Custom_Reload_Complete_Sound: <String>-<Double>-<Double>,<etc.>
         Reload_Skin: <Boolean>
         Visual_Reload:
             GUI:
@@ -263,7 +265,7 @@ Note: If ```Use_GUI_To_Select_Trails``` is ```true``` then trails listed in this
 # *Held* #
 ```
     Held:
-        Custom_Held_Sound: <String>-<Integer>-<Integer>,<etc.>
+        Custom_Held_Sound: <String>-<Double>-<Double>,<etc.>
         Weapon_Weight: <Double>
         Hide_Attributes: <Boolean>
         Update_Lore:
@@ -276,13 +278,13 @@ Note: If ```Use_GUI_To_Select_Trails``` is ```true``` then trails listed in this
     Explode:
         Custom_Sounds:
             Shooter_Location:
-                Airstrike: <String>-<Integer>-<Integer>,<etc.>
-                Split: <String>-<Integer>-<Integer>,<etc.>
-                Explode: <String>-<Integer>-<Integer>,<etc.>
+                Airstrike: <String>-<Double>-<Double>,<etc.>
+                Split: <String>-<Double>-<Double>,<etc.>
+                Explode: <String>-<Double>-<Double>,<etc.>
             Explode_Location:
-                Airstrike: <String>-<Integer>-<Integer>,<etc.>
-                Split: <String>-<Integer>-<Integer>,<etc.>
-                Explode: <String>-<Integer>-<Integer>,<etc.>
+                Airstrike: <String>-<Double>-<Double>,<etc.>
+                Split: <String>-<Double>-<Double>,<etc.>
+                Explode: <String>-<Double>-<Double>,<etc.>
 ```
 
 # *Kill* #
@@ -295,8 +297,8 @@ Note: If ```Use_GUI_To_Select_Trails``` is ```true``` then trails listed in this
             Title: <String>
             Subtitle: <String>
         Custom_Sounds:
-            Shooter_Location: <String>-<Integer>-<Integer>,<etc.>
-            Victim_Location: <String>-<Integer>-<Integer>,<etc.>
+            Shooter_Location: <String>-<Double>-<Double>,<etc.>
+            Victim_Location: <String>-<Double>-<Double>,<etc.>
 ```
 
 # *Skin* #
