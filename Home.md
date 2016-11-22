@@ -1,0 +1,1 @@
+## [The complete guide to CrackShotPlus V2](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus) ##
