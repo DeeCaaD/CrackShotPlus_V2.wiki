@@ -98,19 +98,16 @@ Note: Only works for projectiles such as ```arrow```, ```snowball```, ```egg```.
 
 Plays custom sound at player's location.  
 Note: ```<Sound>,<Volume>,<Pitch>```  
-Example: ```Custom_Prepare_Shoot_Sound: "prepare.shoot.ak-1-2"```
 
 #### Custom_Pre_Shoot_Sound ####
 
 Plays custom sound at player's location.  
 Note: ```<Sound>,<Volume>,<Pitch>```  
-Example: ```Custom_Pre_Shoot_Sound: "pre.shoot.ak-2-2"```
 
 #### Custom_Shoot_Sound ####
 
 Plays custom sound at player's location.  
 Note: ```<Sound>,<Volume>,<Pitch>```  
-Example: ```Custom_Shoot_Sound: "shoot.ak-5-1"```
 
 ### Trails ###
 
@@ -237,6 +234,35 @@ Example: ```Custom_Shoot_Sound: "shoot.ak-5-1"```
             Night_Vision: <Boolean>
 ```
 
+### Pumpkin_On_Zoom ###
+
+If ```true``` pumpkin will be placed on player's head on zoom.  
+Note: Used to make realistic scope using resource pack.
+
+### Scope_Skin ###
+
+If ```true``` weapon's skin will be changed on zoom.  
+Note: Durability is taken from skins folder from skin ```(WeaponTitle)_(Skin)_Scope```.  
+For example player zooms with weapon named ```Hunting``` which has skin ```Red``` then CSP takes new durability for weapon from skin ```Hunting_Red_Scope```.
+
+### Custom_Scope_Sound ###
+
+Plays custom sound at player's location.  
+Note: ```<Sound>,<Volume>,<Pitch>```  
+
+### Fog ###
+
+Makes fast fog for player on zoom to prevent player from instantly shooting targets far away.  
+
+### Second_Zoom ###
+
+ * Amount
+  * 1
+ * Fog
+  * 1
+ * Night_Vision
+  * 1
+
 # *Damage* #
 ```
     Damage:
@@ -313,6 +339,61 @@ Example: ```Custom_Shoot_Sound: "shoot.ak-5-1"```
                 DIAMOND_BOOTS: <Double>
 ```
 
+### Damage_Hologram_Format ###
+
+Choose format for damage hologram.  
+Note: ```#DAMAGE#``` is replaced to damage amount.
+
+### No_Knockback ###
+
+ * Affect_Players
+  * 1
+ * Affect_Mobs_And_Animals
+  * 1
+
+### Title_And_Subtitle ###
+
+ * Shooter
+  * Shows title and/or subtitle for shooter based on circumstance.
+  * Note:
+    * ```#DAMAGE#``` is replaced to damage amount.
+    * ```#SHOOTER#``` is replaced to shooter's name.
+    * ```#VICTIM#``` is replaced to victim's name.
+ * Victim
+  * Shows title and/or subtitle for victim based on circumstance.
+  * Note:
+    * ```#DAMAGE#``` is replaced to damage amount.
+    * ```#SHOOTER#``` is replaced to shooter's name.
+    * ```#VICTIM#``` is replaced to victim's name.
+
+### Spawn_Firework ###
+ * Shape
+  * 1
+ * Color
+  * 1
+ * Flicker
+  * 1
+
+### Custom_Sounds ###
+
+ * Shooter_Location
+  * Plays custom sound based on circumstance at shooter's location.
+  * Note: Note: ```<Sound>,<Volume>,<Pitch>```  
+ * Victim_Location
+  * Plays custom sound based on circumstance at victim's location.
+  * Note: Note: ```<Sound>,<Volume>,<Pitch>```  
+
+### Damage_Increase_Based_On_Armor ###
+
+ * Helmet
+  * Increases damage based on what helmet victim is wearing.
+ * Chestplate
+  * Increases damage based on what chestplate victim is wearing.
+ * Leggings
+  * Increases damage based on what leggings victim is wearing.
+ * Boots
+  * Increases damage based on what boots victim is wearing.
+
 # *Hit Block* #
 ```
     Hit_Block:
@@ -333,6 +414,32 @@ Example: ```Custom_Shoot_Sound: "shoot.ak-5-1"```
             Explosion:
                 Radius: <Integer>
 ```
+
+
+### Block_Crack_Animation ###
+
+ * Minium_Crack
+  * 1
+ * Maxium_Crack
+  * 1
+
+### Block_Transform ###
+ * Transform_To_Block
+  * 1
+ * Transform_From_Block_To_Block
+  * 1
+
+### Break_Blocks ###
+ * Blacklist
+  * 1
+ * Regen_Blocks_After_Milliseconds
+  * 1
+ * Blocks_List
+  * 1
+ * Explosion
+  * Radius
+    * 1
+
 # *Reload* #
 ```
     Reload:
@@ -348,6 +455,38 @@ Example: ```Custom_Shoot_Sound: "shoot.ak-5-1"```
             Visual_Reload: <String>
 ```
 
+### Custom_Pre_Reload_Sound ###
+
+Plays custom sound at player's location.  
+Note: ```<Sound>,<Volume>,<Pitch>```  
+
+### Custom_Reload_Sound ###
+
+Plays custom sound at player's location.  
+Note: ```<Sound>,<Volume>,<Pitch>```  
+
+### Custom_Reload_Complete_Sound ###
+
+Plays custom sound at player's location.  
+Note: ```<Sound>,<Volume>,<Pitch>```  
+
+### Reload_Skin ###
+
+If ```true``` weapon's skin will be changed on reload.  
+Note: Durability is taken from skins folder from skin ```(WeaponTitle)_(Skin)_Reload```.  
+For example player zooms with weapon named ```Hunting``` which has skin ```Blue``` then CSP takes new durability for weapon from skin ```Hunting_Blue_Reload```.
+
+### Visual_Reload ###
+ * GUI
+  * Use_GUI_To_Select_Visual_Reload
+    * 1
+  * Default_Visual_Reload
+    * 1
+  * GUI_Name
+    * 1
+ * Visual_Reload
+  * 1
+
 # *Held* #
 ```
     Held:
@@ -358,6 +497,35 @@ Example: ```Custom_Shoot_Sound: "shoot.ak-5-1"```
         - <String>
         - <etc.>
 ```
+
+### Custom_Held_Sound ###
+
+Plays custom sound at player's location.  
+Note: ```<Sound>,<Volume>,<Pitch>```  
+
+### Weapon_Weight ###
+
+Changes weapon's weight.  
+Note: Value between ```0.03``` and ```-0.03``` is recommended.
+
+### Hide_Attributes ###
+
+Determines if weapon's attributes such as ```unbreakable``` tag should be hidden.  
+
+### Update_Lore ###
+
+Determines new lore for weapon.  
+Note:  
+ * ```#ATTACHMENTS#``` is replaced to weapon's attachments.
+  * If no attachments then its replaced to ```No_Attachments_On_Lore_Update```'s string.
+ * ```#SKIN#``` is replaced to weapon's skin.
+  * If no skin then its replaced to ```No_Skin_On_Lore_Update```'s string.
+ * ```#VISUALRELOAD#``` is replaced to weapon's visual reload.
+  * If no visual reload then its replaced to ```No_Visual_Reload_On_Lore_Update```'s string.
+ * ```#TRAIL#``` is replaced to weapon's trail.
+  * If no trail then its replaced to ```No_Trail_On_Lore_Update```'s string.
+ * ```#STATTRAK#``` is replaced to weapon's stattrak points.
+  * If no StatTrak points then its replaced to ```No_StatTrak_On_Lore_Update```'s string.
 
 # *Explode* #
 ```
@@ -373,6 +541,29 @@ Example: ```Custom_Shoot_Sound: "shoot.ak-5-1"```
                 Explode: <String>-<Double>-<Double>,<etc.>
 ```
 
+### Custom_Sounds ###
+ * Shooter_Location
+  * Airstrike
+    * Plays custom sound at airstrike's location.  
+    * Note: ```<Sound>,<Volume>,<Pitch>```  
+  * Split
+    * Plays custom sound at split's location.  
+    * Note: ```<Sound>,<Volume>,<Pitch>```  
+  * Explode
+    * Plays custom sound at explosion's location.  
+    * Note: ```<Sound>,<Volume>,<Pitch>```  
+ * Explode_Location:
+  * Airstrike
+    * Plays custom sound at airstrike's location.  
+    * Note: ```<Sound>,<Volume>,<Pitch>```  
+  * Split
+    * Plays custom sound at split's location.  
+    * Note: ```<Sound>,<Volume>,<Pitch>```  
+  * Explode
+    * Plays custom sound at explosion's location.  
+    * Note: ```<Sound>,<Volume>,<Pitch>```  
+
+
 # *Kill* #
 ```
     Kill:
@@ -386,6 +577,35 @@ Example: ```Custom_Shoot_Sound: "shoot.ak-5-1"```
             Shooter_Location: <String>-<Double>-<Double>,<etc.>
             Victim_Location: <String>-<Double>-<Double>,<etc.>
 ```
+
+### StatTrak ###
+
+ * Only_Player_Kill
+  * If ```true``` then only player kills will be counted to weapon's StatTrak stats.
+			
+### Title_And_Subtitle ###
+
+ * Only_Player_Kill
+  * If ```true``` then title and/or subtitle will only be showen if killed is player.
+ * Title
+  * Determines the title on kill.
+  * Note:
+    * ```#KILLED#``` is replaced to victim's name.
+    * ```#KILLER#``` is replaced to killer's name.
+ * Subtitle
+  * Determines the subtitle on kill.
+  * Note:
+    * ```#KILLED#``` is replaced to victim's name.
+    * ```#KILLER#``` is replaced to killer's name.
+			
+### Custom_Sounds ###
+
+ * Shooter_Location
+  * Plays custom sound at shooter's location.  
+  * Note: ```<Sound>,<Volume>,<Pitch>```  
+ * Victim_Location
+  * Plays custom sound at victim's location.  
+  * Note: ```<Sound>,<Volume>,<Pitch>```  
 
 # *Skin* #
 ```
