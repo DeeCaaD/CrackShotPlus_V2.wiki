@@ -115,28 +115,114 @@ Example: ```Custom_Shoot_Sound: "shoot.ak-5-1"```
 ### Trails ###
 
  * Use_GUI_To_Select_Trails
-
   * If ```true``` trail will be ```Default_Trail``` if not changed.  
   * Note: Using this node players can change weapon's trail using GUI.
 
  * Default_Trail
-
   * Determines weapon's default trail.  
   * Note: Trail names are chosen inside trails folder.
 
  * GUI_Name
-
   * Determines trail GUI's name.  
   * Note: Don't never use same GUI name in any node.  
   * **TIP;** You can change GUI names without making actual seeable change by changing this ```GUI_Name: "&c- &7Trail Inv &c-"``` to ```GUI_Name: "&c&c- &7Trail Iv &c-"```
 
  * Trail
-
   * Determines weapon's trail(s).  
   * Note: If you want to use multiple trails put ```,``` between them. For example ```Trail: "Trail1,Trail2,Trail3"```  
   * Note: If ```Use_GUI_To_Select_Trails``` is ```true``` then trails listed in this node will be added into GUI to choosing.
 
+### Projectile_Control ###
 
+ * Velocity_Update_Interval  
+  * Determines when projectile's velocity should be updated to right direction.
+
+ * Control_Access_After  
+  * Determines the time after shot player gets control to projectile.
+
+ * Lose_Control_Distance  
+  * Determines how far projectile can travel before player loses control projectile.
+
+ * Lose_Control_Time  
+  * Determines time after players loses control to projectile.
+
+ * Lost_Control_Message  
+  * Message player gets when he loses control to projectile.
+
+### Homing_Projectiles ###
+
+ * Radius_To_Nearest_Entity
+  * 1
+ * Crosshair_To_Lock
+  * 1
+ * Message_To_Shooter
+  * 1
+ * Message_To_Victim
+  * 1
+
+### Bouncing_Projectiles ###
+
+ * Decrese_Velocity_Per_Bounce
+  * 1
+ * Minium_Velocity
+  * 1
+ * Bounce_Amount
+  * 1
+
+### Increasing_Fire_Rate ###
+
+ * Starting_Rate
+  * 1
+ * Add_Rate_Per_Shot
+  * 1
+ * Maxium_Rate_For_Shot
+  * 1
+ * Decrease_Back_to_Starting_Rate
+  * Minium_Milliseconds
+    * 1
+  * Minium_Milliseconds
+    * 1
+
+### Custom_Bullet_Spread ###
+
+ * Maxium_Y_Spread_Lower
+  * 1
+ * Maxium_Y_Spread_Higher
+  * 1
+ * Minium_Starting_Y_Spread
+  * 1
+ * Maxium_Starting_Y_Spread
+  * 1
+ * Decrease_Spread_Back_to_Normal
+  * Minium_Milliseconds
+    * 1
+  * Maxium_Milliseconds
+    * 1
+ * While_Zooming
+  * ZX_Spread
+    * 1
+  * Increase_Y_Spread_Per_Shot
+    * 1
+ * While_Sneaking
+  * ZX_Spread
+    * 1
+  * Increase_Y_Spread_Per_Shot
+    * 1
+ * While_Standing_Or_Walking
+  * ZX_Spread
+    * 1
+  * Increase_Y_Spread_Per_Shot
+    * 1
+ * While_Sprinting
+  * ZX_Spread
+    * 1
+  * Increase_Y_Spread_Per_Shot
+    * 1
+ * While_Not_Touching_Ground
+  * ZX_Spread
+    * 1
+  * Increase_Y_Spread_Per_Shot
+    * 1
 
 # *Scope* #
 ```
