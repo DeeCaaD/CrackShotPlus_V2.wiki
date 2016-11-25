@@ -130,7 +130,7 @@ Note: ```<Sound>,<Volume>,<Pitch>```
   * Note: If you want to use multiple trails put ```,``` between them. For example ```Trail: "Trail1,Trail2,Trail3"```  
   * Note: If ```Use_GUI_To_Select_Trails``` is ```true``` then trails listed in this node will be added into GUI to choosing.
 
-##### Trails Folder #####
+#### Trails Folder ####
 
 ```
 ProjectileTrail:
@@ -733,7 +733,7 @@ For example player zooms with weapon named ```Hunting``` which has skin ```Blue`
   * Determines weapon's visual reload(s).  
   * Note: If ```Use_GUI_To_Select_Visual_Reload``` is ```true``` then visual reloads listed in this node will be added into GUI to choosing.
 
-##### Visual Reload Folder #####
+#### Visual Reload Folder ####
 
 ```
 VisualReload:
@@ -941,7 +941,7 @@ Determines the skins which can be added for weapon.
 Note: For multiple skins put ```,``` between them. For example ```Skins: "Skin1,Skin2,Skin3"```  
 Note: Skin names are decided inside skins folder.  
 
-##### Skin Folder #####
+#### Skin Folder ####
 
 ```
 Skins:
@@ -1061,7 +1061,7 @@ Note: Attachment names are decided inside attachments folder.
 
 Determines the maxium amount of attachments which can be added for this gun.
 
-##### Attachments Folder #####
+#### Attachments Folder ####
 
 ```
 Attachment:
