@@ -149,77 +149,99 @@ Note: ```<Sound>,<Volume>,<Pitch>```
 ### Homing_Projectiles ###
 
  * Radius_To_Nearest_Entity
-  * 1
+  * If victim is further than this radius player's homing projectiles can't try to target victim.
  * Crosshair_To_Lock
-  * 1
+  * If ```true``` then only victims in player's crosshair can get locked to homing projectile's target.
  * Message_To_Shooter
-  * 1
+  * Determines the message sent for shooter when homing projectiles finds target.
+  * Note:
+    * ```#SHOOTER#``` is replaced to shooter's name.
+    * ```#VICTIM#``` is replaced to victim's name.
  * Message_To_Victim
-  * 1
+  * Determines the message sent for victim when homing projectiles lock to him.
+  * Note:
+    * ```#SHOOTER#``` is replaced to shooter's name.
+    * ```#VICTIM#``` is replaced to victim's name.
 
 ### Bouncing_Projectiles ###
 
  * Decrese_Velocity_Per_Bounce
-  * 1
+  * Determines how much projectile's speed is decreased per bounce.
+  * ```0.6``` is recommended. If this value is higher than ```1.0``` then projectile's speed will be increased.
  * Minium_Velocity
-  * 1
+  * Determines minium speed for projectile on bounce to keep bouncing.
+  * ```0.6``` is recommended for this also.
  * Bounce_Amount
-  * 1
+  * Determines maxium amount of bounces for projectile.
 
 ### Increasing_Fire_Rate ###
 
  * Starting_Rate
-  * 1
+  * Determines starting fire rate
+  * Note: Value needs to be between ```1``` and ```16```.
  * Add_Rate_Per_Shot
-  * 1
+  * Determines how much fire rate is added per shot.
+  * Note: Value needs to be between ```1``` and ```16```.
  * Maxium_Rate_For_Shot
-  * 1
+  * Determines maxium fire rate for weapon.
+  * Note: Value needs to be between ```1``` and ```16```.
  * Decrease_Back_to_Starting_Rate
   * Minium_Milliseconds
-    * 1
-  * Minium_Milliseconds
-    * 1
+    * Determines minium time in milliseconds after weapon's fire rate is decreased back to ```Starting_Rate```.
+    * Note: ```1000``` = 1 second.
+  * Maxium_Milliseconds
+    * Determines maxium time in milliseconds after weapon's fire rate is decreased back to ```Starting_Rate```.
+    * Note: ```1000``` = 1 second.
 
 ### Custom_Bullet_Spread ###
 
+Example taken from AK-47. This example is good for automatic weapons.
+```
+Maxium_Y_Spread_Lower: 0.4
+Maxium_Y_Spread_Higher: 0.5
+Minium_Starting_Y_Spread: 0.001
+Maxium_Starting_Y_Spread: 0.003
+Decrease_Spread_Back_to_Normal:
+    Minium_Milliseconds: 1200
+    Maxium_Milliseconds: 1800
+While_Zooming:
+    ZX_Spread: 0.02
+    Increase_Y_Spread_Per_Shot: 0.004
+While_Sneaking:
+    ZX_Spread: 0.04
+    Increase_Y_Spread_Per_Shot: 0.006
+While_Standing_Or_Walking:
+    ZX_Spread: 0.06
+    Increase_Y_Spread_Per_Shot: 0.008
+While_Sprinting:
+    ZX_Spread: 0.08
+    Increase_Y_Spread_Per_Shot: 0.01
+While_Not_Touching_Ground:
+    ZX_Spread: 0.1
+    Increase_Y_Spread_Per_Shot: 0.012
+```
+
  * Maxium_Y_Spread_Lower
-  * 1
+  * Determines maxium amount of Y spread for lower value.
+  * Note: This needs to be lower than ```Maxium_Y_Spread_Higher```.
  * Maxium_Y_Spread_Higher
-  * 1
+  * Determines maxium amount of Y spread for higher value.
+  * Note: This needs to be higher than ```Maxium_Y_Spread_Lower```.
  * Minium_Starting_Y_Spread
-  * 1
+  * Determines minium amount for Y starting spread.
  * Maxium_Starting_Y_Spread
-  * 1
+  * Determines maxium amount for Y starting spread.
  * Decrease_Spread_Back_to_Normal
   * Minium_Milliseconds
-    * 1
+    * Determines minium time in milliseconds after weapon's spread is decreased back to ```Minium_Starting_Y_Spread``` and ```Maxium_Starting_Y_Spread```.
+    * Note: ```1000``` = 1 second.
   * Maxium_Milliseconds
-    * 1
- * While_Zooming
-  * ZX_Spread
-    * 1
-  * Increase_Y_Spread_Per_Shot
-    * 1
- * While_Sneaking
-  * ZX_Spread
-    * 1
-  * Increase_Y_Spread_Per_Shot
-    * 1
- * While_Standing_Or_Walking
-  * ZX_Spread
-    * 1
-  * Increase_Y_Spread_Per_Shot
-    * 1
- * While_Sprinting
-  * ZX_Spread
-    * 1
-  * Increase_Y_Spread_Per_Shot
-    * 1
- * While_Not_Touching_Ground
-  * ZX_Spread
-    * 1
-  * Increase_Y_Spread_Per_Shot
-    * 1
+    * Determines maxium time in milliseconds after weapon's spread is decreased back to ```Minium_Starting_Y_Spread``` and ```Maxium_Starting_Y_Spread```.
+    * Note: ```1000``` = 1 second.
+ * ZX_Spread
+  * Determines width spread per circumstance.
+ * Increase_Y_Spread_Per_Shot
+  * Determines height spread increase per circumstance.
 
 # *Scope* #
 ```
@@ -256,12 +278,15 @@ Makes fast fog for player on zoom to prevent player from instantly shooting targ
 
 ### Second_Zoom ###
 
+Actication by rezooming while zoom is activated.
+
  * Amount
-  * 1
+  * Determines second zoom amount.
+  * Note: This should be higher than in CrackShot configurations.
  * Fog
-  * 1
+  * Makes fast fog for player on zoom to prevent player from instantly shooting targets far away.
  * Night_Vision
-  * 1
+  * If ```true``` gives player night vision while second zooming
 
 # *Damage* #
 ```
@@ -347,9 +372,10 @@ Note: ```#DAMAGE#``` is replaced to damage amount.
 ### No_Knockback ###
 
  * Affect_Players
-  * 1
+  * If ```true``` then players wont get knocked from this weapon.
  * Affect_Mobs_And_Animals
-  * 1
+  * If ```true``` then mobs or animals wont get knocked from this weapon.
+  * Note: This node doesn't work perfectly for mobs and animals. It works perfectly only for players.
 
 ### Title_And_Subtitle ###
 
@@ -367,12 +393,16 @@ Note: ```#DAMAGE#``` is replaced to damage amount.
     * ```#VICTIM#``` is replaced to victim's name.
 
 ### Spawn_Firework ###
+
  * Shape
-  * 1
+  * Determines the shape of firework.
+  * Note: Valid shapes are ```BALL```, ```BALL_LARGE```, ```BURST```, ```CREEPER``` and ```STAR```
  * Color
-  * 1
+  * Determines firework's color from RGB
+  * Note: ```R-G-B```, every value needs to be between ```0``` and ```255```.
+  * [You can use this to find right colors](http://www.colorschemer.com/online.html)
  * Flicker
-  * 1
+  * If ```true``` then firework's flicker will be enabled.
 
 ### Custom_Sounds ###
 
@@ -419,26 +449,36 @@ Note: ```#DAMAGE#``` is replaced to damage amount.
 ### Block_Crack_Animation ###
 
  * Minium_Crack
-  * 1
+  * Determines minium crack amount for blocks from this weapon.
+  * Note: Value needs to be between ```1``` and ```9```.
  * Maxium_Crack
-  * 1
+  * Determines maxium crack amount for blocks from this weapon.
+  * Note: Value needs to be between ```1``` and ```9```.
 
 ### Block_Transform ###
+
  * Transform_To_Block
-  * 1
+  * If this node exists then every block which get hit by this weapon's are changed to chosen block.
+  * Note: This node supports terrain protection plugins like ```WorldGuard```.
  * Transform_From_Block_To_Block
-  * 1
+  * Determines which blocks will be changed from block X to block X.
+  * Note: ``` -> ``` is needed in this node to split blocks.
+  * Note: This node supports terrain protection plugins like ```WorldGuard```.
 
 ### Break_Blocks ###
+
  * Blacklist
-  * 1
+  * If ```false``` then blocks listed in ```Blocks_List``` can only be breaked.
+  * Note: This node doesn't support explosions. If using ```Break_Blocks``` with explosions then always only blocks listed in ```Blocks_List``` can be breaked.
  * Regen_Blocks_After_Milliseconds
-  * 1
+  * Determines time in milliseconds after blocks should be regenerated.
+  * Note: From ```config.yml``` can be chosen how usually breaked blocks are checked using node ```Break_Blocks_Update_Interval```.
+  * Note: ```1000``` = 1 second.
  * Blocks_List
-  * 1
+  * Determines blocks which can't be breaked or can be breaked.
  * Explosion
   * Radius
-    * 1
+    * Determines explosion's radius.
 
 # *Reload* #
 ```
@@ -477,6 +517,7 @@ Note: Durability is taken from skins folder from skin ```(WeaponTitle)_(Skin)_Re
 For example player zooms with weapon named ```Hunting``` which has skin ```Blue``` then CSP takes new durability for weapon from skin ```Hunting_Blue_Reload```.
 
 ### Visual_Reload ###
+
  * GUI
   * Use_GUI_To_Select_Visual_Reload
     * 1
@@ -615,6 +656,18 @@ Note:
         Skins: <String>,<etc.>
 ```
 
+### GUI_Name ###
+
+1
+
+### Default_Skin ###
+
+1
+
+### Skins ###
+
+1
+
 # *Attachment* #
 ```
     Attachment:
@@ -625,3 +678,27 @@ Note:
         Attachments: <String>,<etc.>
         Maxium_Amount_Of_Attachments: <Integer>
 ```
+
+### Disable_Using_CS_Attachment_Without_CSP_Attachment ###
+
+1
+
+### Unable_To_Change_To_CS_Attachment_Message ###
+
+1
+
+### Add_Attachment_GUI_Name ###
+
+1
+
+### Detach_Attachment_GUI_Name ###
+
+1
+
+### Attachments ###
+
+1
+
+### Maxium_Amount_Of_Attachments ###
+
+1
