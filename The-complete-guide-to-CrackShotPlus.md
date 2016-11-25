@@ -121,8 +121,8 @@ Note: ```<Sound>,<Volume>,<Pitch>```
 
  * GUI_Name
   * Determines trail GUI's name.  
-  * Note: Don't never use same GUI name in any node.  
-  * **TIP;** You can change GUI names without making actual seeable change by changing this ```GUI_Name: "&c- &7Trail Inv &c-"``` to ```GUI_Name: "&c&c- &7Trail Iv &c-"```
+  * Note: Don't never use same GUI name in any node expect in same.  
+  * **TIP;** You can change GUI names without making actual seeable change by changing this ```GUI_Name: "&c- &7Trail &c-"``` to ```GUI_Name: "&c&c- &7Trail &c-"```
 
  * Trail
   * Determines weapon's trail(s).  
@@ -616,15 +616,22 @@ For example player zooms with weapon named ```Hunting``` which has skin ```Blue`
 
 ### Visual_Reload ###
 
- * GUI
-  * Use_GUI_To_Select_Visual_Reload
-    * 1
-  * Default_Visual_Reload
-    * 1
-  * GUI_Name
-    * 1
+ * Use_GUI_To_Select_Visual_Reload
+  * If ```true``` visual reload will be ```Default_Visual_Reload``` if not changed.  
+  * Note: Using this node players can change weapon's visual reload using GUI.
+
+ * Default_Visual_Reload
+  * Determines weapon's default visual reload.  
+  * Note: Visual Reload names are chosen inside visualreload folder.
+
+ * GUI_Name
+  * Determines visual reload GUI's name.  
+  * Note: Don't never use same GUI name in any node expect in same.  
+  * **TIP;** You can change GUI names without making actual seeable change by changing this ```GUI_Name: "&c- &7Visual Reload &c-"``` to ```GUI_Name: "&c&c- &7Visual Reload &c-"```
+
  * Visual_Reload
-  * 1
+  * Determines weapon's visual reload(s).  
+  * Note: If ```Use_GUI_To_Select_Visual_Reload``` is ```true``` then visual reloads listed in this node will be added into GUI to choosing.
 
 # *Held* #
 ```
@@ -759,15 +766,23 @@ Note:
 
 ### GUI_Name ###
 
-1
+Determines skin GUI's name.  
+Note: Don't never use same GUI name in any node expect in same.  
+**TIP;** You can change GUI names without making actual seeable change by changing this ```GUI_Name: "&c- &7Skin Inv &c-"``` to ```GUI_Name: "&c&c- &7Skin &c-"```
 
 ### Default_Skin ###
 
-1
+Determines weapon's default skin.  
+Note: Durability is taken from skins folder from skin ```(WeaponTitle)_(Skin)```.  
+
+Example ```Default_Skin``` is ```"NoSkin"``` and weapon's name is ```AK-47``` and weapon doesn't have skins added then CSP takes new durability for weapon from skin ```AK-47_NoSkin```.
+For example player zooms with weapon named ```Hunting``` which has skin ```Red``` then CSP takes new durability for weapon from skin ```Hunting_Red_Scope```.
 
 ### Skins ###
 
-1
+Determines the skins which can be added for weapon.  
+Note: For multiple skins put ```,``` between them. For example ```Skins: "Skin1,Skin2,Skin3"```  
+Note: Skin names are decided inside skins folder.  
 
 # *Attachment* #
 ```
@@ -782,24 +797,55 @@ Note:
 
 ### Disable_Using_CS_Attachment_Without_CSP_Attachment ###
 
-1
+If ```true``` then weapon needs attachment which attachment type is ```Attachment_Type: "ATTACHMENT_TOGGLE"``` in order to change to the attachment.  
+
+Example weapon which has this kind of configuration for attachments.  
+```
+Attachment:
+    Disable_Using_CS_Attachment_Without_CSP_Attachment: true
+    Unable_To_Change_To_CS_Attachment_Message: "&7You have to add grenade launcher attachment&c!"
+    Add_Attachment_GUI_Name: "&c- &7Add Attachment &c-"
+    Detach_Attachment_GUI_Name: "&c- &7Detach Attachment &c-"
+    Attachments: "Grenade_Launcher"
+```
+
+While ```Grenade_Launcher``` attachment looks like this:  
+```
+Grenade_Launcher:
+    Attachment_Type: "ATTACHMENT_TOGGLE"
+    Item:
+        Item_Type: "359"
+        Item_Name: "&cGrenade Launcher"
+        Item_Lore:
+        - "&7Stats&c:"
+        - "&c- &7Access to grenade launcher &c- &7TRUE"
+```
+
+Then player needs to add Grenade_Launcher attachment for weapon to change to the actual CrackShot attachment.  
 
 ### Unable_To_Change_To_CS_Attachment_Message ###
 
-1
+Player gets this message when trying to change to CrackShot attachment while weapon doesn't have any attachment which ```Attachment_Type``` is ```ATTACHMENT_TOGGLE```.  
+```Disable_Using_CS_Attachment_Without_CSP_Attachment``` must be enabled for this.  
 
 ### Add_Attachment_GUI_Name ###
 
-1
+Determines attachment add GUI's name.  
+Note: Don't never use same GUI name in any node expect in same.  
+**TIP;** You can change GUI names without making actual seeable change by changing this ```Add_Attachment_GUI_Name: "&c- &7Add Attachment &c-"``` to ```Add_Attachment_GUI_Name: "&c&c- &7Add Attachment &c-"```
 
 ### Detach_Attachment_GUI_Name ###
 
-1
+Determines attachment detach GUI's name.  
+Note: Don't never use same GUI name in any node expect in same.  
+**TIP;** You can change GUI names without making actual seeable change by changing this ```Detach_Attachment_GUI_Name: "&c- &7Detach Attachment &c-"``` to ```Detach_Attachment_GUI_Name: "&c&c- &7Detach Attachment &c-"```
 
 ### Attachments ###
 
-1
+Determines the attachments which can be added for weapon.  
+Note: If you want to let players use multiple attachments put ```,``` between them. For example ```Attachments: "Attachment1,Attachment2,Attachment3"```  
+Note: Attachment names are decided inside attachments folder.  
 
 ### Maxium_Amount_Of_Attachments ###
 
-1
+Determines the maxium amount of attachments which can be added for this gun.
