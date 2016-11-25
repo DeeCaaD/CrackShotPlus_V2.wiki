@@ -60,6 +60,7 @@ If node is asking boolean it is always necessary to put it's value to ```true```
         Increasing_Fire_Rate:
             Starting_Rate: <Integer>
             Add_Rate_Per_Shot: <Integer>
+            Minium_Rate_For_Shot: <Integer>
             Maxium_Rate_For_Shot: <Integer>
             Decrease_Back_to_Starting_Rate:
                 Minium_Milliseconds: <Integer>
@@ -128,6 +129,101 @@ Note: ```<Sound>,<Volume>,<Pitch>```
   * Determines weapon's trail(s).  
   * Note: If you want to use multiple trails put ```,``` between them. For example ```Trail: "Trail1,Trail2,Trail3"```  
   * Note: If ```Use_GUI_To_Select_Trails``` is ```true``` then trails listed in this node will be added into GUI to choosing.
+
+##### Trails Folder #####
+
+```
+ProjectileTrail:
+    Trail: <String>
+    Trail_Color: <Integer>-<Integer>-<Integer>
+    Trail_Settings:
+        Speed: <Double>
+        Particle_Count: <Integer>
+    Item:
+        Item_Type: <Integer>:<Byte>
+        Item_Name: <String>
+        Item_Lore:
+        - <String>
+        - <etc.>
+        Item_Durability: <Integer>
+```
+
+This were an example of things which weapon which is using projectiles can have for trails.  
+Only ```Trail``` is necessary for projectile trail to work others are just extra.  
+Item is only used and necessary if you are using Trail GUI.
+
+Examples:
+
+```
+PiercedSmoke:
+    Trail: "LARGE_SMOKE"
+    Trail_Settings:
+        Speed: 0.15
+        Particle_Count: 3
+```
+
+```
+Rainbow:
+    Trail: "COLOURED_DUST"
+    Trail_Color: "300-500-400"
+```
+
+```
+Flame:
+    Trail: "FLAME"
+```
+
+```
+EnergyTrail:
+    Trail: <String>
+    Trail_Radius: <Integer>
+    Trail_Go_Through: <String>
+    Space_Between_Trails: <Double>
+    Trail_Color: <Integer>-<Integer>-<Integer>
+    Trail_Settings:
+        Speed: <Double>
+        Particle_Count: <Integer>
+    Item:
+        Item_Type: <Integer>:<Byte>
+        Item_Name: <String>
+        Item_Lore:
+        - <String>
+        - <etc.>
+        Item_Durability: <Integer>
+```
+
+This were an example of things which weapon which is using energy can have for trails.  
+Only ```Trail``` and ```Trail_Radius``` is necessary for energy trail to work others are just extra.  
+Item is only used and necessary if you are using Trail GUI.
+
+Examples:
+
+```
+PiercedMagic:
+    Trail: "WITCH_MAGIC"
+    Trail_Radius: 29
+    Trail_Go_Through: "entities"
+    Space_Between_Trails: 1.5
+    Trail_Settings:
+        Speed: 0.1
+        Particle_Count: 3
+
+```
+
+```
+StraightRainbow:
+    Trail: "COLOURED_DUST"
+    Trail_Radius: 30
+    Trail_Go_Through: "entities"
+    Space_Between_Trails: 0.5
+    Trail_Color: "300-500-400"
+```
+
+```
+Crit:
+    Trail: "CRIT"
+    Trail_Radius: 30
+```
 
 ### Projectile_Control ###
 
@@ -204,6 +300,7 @@ Example taken from ```Gauss``` weapon.
 ```
 Starting_Rate: 1
 Add_Rate_Per_Shot: 1
+Minium_Rate_For_Shot: 1
 Maxium_Rate_For_Shot: 3
 Decrease_Back_to_Starting_Rate:
     Minium_Milliseconds: 700
@@ -215,6 +312,9 @@ Decrease_Back_to_Starting_Rate:
   * Note: Value needs to be between ```1``` and ```16```.
  * Add_Rate_Per_Shot
   * Determines how much fire rate is added per shot.
+  * Note: Use negative negative values to decrease fire rate per shot.
+ * Minium_Rate_For_Shot
+  * Determines minium fire rate for weapon.
   * Note: Value needs to be between ```1``` and ```16```.
  * Maxium_Rate_For_Shot
   * Determines maxium fire rate for weapon.
@@ -633,6 +733,63 @@ For example player zooms with weapon named ```Hunting``` which has skin ```Blue`
   * Determines weapon's visual reload(s).  
   * Note: If ```Use_GUI_To_Select_Visual_Reload``` is ```true``` then visual reloads listed in this node will be added into GUI to choosing.
 
+##### Visual Reload Folder #####
+
+```
+VisualReload:
+    Left_Color: <String>
+    Right_Color: <String>
+    Symbol: <String>
+    Symbol_Amount: <Integer>
+    Reload_Message:
+        Action_Bar: <String>
+        Title: <String>
+        Subtitle: <String>
+    Reload_Complete_Message:
+        Action_Bar: <String>
+        Title: <String>
+        Subtitle: <String>
+    Item:
+        Item_Type: <ID>:<BYTE>
+        Item_Name: <String>
+        Item_Lore:
+        - <String>
+        - <etc.>
+        Item_Durability: <Integer>
+```
+
+This were an example of things which weapon can have using visual reload.  
+```Left_Color```, ```Right_Color```, ```Symbol```, ```Symbol_Amount``` and one of these ```Action_Bar```, ```Title``` and ```Subtitle``` is necessary under ```Reload_Message``` and ```Reload_Complete_Message```.  
+
+Note these in ```Reload_Message```(s):  
+ * ```#WEAPON#``` is replaced to weapon's name.
+ * ```#BAR#``` is replaced to your chosen ```Symbol```, ```Symbol_Amount```, etc.
+ * ```#TIME#``` is replaced to time left in reloading.
+
+Note this in ```Reload_Complete_Message```:
+ * ```#WEAPON#``` is replaced to weapon's name.
+
+Example:
+```
+Gray_Reload:
+    Left_Color: "&7"
+    Right_Color: "&c"
+    Symbol: "░"
+    Symbol_Amount: 7
+    Reload_Message:
+        Action_Bar: "&7Reloading... #BAR# &7#TIME#s"
+    Reload_Complete_Message:
+        Action_Bar: "&7Reload completed&c!"
+    Item:
+        Item_Type: "359"
+        Item_Name: "&7Rel&coad"
+        Item_Lore:
+        - "&7Stats&c:"
+        - "&c- &7Reload colors &c- &7this &7and &cthis"
+```
+
+Item is only used and necessary if you are using Visual Reload GUI.
+
 # *Held* #
 ```
     Held:
@@ -784,6 +941,60 @@ Determines the skins which can be added for weapon.
 Note: For multiple skins put ```,``` between them. For example ```Skins: "Skin1,Skin2,Skin3"```  
 Note: Skin names are decided inside skins folder.  
 
+##### Skin Folder #####
+
+```
+Skins:
+    Durability: <Integer>
+    Item:
+        Item_Type: <Integer>:<Byte>
+        Item_Name: <String>
+        Item_Lore:
+        - <String>
+        - <etc.>
+        Item_Durability: <Integer>
+```
+
+This were an example of things which weapon can have using skins.  
+Note: ```Durability``` determines weapon's durability while using skin.  
+Item is always necessary for skins. However ```Default_Skin```(s) doesn't need to have chosen Item. Only actual skins.  
+
+Examples:
+```
+AK-47_NoSkin:
+    Durability: 15
+```
+
+```
+AK-47_Blue:
+    Durability: 16
+    Item:
+        Item_Type: "359"
+        Item_Name: "&3Blue skin"
+        Item_Lore:
+        - "&7Change your weapon skin to &3Blue&7!"
+```
+
+```
+AK-47_Pink:
+    Durability: 17
+    Item:
+        Item_Type: "359"
+        Item_Name: "&dPink skin"
+        Item_Lore:
+        - "&7Change your weapon skin to &dPink&7!"
+```
+
+```
+AK-47_Red:
+    Durability: 18
+    Item:
+        Item_Type: "359"
+        Item_Name: "&4Red skin"
+        Item_Lore:
+        - "&7Change your weapon skin to &4Red&7!"
+```
+
 # *Attachment* #
 ```
     Attachment:
@@ -849,3 +1060,195 @@ Note: Attachment names are decided inside attachments folder.
 ### Maxium_Amount_Of_Attachments ###
 
 Determines the maxium amount of attachments which can be added for this gun.
+
+##### Attachments Folder #####
+
+```
+Attachment:
+    Attachment_Type: "PROJECTILE_CONTROL"
+    Attachments_Which_Denies: <String>,<etc.>
+    Velocity_Update_Interval: <Integer>
+    Control_Access_After: <Integer>
+    Lose_Control_Distance: <Integer>
+    Lose_Control_Time: <Integer>
+    Lost_Control_Message: <String>
+    Item:
+        Item_Type: <Integer>:<Byte>
+        Item_Name: <String>
+        Item_Lore:
+        - <String>
+        - <etc.>
+        Item_Durability: <Integer>
+```
+
+```
+Attachment:
+    Attachment_Type: "HOMING_PROJECTILES"
+    Attachments_Which_Denies: <String>,<etc.>
+    Radius_To_Nearest_Entity: <Integer>
+    Crosshair_To_Lock: <Boolean>
+    Message_To_Shooter: <String>
+    Message_To_Victim: <String>
+    Item:
+        Item_Type: <Integer>:<Byte>
+        Item_Name: <String>
+        Item_Lore:
+        - <String>
+        - <etc.>
+        Item_Durability: <Integer>
+```
+
+```
+Attachment:
+    Attachment_Type: "BOUNCING_PROJECTILES"
+    Attachments_Which_Denies: <String>,<etc.>
+    Decrese_Velocity_Per_Bounce: <Double>
+    Minium_Velocity: <Double>
+    Bounce_Amount: <Integer>
+    Item:
+        Item_Type: <Integer>:<Byte>
+        Item_Name: <String>
+        Item_Lore:
+        - <String>
+        - <etc.>
+        Item_Durability: <Integer>
+```
+
+```
+Attachment:
+    Attachment_Type: "STATTRAK"
+    Attachments_Which_Denies: <String>,<etc.>
+    Only_Player_Kill: <Boolean>
+    Item:
+        Item_Type: <Integer>:<Byte>
+        Item_Name: <String>
+        Item_Lore:
+        - <String>
+        - <etc.>
+        Item_Durability: <Integer>
+```
+
+```
+Attachment:
+    Attachment_Type: "EXTENDED_CLIP"
+    Attachments_Which_Denies: <String>,<etc.>
+    Increase_Capacity_Per_Clip: <Integer>
+    Item:
+        Item_Type: <Integer>:<Byte>
+        Item_Name: <String>
+        Item_Lore:
+        - <String>
+        - <etc.>
+        Item_Durability: <Integer>
+```
+
+```
+Attachment:
+    Attachment_Type: "WEIGHT"
+    Attachments_Which_Denies: <String>,<etc.>
+    Decrease_Weapon_Weight: <Double>
+    Item:
+        Item_Type: <Integer>:<Byte>
+        Item_Name: <String>
+        Item_Lore:
+        - <String>
+        - <etc.>
+        Item_Durability: <Integer>
+```
+
+```
+Attachment:
+    Attachment_Type: "HEADSHOT"
+    Attachments_Which_Denies: <String>,<etc.>
+    Increase_Damage: <Double>
+    Item:
+        Item_Type: <Integer>:<Byte>
+        Item_Name: <String>
+        Item_Lore:
+        - <String>
+        - <etc.>
+        Item_Durability: <Integer>
+```
+
+```
+Attachment:
+    Attachment_Type: "BACKSTAB"
+    Attachments_Which_Denies: <String>,<etc.>
+    Increase_Damage: <Double>
+    Item:
+        Item_Type: <Integer>:<Byte>
+        Item_Name: <String>
+        Item_Lore:
+        - <String>
+        - <etc.>
+        Item_Durability: <Integer>
+```
+
+```
+Attachment:
+    Attachment_Type: "CRITICAL_HIT"
+    Attachments_Which_Denies: <String>,<etc.>
+    Increase_Damage: <Double>
+    Item:
+        Item_Type: <Integer>:<Byte>
+        Item_Name: <String>
+        Item_Lore:
+        - <String>
+        - <etc.>
+        Item_Durability: <Integer>
+```
+
+```
+Attachment:
+    Attachment_Type: "HIT"
+    Attachments_Which_Denies: <String>,<etc.>
+    Increase_Damage: <Double>
+    Item:
+        Item_Type: <Integer>:<Byte>
+        Item_Name: <String>
+        Item_Lore:
+        - <String>
+        - <etc.>
+        Item_Durability: <Integer>
+```
+
+```
+Attachment:
+    Attachment_Type: "INCENDIARY"
+    Attachments_Which_Denies: <String>,<etc.>
+    Incendiary_Time: <Integer>
+    Item:
+        Item_Type: <Integer>:<Byte>
+        Item_Name: <String>
+        Item_Lore:
+        - <String>
+        - <etc.>
+        Item_Durability: <Integer>
+```
+
+```
+Attachment:
+    Attachment_Type: "ATTACHMENT_TOGGLE"
+    Attachments_Which_Denies: <String>,<etc.>
+    Item:
+        Item_Type: <Integer>:<Byte>
+        Item_Name: <String>
+        Item_Lore:
+        - <String>
+        - <etc.>
+        Item_Durability: <Integer>
+```
+
+```
+Attachment:
+    Attachment_Type: "ATTACHMENT"
+    Attachments_Which_Denies: <String>,<etc.>
+    CS_Attachment: <String>
+    Item:
+        Item_Type: <Integer>:<Byte>
+        Item_Name: <String>
+        Item_Lore:
+        - <String>
+        - <etc.>
+        Item_Durability: <Integer>
+```
