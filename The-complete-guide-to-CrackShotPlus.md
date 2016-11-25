@@ -925,7 +925,7 @@ Note:
 
 Basically CrackShotPlus uses per durability texture features in resource packs which came in 1.9 to minecraft. With this feature item can have as many textures for it as item has durability. For example wood hoe can have 60 different textures because it has 60 durability levels.  
 
-Best examples you get from CrackShotPlus's resource pack and CrackShotPlus's weapons.
+Best examples you get from CrackShotPlus's resource pack and CrackShotPlus's weapons.  
 [Here is great tutorial to help you setupping your resource pack and skins in CrackShotPlus. Read this tutorial well, because this thing you need to get yourself. I wont help you with setupping resource packs.](https://www.spigotmc.org/wiki/custom-item-models-in-1-9-and-up/)
 
 ### GUI_Name ###
