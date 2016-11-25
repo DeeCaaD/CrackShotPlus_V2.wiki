@@ -312,7 +312,7 @@ Decrease_Back_to_Starting_Rate:
   * Note: Value needs to be between ```1``` and ```16```.
  * Add_Rate_Per_Shot
   * Determines how much fire rate is added per shot.
-  * Note: Use negative negative values to decrease fire rate per shot.
+  * Note: Use negative values to decrease fire rate per shot.
  * Minium_Rate_For_Shot
   * Determines minium fire rate for weapon.
   * Note: Value needs to be between ```1``` and ```16```.
