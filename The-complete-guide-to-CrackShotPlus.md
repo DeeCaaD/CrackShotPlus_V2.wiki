@@ -131,6 +131,15 @@ Note: ```<Sound>,<Volume>,<Pitch>```
 
 ### Projectile_Control ###
 
+Example taken from ```Projectile_Control``` attachment.
+```
+Velocity_Update_Interval: 5
+Control_Access_After: 30
+Lose_Control_Distance: 100
+Lose_Control_Time: 140
+Lost_Control_Message: "&7You have lost control to projectile!"
+```
+
  * Velocity_Update_Interval  
   * Determines when projectile's velocity should be updated to right direction.
 
@@ -147,6 +156,14 @@ Note: ```<Sound>,<Volume>,<Pitch>```
   * Message player gets when he loses control to projectile.
 
 ### Homing_Projectiles ###
+
+Example taken from ```Homing_Projectiles``` attachment.
+```
+Radius_To_Nearest_Entity: 48
+Crosshair_To_Lock: false
+Message_To_Shooter: "&7You launched homing projectile to seek &c#VICTIM#&7!"
+Message_To_Victim: "&7You are being chased by &c#SHOOTER# &7homing projectile!"
+```
 
  * Radius_To_Nearest_Entity
   * If victim is further than this radius player's homing projectiles can't try to target victim.
@@ -165,6 +182,13 @@ Note: ```<Sound>,<Volume>,<Pitch>```
 
 ### Bouncing_Projectiles ###
 
+Example taken from ```Bouncing_Projectiles``` attachment.
+```
+Decrese_Velocity_Per_Bounce: 0.6
+Minium_Velocity: 0.6
+Bounce_Amount: 3
+```
+
  * Decrese_Velocity_Per_Bounce
   * Determines how much projectile's speed is decreased per bounce.
   * ```0.6``` is recommended. If this value is higher than ```1.0``` then projectile's speed will be increased.
@@ -175,6 +199,16 @@ Note: ```<Sound>,<Volume>,<Pitch>```
   * Determines maxium amount of bounces for projectile.
 
 ### Increasing_Fire_Rate ###
+
+Example taken from ```Gauss``` weapon.
+```
+Starting_Rate: 1
+Add_Rate_Per_Shot: 1
+Maxium_Rate_For_Shot: 3
+Decrease_Back_to_Starting_Rate:
+    Minium_Milliseconds: 700
+    Maxium_Milliseconds: 1000
+```
 
  * Starting_Rate
   * Determines starting fire rate
@@ -195,7 +229,7 @@ Note: ```<Sound>,<Volume>,<Pitch>```
 
 ### Custom_Bullet_Spread ###
 
-Example taken from AK-47. This example is good for automatic weapons.
+Example taken from ```AK-47``` weapon.
 ```
 Maxium_Y_Spread_Lower: 0.4
 Maxium_Y_Spread_Higher: 0.5
@@ -394,6 +428,13 @@ Note: ```#DAMAGE#``` is replaced to damage amount.
 
 ### Spawn_Firework ###
 
+Example taken from ```Bazooka``` weapon.
+```
+Shape: "BALL"
+Color: "5-5-5"
+Flicker: false
+```
+
  * Shape
   * Determines the shape of firework.
   * Note: Valid shapes are ```BALL```, ```BALL_LARGE```, ```BURST```, ```CREEPER``` and ```STAR```
@@ -414,6 +455,34 @@ Note: ```#DAMAGE#``` is replaced to damage amount.
   * Note: Note: ```<Sound>,<Volume>,<Pitch>```  
 
 ### Damage_Increase_Based_On_Armor ###
+
+Example taken from ```Gauss``` weapon.
+```
+Helmet:
+    LEATHER_HELMET: 1
+    IRON_HELMET: 2
+    CHAINMAIL_HELMET: 3
+    GOLD_HELMET: 4
+    DIAMOND_HELMET: 5
+Chestplate:
+    LEATHER_CHESTPLATE: 1
+    IRON_CHESTPLATE: 2
+    CHAINMAIL_CHESTPLATE: 4
+    GOLD_CHESTPLATE: 5
+    DIAMOND_CHESTPLATE: 7
+Leggings:
+    LEATHER_LEGGINGS: 1
+    IRON_LEGGINGS: 2
+    CHAINMAIL_LEGGINGS: 3
+    GOLD_LEGGINGS: 4
+    DIAMOND_LEGGINGS: 5
+Boots:
+    LEATHER_BOOTS: 1
+    IRON_BOOTS: 2
+    CHAINMAIL_BOOTS: 3
+    GOLD_BOOTS: 4
+    DIAMOND_BOOTS: 5
+```
 
  * Helmet
   * Increases damage based on what helmet victim is wearing.
@@ -457,6 +526,12 @@ Note: ```#DAMAGE#``` is replaced to damage amount.
 
 ### Block_Transform ###
 
+Example taken from ```Olympia``` weapon.
+```
+Transform_From_Block_To_Block:
+- "3:0 -> 2"
+```
+
  * Transform_To_Block
   * If this node exists then every block which get hit by this weapon's are changed to chosen block.
   * Note: This node supports terrain protection plugins like ```WorldGuard```.
@@ -466,6 +541,29 @@ Note: ```#DAMAGE#``` is replaced to damage amount.
   * Note: This node supports terrain protection plugins like ```WorldGuard```.
 
 ### Break_Blocks ###
+
+Example taken from ```AK-47``` weapon.
+```
+Blacklist: false
+Regen_Blocks_After_Milliseconds: 10000
+Blocks_List:
+- "20"
+- "95"
+- "102"
+- "160"
+```
+
+Example taken from ```Bazooka``` weapon.
+```
+Regen_Blocks_After_Milliseconds: 10000
+Blocks_List:
+- "20"
+- "95"
+- "102"
+- "160"
+Explosion:
+    Radius: 5
+```
 
  * Blacklist
   * If ```false``` then blocks listed in ```Blocks_List``` can only be breaked.
@@ -556,6 +654,8 @@ Determines if weapon's attributes such as ```unbreakable``` tag should be hidden
 ### Update_Lore ###
 
 Determines new lore for weapon.  
+This node is called when changing held slot to weapon and adding/changing ```Skin```, ```Attachment```, ```Trail```, ```Visual Reload``` or when adding ```StatTrak``` point.
+
 Note:  
  * ```#ATTACHMENTS#``` is replaced to weapon's attachments.
   * If no attachments then its replaced to ```No_Attachments_On_Lore_Update```'s string.
@@ -583,6 +683,7 @@ Note:
 ```
 
 ### Custom_Sounds ###
+
  * Shooter_Location
   * Airstrike
     * Plays custom sound at airstrike's location.  
