@@ -923,7 +923,7 @@ Note:
 
 ## Understading how skins work ##
 
-Basically CrackShotPlus uses per durability texture features in resource packs which came in 1.9 to minecraft. With this feature item can have as many textures for it as item has durability. For example wood hoe can have 60 different textures because it has 60 durability levels.  
+Basically CrackShotPlus uses per durability texture feature in resource packs which came in 1.9 to minecraft. With this feature item can have as many textures for it as item has durability. For example wood hoe can have 60 different textures because it has 60 durability levels.  
 
 Best examples you get from CrackShotPlus's resource pack and CrackShotPlus's weapons.  
 [Here is great tutorial to help you setupping your resource pack and skins in CrackShotPlus. Read this tutorial well, because this thing you need to get yourself. I wont help you with setupping resource packs.](https://www.spigotmc.org/wiki/custom-item-models-in-1-9-and-up/)
@@ -1070,6 +1070,9 @@ Determines the maxium amount of attachments which can be added for this gun.
 
 #### Attachments Folder ####
 
+Item is always necessary for attachments.  
+Note: Node ```Attachments_Which_Denies``` is used to prevent players from adding attachment to weapon which has some of the attachments listed in ```Attachments_Which_Denies```
+
 ```
 Attachment:
     Attachment_Type: "PROJECTILE_CONTROL"
@@ -1088,6 +1091,29 @@ Attachment:
         Item_Durability: <Integer>
 ```
 
+Check [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#projectile_control) if you want to use this attachment.  
+Note: Don't let weapons have multiple this kind of attachments.  
+
+Example:
+```
+Projectile_Control:
+    Attachment_Type: "PROJECTILE_CONTROL"
+    Attachments_Which_Denies: "Homing_Projectiles,Bouncing_Projectiles"
+    Velocity_Update_Interval: 5
+    Control_Access_After: 30
+    Lose_Control_Distance: 100
+    Lose_Control_Time: 140
+    Item:
+        Item_Type: "359"
+        Item_Name: "&cProjectile Control"
+        Item_Lore:
+        - "&7Stats&c:"
+        - "&c- &7Control access after &c- &71.5s"
+        - "&c- &7Lose control distance &c- &7100m"
+        - "&c- &7Lose control time &c- &77s"
+```
+
+
 ```
 Attachment:
     Attachment_Type: "HOMING_PROJECTILES"
@@ -1103,6 +1129,25 @@ Attachment:
         - <String>
         - <etc.>
         Item_Durability: <Integer>
+```
+
+Check [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#homing_projectiles) if you want to use this attachment.  
+Note: Don't let weapons have multiple this kind of attachments.  
+
+Example:
+```
+Homing_Projectiles:
+    Attachment_Type: "HOMING_PROJECTILES"
+    Attachments_Which_Denies: "Projectile_Control,Bouncing_Projectiles"
+    Radius_To_Nearest_Entity: 48
+    Crosshair_To_Lock: false
+    Item:
+        Item_Type: "359"
+        Item_Name: "&cHoming Projectiles"
+        Item_Lore:
+        - "&7Stats&c:"
+        - "&c- &7Radius to nearest entity &c- &748m"
+        - "&c- &7Crosshair to lock &c- &7FALSE"
 ```
 
 ```
@@ -1121,6 +1166,27 @@ Attachment:
         Item_Durability: <Integer>
 ```
 
+Check [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#bouncing_projectiles) if you want to use this attachment.  
+Note: Don't let weapons have multiple this kind of attachments.  
+
+Example:
+```
+Bouncing_Projectiles:
+    Attachment_Type: "BOUNCING_PROJECTILES"
+    Attachments_Which_Denies: "Homing_Projectiles,Projectile_Control"
+    Decrese_Velocity_Per_Bounce: 0.6
+    Minium_Velocity: 0.6
+    Bounce_Amount: 3
+    Item:
+        Item_Type: "359"
+        Item_Name: "&cBouncing Projectiles"
+        Item_Lore:
+        - "&7Stats&c:"
+        - "&c- &7Decrease velocity per bounce &c- &70.6"
+        - "&c- &7Minium velocity for projectile &c- &70.6"
+        - "&c- &7Bounce amount &c- &73"
+```
+
 ```
 Attachment:
     Attachment_Type: "STATTRAK"
@@ -1133,6 +1199,21 @@ Attachment:
         - <String>
         - <etc.>
         Item_Durability: <Integer>
+```
+
+Note: Don't let weapons have multiple this kind of attachments.  
+
+Example:
+```
+StatTrak:
+    Attachment_Type: "STATTRAK"
+    Only_Player_Kill: true
+    Item:
+        Item_Type: "359"
+        Item_Name: "&cStatTrak"
+        Item_Lore:
+        - "&7Stats&c:"
+        - "&c- &7Only player kills count &c- &7TRUE"
 ```
 
 ```
@@ -1149,6 +1230,22 @@ Attachment:
         Item_Durability: <Integer>
 ```
 
+If using ```EXTENDED_CLIP``` attachment type weapon needs to have [ammo](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#ammo) enabled.
+Note: This attachment stacks with other same kind of attachments.  
+
+Example:
+```
+Extended_Clip:
+    Attachment_Type: "EXTENDED_CLIP"
+    Increase_Capacity_Per_Clip: 6
+    Item:
+        Item_Type: "359"
+        Item_Name: "&cExtended Clip"
+        Item_Lore:
+        - "&7Stats&c:"
+        - "&c- &7Increases capacity &c- &76"
+```
+
 ```
 Attachment:
     Attachment_Type: "WEIGHT"
@@ -1161,6 +1258,23 @@ Attachment:
         - <String>
         - <etc.>
         Item_Durability: <Integer>
+```
+
+If using ```WEIGHT``` attachment type weapon needs to have [weapon weight](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#weapon_weight) also.
+For example weapon's ```Weapon_Weight``` is ```-0.03```. Player adds ```WEIGHT``` attachment to weapon which ```Decrease_Weapon_Weight``` is ```0.01``` then weapon's weight will be ```-0.02```.  
+Note: This attachment stacks with other same kind of attachments.  
+
+Example:
+```
+Lightweight:
+    Attachment_Type: "WEIGHT"
+    Decrease_Weapon_Weight: 0.01
+    Item:
+        Item_Type: "359"
+        Item_Name: "&cWeight"
+        Item_Lore:
+        - "&7Stats&c:"
+        - "&c- &7Decrease weapon weight &c- &70.01"
 ```
 
 ```
@@ -1177,6 +1291,22 @@ Attachment:
         Item_Durability: <Integer>
 ```
 
+If using ```HEADSHOT``` attachment type weapon needs to have [headshots](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#-headshots-) enabled.  
+Note: This attachment stacks with other same kind of attachments.  
+
+Example:
+```
+High_Caliber_Rounds:
+    Attachment_Type: "HEADSHOT"
+    Increase_Damage: 6.0
+    Item:
+        Item_Type: "359"
+        Item_Name: "&cHigh Caliber Rounds"
+        Item_Lore:
+        - "&7Stats&c:"
+        - "&c- &7Increases headshot damage &c- &76.0"
+```
+
 ```
 Attachment:
     Attachment_Type: "BACKSTAB"
@@ -1189,6 +1319,22 @@ Attachment:
         - <String>
         - <etc.>
         Item_Durability: <Integer>
+```
+
+If using ```BACKSTAB``` attachment type weapon needs to have [backstabs](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#-backstabs-) enabled.  
+Note: This attachment stacks with other same kind of attachments.  
+
+Example:
+```
+Backstabber:
+    Attachment_Type: "BACKSTAB"
+    Increase_Damage: 7.0
+    Item:
+        Item_Type: "359"
+        Item_Name: "&cBackstabber"
+        Item_Lore:
+        - "&7Stats&c:"
+        - "&c- &7Increases backstab damage &c- &77.0"
 ```
 
 ```
@@ -1205,6 +1351,22 @@ Attachment:
         Item_Durability: <Integer>
 ```
 
+If using ```CRITICAL_HIT``` attachment type weapon needs to have [critical hits](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#-critical-hits-) enabled.  
+Note: This attachment stacks with other same kind of attachments.  
+
+Example:
+```
+Critical_Hit_Addon:
+    Attachment_Type: "CRITICAL_HIT"
+    Increase_Damage: 4.0
+    Item:
+        Item_Type: "359"
+        Item_Name: "&cCritical Hit Addon"
+        Item_Lore:
+        - "&7Stats&c:"
+        - "&c- &7Increases critical hit damage &c- &74.0"
+```
+
 ```
 Attachment:
     Attachment_Type: "HIT"
@@ -1217,6 +1379,21 @@ Attachment:
         - <String>
         - <etc.>
         Item_Durability: <Integer>
+```
+
+Note: This attachment stacks with other same kind of attachments.  
+
+Example:
+```
+FMJ:
+    Attachment_Type: "HIT"
+    Increase_Damage: 2.0
+    Item:
+        Item_Type: "359"
+        Item_Name: "&cFMJ"
+        Item_Lore:
+        - "&7Stats&c:"
+        - "&c- &7Increases damage &c- &72.0"
 ```
 
 ```
@@ -1233,6 +1410,22 @@ Attachment:
         Item_Durability: <Integer>
 ```
 
+```Incendiary_Time``` determines how long enemies will burn after getting hurt from weapon which has this kind of attachment.  
+Note: Don't let weapons have multiple this kind of attachments  
+
+Example:
+```
+Flame_Gun:
+    Attachment_Type: "INCENDIARY"
+    Incendiary_Time: 80
+    Item:
+        Item_Type: "359"
+        Item_Name: "&cFlame Gun Attachment"
+        Item_Lore:
+        - "&7Stats&c:"
+        - "&c- &7Makes victims burn &c- &7TRUE"
+```
+
 ```
 Attachment:
     Attachment_Type: "ATTACHMENT_TOGGLE"
@@ -1244,6 +1437,21 @@ Attachment:
         - <String>
         - <etc.>
         Item_Durability: <Integer>
+```
+
+Check [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#disable_using_cs_attachment_without_csp_attachment) if you want to use this attachment.  
+Note: If weapon has many this kind of attachments, it doesn't matter, but it isn't recommended to let weapons have multiple this kind of attachments. One is already enough to let players change to CrackShot attachment.  
+
+Example:
+```
+Grenade_Launcher:
+    Attachment_Type: "ATTACHMENT_TOGGLE"
+    Item:
+        Item_Type: "359"
+        Item_Name: "&cGrenade Launcher"
+        Item_Lore:
+        - "&7Stats&c:"
+        - "&c- &7Access to grenade launcher &c- &7TRUE"
 ```
 
 ```
@@ -1258,4 +1466,21 @@ Attachment:
         - <String>
         - <etc.>
         Item_Durability: <Integer>
+```
+
+This attachment lets players add attachment which changes their CrackShot attachment to other CrackShot attachment.  
+For example weapon ```Carbine``` has by default attachment from CrackShot named ```Grenade_Laucnher```. Player adds attachment which attachment type is ```ATTACHMENT``` and that attachment's ```CS_Attachment``` is ```Bouncing_Gun```. After that whenever player changes to CrackShot attachment its ```Bouncing_Gun``` and not ```Grenade_Launcher``` anymore.  
+Note: Don't let weapons have multiple this kind of attachments  
+
+Example:
+```
+Bouncing_Gun:
+    Attachment_Type: "ATTACHMENT"
+    CS_Attachment: "Bouncing_Gun_CSP"
+    Item:
+        Item_Type: "359"
+        Item_Name: "&cBouncing Gun Attachment"
+        Item_Lore:
+        - "&7Stats&c:"
+        - "&c- &7Access to bouncing gun attachment &c- &7TRUE"
 ```
