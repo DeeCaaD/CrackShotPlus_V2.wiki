@@ -665,9 +665,14 @@ Explosion:
     Radius: 5
 ```
 
+Example taken from ```Grenade``` weapon.
+```
+Regen_Blocks_After_Milliseconds: 10000
+```
+
  * Blacklist
   * If ```false``` then blocks listed in ```Blocks_List``` can only be breaked.
-  * Note: This node doesn't support explosions. If using ```Break_Blocks``` with explosions then always only blocks listed in ```Blocks_List``` can be breaked.
+  * Note: This node doesn't support explosions.
  * Regen_Blocks_After_Milliseconds
   * Determines time in milliseconds after blocks should be regenerated.
   * Note: From ```config.yml``` can be chosen how usually breaked blocks are checked using node ```Break_Blocks_Update_Interval```.
@@ -677,6 +682,8 @@ Explosion:
  * Explosion
   * Radius
     * Determines explosion's radius.
+    * Use this if you want to specify which blocks can be breaked by this weapon.
+      * Let CrackShot explosions have ```Explosion_No_Grief: false``` and just use ```Regen_Blocks_After_Milliseconds``` if you want each block to be destroyed and regenerated.
 
 # *Reload* #
 ```
