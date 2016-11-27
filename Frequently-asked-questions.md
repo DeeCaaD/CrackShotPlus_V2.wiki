@@ -24,3 +24,7 @@ Same reason as in [CrackShot](https://github.com/Shampaggon/CrackShot/wiki/Frequ
 ## How can I get CrackShotPlus weapons? ##
 
 You can't. They're same weapons as CrackShot weapons. Basically if you add something in CrackShotPlus folder for weapon "Grenade" it will automatically added for CrackShot's "Grenade".
+
+## Where is CrackShotPlus's resource pack? ##
+
+CrackShotPlus's resource pack is inside CrackShotPlus.jar. It generates itself into CrackShotPlus folder if ```Generate_Resource_Pack``` is ```true``` in ```config.yml```.
