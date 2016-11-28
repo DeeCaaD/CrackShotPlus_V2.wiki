@@ -1491,3 +1491,32 @@ Bouncing_Gun:
         - "&7Stats&c:"
         - "&c- &7Access to bouncing gun attachment &c- &7TRUE"
 ```
+
+```
+Attachment:
+    Attachment_Type: "RAPID_FIRE"
+    Increase_Fire_Rate: <Integer>
+    Item:
+        Item_Type: <Integer>:<Byte>
+        Item_Name: <String>
+        Item_Lore:
+        - <String>
+        - <etc.>
+        Item_Durability: <Integer>
+```
+
+Note: Don't let fire rate go above ```16``` or below ```1```.  
+Note: This attachment stacks with other same kind of attachments.  
+
+Example:
+```
+Rapid_Fire:
+    Attachment_Type: "RAPID_FIRE"
+    Increase_Fire_Rate: 2
+    Item:
+        Item_Type: "359"
+        Item_Name: "&cRapid Fire"
+        Item_Lore:
+        - "&7Stats&c:"
+        - "&c- &7Increases fire rate &c- &72"
+```
