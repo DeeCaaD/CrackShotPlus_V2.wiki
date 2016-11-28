@@ -28,3 +28,17 @@ You can't. They're same weapons as CrackShot weapons. Basically if you add somet
 ## Where is CrackShotPlus's resource pack? ##
 
 CrackShotPlus's resource pack is inside CrackShotPlus.jar. It generates itself into CrackShotPlus folder if ```Generate_Resource_Pack``` is ```true``` in ```config.yml```.
+
+## What permissions does each thing need? ##
+
+Every admin kind of command needs ```csp.reload``` permissions. For example ```/csp reload``` command.  
+
+Using CrackShotPlus features in weapon permissions is ```csp.use.(weaponName)``` and/or ```csp.use.all```.  
+
+Changing visual reload in weapon permission is ```csp.visualreload.(visualReloadName)``` and/or ```csp.visualreload.all```  
+
+Changing trail in weapon permission is ```csp.trail.(trailName)``` and/or ```csp.trail.all```  
+
+Adding attachment in weapon permission is ```csp.attachment.(attachmentName)``` and/or ```csp.attachment.all```  
+
+Adding skin in weapon permission is ```csp.skin.(skinName)``` and/or ```csp.skin.all```  
