@@ -612,6 +612,14 @@ Boots:
             - <etc.>
             Explosion:
                 Radius: <Integer>
+        Deco:
+            Entity_Type: <String>
+            Lasts_Before_Dying: <Integer>
+            Radius: <Integer>
+            Works_For_Mobs: <Boolean>
+            Works_For_Animals: <Boolean>
+            Explosion_End:
+                Exploding_Weapon_Name: <Title>
 ```
 
 
@@ -684,6 +692,25 @@ Regen_Blocks_After_Milliseconds: 10000
     * Determines explosion's radius.
     * Use this if you want to specify which blocks can be breaked by this weapon.
       * Let CrackShot explosions have ```Explosion_No_Grief: false``` and just use ```Regen_Blocks_After_Milliseconds``` if you want each block to be destroyed and regenerated.
+
+### Deco ###
+
+Note: Entities follow decoys.  
+
+ * Entity_Type
+  * Determines deco entity type.
+  * Note: [Here](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/List-of-entity-types) is list of entity types.
+ * Lasts_Before_Dying
+  * Determines how long deco lasts before it dies.
+ * Radius
+  * Determines the radius from which entities are taken.
+ * Works_For_Mobs
+  * Determines if this should work for mobs.
+ * Works_For_Animals
+  * Determines if this should work for animals.
+ * Exploding_Weapon_Name
+  * Determines expoding weapon's name since you can't use same weapon's explosion again.
+  * Note: This node is optional.
 
 # *Reload* #
 ```
@@ -851,6 +878,14 @@ Note:
                 Airstrike: <String>-<Double>-<Double>,<etc.>
                 Split: <String>-<Double>-<Double>,<etc.>
                 Explode: <String>-<Double>-<Double>,<etc.>
+        Deco:
+            Entity_Type: <String>
+            Lasts_Before_Dying: <Integer>
+            Radius: <Integer>
+            Works_For_Mobs: <Boolean>
+            Works_For_Animals: <Boolean>
+            Explosion_End:
+                Exploding_Weapon_Name: <Title>
 ```
 
 ### Custom_Sounds ###
@@ -876,6 +911,24 @@ Note:
     * Plays custom sound at explosion's location.  
     * Note: ```<Sound>,<Volume>,<Pitch>```  
 
+### Deco ###
+
+Note: Entities follow decoys.  
+
+ * Entity_Type
+  * Determines deco entity type.
+  * Note: [Here](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/List-of-entity-types) is list of entity types.
+ * Lasts_Before_Dying
+  * Determines how long deco lasts before it dies.
+ * Radius
+  * Determines the radius from which entities are taken.
+ * Works_For_Mobs
+  * Determines if this should work for mobs.
+ * Works_For_Animals
+  * Determines if this should work for animals.
+ * Exploding_Weapon_Name
+  * Determines expoding weapon's name since you can't use same weapon's explosion again.
+  * Note: This node is optional.
 
 # *Kill* #
 ```
