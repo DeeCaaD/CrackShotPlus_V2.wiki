@@ -619,7 +619,7 @@ Boots:
             Works_For_Mobs: <Boolean>
             Works_For_Animals: <Boolean>
             Explosion_End:
-                Exploding_Weapon_Name: <Title>
+                Exploding_Weapon_Name: <String>
 ```
 
 
@@ -885,7 +885,7 @@ Note:
             Works_For_Mobs: <Boolean>
             Works_For_Animals: <Boolean>
             Explosion_End:
-                Exploding_Weapon_Name: <Title>
+                Exploding_Weapon_Name: <String>
 ```
 
 ### Custom_Sounds ###
