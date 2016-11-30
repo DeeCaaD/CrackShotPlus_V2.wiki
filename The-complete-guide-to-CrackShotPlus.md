@@ -612,7 +612,7 @@ Boots:
             - <etc.>
             Explosion:
                 Radius: <Integer>
-        Deco:
+        Monkey_Bomb:
             Entity_Type: <String>
             Lasts_Before_Dying: <Integer>
             Radius: <Integer>
@@ -693,15 +693,15 @@ Regen_Blocks_After_Milliseconds: 10000
     * Use this if you want to specify which blocks can be breaked by this weapon.
       * Let CrackShot explosions have ```Explosion_No_Grief: false``` and just use ```Regen_Blocks_After_Milliseconds``` if you want each block to be destroyed and regenerated.
 
-### Deco ###
+### Monkey_Bomb ###
 
-Note: Entities follow decoys.  
+Note: Entities follow monkey bombs.  
 
  * Entity_Type
-  * Determines deco entity type.
+  * Determines monkey bomb entity type.
   * Note: [Here](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/List-of-entity-types) is list of entity types.
  * Lasts_Before_Dying
-  * Determines how long deco lasts before it dies.
+  * Determines how long monkey bomb lasts before it dies.
  * Radius
   * Determines the radius from which entities are taken.
  * Works_For_Mobs
@@ -878,7 +878,7 @@ Note:
                 Airstrike: <String>-<Double>-<Double>,<etc.>
                 Split: <String>-<Double>-<Double>,<etc.>
                 Explode: <String>-<Double>-<Double>,<etc.>
-        Deco:
+        Monkey_Bomb:
             Entity_Type: <String>
             Lasts_Before_Dying: <Integer>
             Radius: <Integer>
@@ -911,15 +911,15 @@ Note:
     * Plays custom sound at explosion's location.  
     * Note: ```<Sound>,<Volume>,<Pitch>```  
 
-### Deco ###
+### Monkey_Bomb ###
 
-Note: Entities follow decoys.  
+Note: Entities follow monkey bombs.  
 
  * Entity_Type
-  * Determines deco entity type.
+  * Determines monkey bomb entity type.
   * Note: [Here](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/List-of-entity-types) is list of entity types.
  * Lasts_Before_Dying
-  * Determines how long deco lasts before it dies.
+  * Determines how long monkey bomb lasts before it dies.
  * Radius
   * Determines the radius from which entities are taken.
  * Works_For_Mobs
