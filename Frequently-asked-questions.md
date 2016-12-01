@@ -31,14 +31,23 @@ CrackShotPlus's resource pack is inside CrackShotPlus.jar. It generates itself i
 
 ## What permissions does each thing need? ##
 
-Every admin kind of command needs ```csp.reload``` permissions. For example ```/csp reload``` command.  
+Suggested to add permissions like this:
 
-Using CrackShotPlus features in weapon permissions is ```csp.use.(weaponName)``` and/or ```csp.use.all```.  
-
-Changing visual reload in weapon permission is ```csp.visualreload.(visualReloadName)``` and/or ```csp.visualreload.all```  
-
-Changing trail in weapon permission is ```csp.trail.(trailName)``` and/or ```csp.trail.all```  
-
-Adding attachment in weapon permission is ```csp.attachment.(attachmentName)``` and/or ```csp.attachment.all```  
-
-Adding skin in weapon permission is ```csp.skin.(skinName)``` and/or ```csp.skin.all```  
+ * **Admin**: ```csp.reload``` permissions.
+ * **VIP**: ```csp.visualreload.(visualReloadName)``` and/or ```csp.visualreload.all```, ```csp.trail.(trailName)``` and/or ```csp.trail.all``` and ```csp.skin.(skinName)``` and/or ```csp.skin.all```.
+ * **Everyone**: ```csp.use.(weaponName)``` and/or ```csp.use.all``` and ```csp.attachment.(attachmentName)``` and/or ```csp.attachment.all```.
+ * **csp.reload**
+  * Reloading CrackShotPlus, getting notification from updates... etc.
+ * **csp.use**
+  * Being able to use weapon's features.
+ * **csp.attachment**
+  * Being able to add attachments for weapon.
+ * **csp.visualreload**
+  * Being able to change visual reload and use current one.
+  * Note: If player doesn't have permissions for visual reload he will have ```Default_Visual_Reload``` visual reload.
+ * **csp.trail**
+  * Being able to change trail and use current one.
+  * Note: If player doesn't have permissions for trail he will have ```Default_Trail``` trail.
+ * **csp.skin**
+  * Being able to change skin and use current one.
+  * Note: If player doesn't have permissions for skin he will have ```Default_Skin``` skin.
