@@ -90,6 +90,9 @@ If node is asking boolean it is always necessary to put it's value to ```true```
             While_Not_Touching_Ground:
                 ZX_Spread: <Double>
                 Increase_Y_Spread_Per_Shot: <Double>
+        Bullet_Drop:
+            Maxium_Distance_To_Targeted_Block: <Integer>
+            Drop_Bullet_Above_Amount: <Integer>
 ```
 
 #### Invisible_Projectiles ####
@@ -390,6 +393,13 @@ While_Not_Touching_Ground:
   * Determines width spread per circumstance.
  * Increase_Y_Spread_Per_Shot
   * Determines height spread increase per circumstance.
+
+### Bullet_Drop ###
+
+ * Maxium_Distance_To_Targeted_Block
+  * Determines maxium distance from where block can be taken for bullet to drop.
+ * Drop_Bullet_Above_Amount
+  * Determines how many blocks above bullet is droppen from chosen block.
 
 # *Scope* #
 ```
