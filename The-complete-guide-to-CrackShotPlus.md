@@ -878,17 +878,26 @@ Determines if weapon's attributes such as ```unbreakable``` tag should be hidden
 Determines new lore for weapon.  
 This node is called when changing held slot to weapon and adding/changing ```Skin```, ```Attachment```, ```Trail```, ```Visual Reload``` or when adding ```StatTrak``` point.
 
-Note:  
- * ```#ATTACHMENTS#``` is replaced to weapon's attachments.
-  * If no attachments then its replaced to ```No_Attachments_On_Lore_Update```'s string.
- * ```#SKIN#``` is replaced to weapon's skin.
-  * If no skin then its replaced to ```No_Skin_On_Lore_Update```'s string.
- * ```#VISUALRELOAD#``` is replaced to weapon's visual reload.
-  * If no visual reload then its replaced to ```No_Visual_Reload_On_Lore_Update```'s string.
- * ```#TRAIL#``` is replaced to weapon's trail.
-  * If no trail then its replaced to ```No_Trail_On_Lore_Update```'s string.
- * ```#STATTRAK#``` is replaced to weapon's stattrak points.
-  * If no StatTrak points then its replaced to ```No_StatTrak_On_Lore_Update```'s string.
+Variables:  
+ * #ATTACHMENTS# - Returns weapon's attachments.
+ * #SKIN# - Returns weapon's skin.
+ * #VISUALRELOAD# - Returns weapon's visual relaod.
+ * #TRAIL# - Returns weapon's trail.
+ * #HEADSHOT# - Returns amount of damage added to normal damage if headshot.
+ * #BACKSTAB# - Returns amount of damage added to normal damage if backstab.
+ * #CRITICAL_HIT# - Returns amount of damage added to normal damage if critical hit.
+ * #DAMAGE# - Returns amount of normal damage.
+ * #AMMO_TYPE# - Returns weapon's ammo type.
+ * #ZOOM_AMOUNT# - Returns weapon's zoom amount.
+ * #SECOND_ZOOM_AMOUNT# - Returns weapon's second zoom amount.
+ * #SPREAD# - Returns weapon's spread.
+ * #SNEAK_SPREAD# - Returns weapon's spread while sneaking.
+ * #SCOPE_SPREAD# - Returns weapon's spread while zooming.
+ * #FIRE_RATE# - Returns weapon's fire rate.
+ * #ENERGY_DISTANCE# - Returns weapon's energy projectile distance.
+ * #PROJECTILE_SPEED# - Returns weapon's projectile speed.
+ * #RELOAD_DURATION# - Returns weapon's reload duration.
+ * #RELOAD_AMOUNT# - Returns weapon's reload amount.
 
 # *Explode* #
 ```
