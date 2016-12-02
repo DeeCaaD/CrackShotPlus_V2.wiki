@@ -53,6 +53,8 @@ If node is asking boolean it is always necessary to put it's value to ```true```
             Crosshair_To_Lock: <Boolean>
             Message_To_Shooter: <String>
             Message_To_Victim: <String>
+            Lose_Control_Time: <Integer>
+            Lost_Control_Message: <String>
         Bouncing_Projectiles:
             Decrese_Velocity_Per_Bounce: <Double>
             Minium_Velocity: <Double>
@@ -255,10 +257,15 @@ Lost_Control_Message: "&7You have lost control to projectile!"
 
 Example taken from ```Homing_Projectiles``` attachment.
 ```
-Radius_To_Nearest_Entity: 48
-Crosshair_To_Lock: false
-Message_To_Shooter: "&7You launched homing projectile to seek &c#VICTIM#&7!"
-Message_To_Victim: "&7You are being chased by &c#SHOOTER# &7homing projectile!"
+Homing_Projectiles:
+    Attachment_Type: "HOMING_PROJECTILES"
+    Attachments_Which_Denies: "Projectile_Control,Bouncing_Projectiles"
+    Radius_To_Nearest_Entity: 48
+    Crosshair_To_Lock: false
+    Message_To_Shooter: "&7You launched homing projectile to seek &c#VICTIM#&7!"
+    Message_To_Victim: "&7You are being chased by &c#SHOOTER# &7homing projectile!"
+    Lose_Control_Time: 100
+    Lost_Control_Message: "&7Homing Projectile lost control to its target!"
 ```
 
  * Radius_To_Nearest_Entity
@@ -272,6 +279,13 @@ Message_To_Victim: "&7You are being chased by &c#SHOOTER# &7homing projectile!"
     * ```#VICTIM#``` is replaced to victim's name.
  * Message_To_Victim
   * Determines the message sent for victim when homing projectiles lock to him.
+  * Note:
+    * ```#SHOOTER#``` is replaced to shooter's name.
+    * ```#VICTIM#``` is replaced to victim's name.
+ * Lose_Control_Time
+  * Determines after how many ticks homing projectile will stop chasing victim.
+ * Lost_Control_Message
+  * Determines the message sent for player when homing projectile stops chasing its target.
   * Note:
     * ```#SHOOTER#``` is replaced to shooter's name.
     * ```#VICTIM#``` is replaced to victim's name.
@@ -1182,6 +1196,8 @@ Attachment:
     Crosshair_To_Lock: <Boolean>
     Message_To_Shooter: <String>
     Message_To_Victim: <String>
+    Lose_Control_Time: <Integer>
+    Lost_Control_Message: <String>
     Item:
         Item_Type: <Integer>:<Byte>
         Item_Name: <String>
@@ -1201,6 +1217,10 @@ Homing_Projectiles:
     Attachments_Which_Denies: "Projectile_Control,Bouncing_Projectiles"
     Radius_To_Nearest_Entity: 48
     Crosshair_To_Lock: false
+    Message_To_Shooter: "&7You launched homing projectile to seek &c#VICTIM#&7!"
+    Message_To_Victim: "&7You are being chased by &c#SHOOTER# &7homing projectile!"
+    Lose_Control_Time: 100
+    Lost_Control_Message: "&7Homing Projectile lost control to its target!"
     Item:
         Item_Type: "359"
         Item_Name: "&cHoming Projectiles"
