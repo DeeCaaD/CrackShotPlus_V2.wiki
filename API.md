@@ -1,3 +1,24 @@
+## *CrackShotPlus API methods* ##
+```
+CSPAPI csp = new CSPAPI();
+```
+
+ * ```getSkinItemStack(String WeaponTitle, String Skin)``` - Returns weapon's skin as itemstack.  
+ * ```getAttachmentItemStack(String Attachment)``` - Returns attachment's itemstack.  
+ * ```changeTrail(ItemStack gun, String Trail)``` - Returns weapon with changed trail as itemstack.  
+ * ```removeTrail(ItemStack gun)``` - Returns weapon with removed trail as itemstack.  
+ * ```getTrail(ItemStack gun)``` - Returns weapon's trail as string.  
+ * ```changeSkin(ItemStack gun, Player p, String WeaponTitle, String Skin)``` - Returns weapon with changed skin as itemstack.  
+ * ```removeSkin(ItemStack gun, Player p, String WeaponTitle)``` - Returns weapon with removed skin as itemstack.  
+ * ```getSkin(ItemStack gun)``` - Returns weapon's skin as string.  
+ * ```addAttachment(ItemStack gun, String Attachment)``` - Returns weapon with added attachment as itemstack.  
+ * ```removeAttachment(ItemStack gun, String Attachment)``` - Returns weapon with removed attachment as itemstack.  
+ * ```getAttachments(ItemStack gun)``` - Returns weapon's attachments as string.  
+ * ```changeVisualReload(ItemStack gun, String VisualReload)``` - Returns weapon with changed visual reload as itemstack.  
+ * ```removeVisualReload(ItemStack gun)``` - Returns weapon with removed visual reload as itemstack.  
+ * ```getVisualReload(ItemStack gun)``` - Returns weapon's visual reload as string.  
+ * ```updateItemStackFeatures(String WeaponTitle, ItemStack Gun, Player p)``` - Returns weapon with updated CrackShotPlus features such as gun weight, skin, hide attributes... as itemstack.  
+
 ## *WeaponAttachmentEvent* ##
  * setCancelled() - Sets event's cancellation state.
  * isCancelled() - Returns event's cancellation state.
