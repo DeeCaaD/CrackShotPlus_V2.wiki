@@ -1612,3 +1612,97 @@ Rapid_Fire:
         - "&7Stats&c:"
         - "&c- &7Increases fire rate &c- &72"
 ```
+
+```
+Attachment:
+    Attachment_Type: "SPREAD"
+    Decrease_Spread_While_Not_Touching_Ground: <Double>
+    Decrease_Spread_While_Sprinting: <Double>
+    Decrease_Spread_While_Sneaking: <Double>
+    Decrease_Spread_While_Zooming: <Double>
+    Decrease_Spread_While_Standing_Or_Walking: <Double>
+    Item:
+        Item_Type: <Integer>:<Byte>
+        Item_Name: <String>
+        Item_Lore:
+        - <String>
+        - <etc.>
+        Item_Durability: <Integer>
+```
+
+Note: This attachment stacks with other same kind of attachments.  
+Note: This attachment affects only to CrackShot's bullet spread, not CrackShotPlus's custom bullet spread.
+
+Example:
+```
+Grip:
+    Attachment_Type: "SPREAD"
+    Decrease_Spread_While_Not_Touching_Ground: 0.0
+    Decrease_Spread_While_Sprinting: 0.005
+    Decrease_Spread_While_Sneaking: 0.01
+    Decrease_Spread_While_Zooming: 0.1
+    Decrease_Spread_While_Standing_Or_Walking: 0.15
+    Item:
+        Item_Type: "359"
+        Item_Name: "&cGrip"
+        Item_Lore:
+        - "&7Stats&c:"
+        - "&c- &7Decrease spread &c-"
+        - " &c- &7While not touching ground &c- &70.0"
+        - " &c- &7While sprinting &c- &70.005"
+        - " &c- &7While sneaking &c- &70.01"
+        - " &c- &7While zooming &c- &70.1"
+        - " &c- &7While standing or walking &c- &70.15"
+```
+
+```
+Attachment:
+    Attachment_Type: "CUSTOM_SPREAD"
+    Decrease_Y_Spread_While_Not_Touching_Ground: <Double>
+    Decrease_ZX_Spread_While_Not_Touching_Ground: <Double>
+    Decrease_Y_Spread_While_Sprinting: <Double>
+    Decrease_ZX_Spread_While_Sprinting: <Double>
+    Decrease_Y_Spread_While_Sneaking: <Double>
+    Decrease_ZX_Spread_While_Sneaking: <Double>
+    Decrease_Y_Spread_While_Zooming: <Double>
+    Decrease_ZX_Spread_While_Zooming: <Double>
+    Decrease_Y_Spread_While_Standing_Or_Walking: <Double>
+    Decrease_ZX_Spread_While_Standing_Or_Walking: <Double>
+    Item:
+        Item_Type: <Integer>:<Byte>
+        Item_Name: <String>
+        Item_Lore:
+        - <String>
+        - <etc.>
+        Item_Durability: <Integer>
+```
+
+Note: This attachment stacks with other same kind of attachments.  
+Note: This attachment affects CrackShotPlus's custom bullet spread, not CrackShot's bullet spread.
+
+Example:
+```
+Laser_Sight:
+    Attachment_Type: "CUSTOM_SPREAD"
+    Decrease_Y_Spread_While_Not_Touching_Ground: 0.012
+    Decrease_ZX_Spread_While_Not_Touching_Ground: 0.05
+    Decrease_Y_Spread_While_Sprinting: 0.01
+    Decrease_ZX_Spread_While_Sprinting: 0.04
+    Decrease_Y_Spread_While_Sneaking: 0.006
+    Decrease_ZX_Spread_While_Sneaking: 0.02
+    Decrease_Y_Spread_While_Zooming: 0.004
+    Decrease_ZX_Spread_While_Zooming: 0.01
+    Decrease_Y_Spread_While_Standing_Or_Walking: 0.008
+    Decrease_ZX_Spread_While_Standing_Or_Walking: 0.03
+    Item:
+        Item_Type: "359"
+        Item_Name: "&cGrip"
+        Item_Lore:
+        - "&7Stats&c:"
+        - "&c- &7Decrease spread &c-"
+        - " &c- &7While not touching ground &c- &70.0"
+        - " &c- &7While sprinting &c- &70.005"
+        - " &c- &7While sneaking &c- &70.01"
+        - " &c- &7While zooming &c- &70.1"
+        - " &c- &7While standing or walking &c- &70.15"
+```
