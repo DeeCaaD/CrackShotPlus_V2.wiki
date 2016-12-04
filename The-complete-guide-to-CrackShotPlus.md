@@ -1706,3 +1706,38 @@ Laser_Sight:
         - " &c- &7While zooming &c- &7Y 0.004 ZX 0.01"
         - " &c- &7While standing or walking &c- &7Y 0.008 ZX 0.03"
 ```
+
+```
+Attachment:
+    Attachment_Type: "SILENCER"
+    Hide_Trails: <Boolean>
+    Reduce_Sound_Volume: <Double>
+    Reduce_Damage: <Double>
+    Item:
+        Item_Type: <Integer>:<Byte>
+        Item_Name: <String>
+        Item_Lore:
+        - <String>
+        - <etc.>
+        Item_Durability: <Integer>
+```
+
+Note: This attachment stacks with other same kind of attachments.  
+Note: Supports custom sounds also.  
+
+Example:
+```
+Silencer:
+    Attachment_Type: "SILENCER"
+    Hide_Trails: true
+    Reduce_Sound_Volume: 1.0
+    Reduce_Damage: 3.0
+    Item:
+        Item_Type: "359"
+        Item_Name: "&cSilencer"
+        Item_Lore:
+        - "&7Stats&c:"
+        - "&c- &7Hides trails &c- &7TRUE"
+        - "&c- &7Reduced sound volume &c- &71.0"
+        - "&c- &7Reduces damage &c- &73.0"
+```
