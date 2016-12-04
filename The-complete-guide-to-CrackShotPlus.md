@@ -9,6 +9,7 @@
 * [Kill](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus/#kill)
 * [Skin](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus/#skin)
 * [Attachment](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus/#attachment)
+* [Variables](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus/#variables)
 
 # *Getting started* #
 
@@ -33,6 +34,7 @@ If node is asking boolean it is always necessary to put it's value to ```true```
 ```
     Shoot:
         Invisible_Projectiles: <Boolean>
+        Delayed_Shoot_Skin: <String>-<Integer>,<etc.>
         Custom_Prepare_Shoot_Sound: <String>-<Double>-<Double>,<etc.>
         Custom_Pre_Shoot_Sound: <String>-<Double>-<Double>,<etc.>
         Custom_Shoot_Sound: <String>-<Double>-<Double>,<etc.>
@@ -99,6 +101,23 @@ If node is asking boolean it is always necessary to put it's value to ```true```
 
 If ```true``` shot projectiles will be hidden.  
 Note: Only works for projectiles such as ```arrow```, ```snowball```, ```egg```.  
+
+#### Delayed_Shoot_Skin ####
+
+Makes delayed skins changing after shot.  
+Example weapon's name is ```AK-47``` and it has ```Blue``` skin. ```Delayed_Shoot_Skin``` value is ```First-10,Second-20,Third-30```.  
+
+Then inside skins folder its like this:  
+
+```
+AK-47_Blue_Shoot:
+    Durability:
+        First: 6
+        Second: 7
+        Third: 8 <- That 8 is durability after 30 ticks
+```
+
+Note: I recommend to put last one normal skin's durability.  
 
 #### Custom_Prepare_Shoot_Sound ####
 
@@ -406,6 +425,7 @@ While_Not_Touching_Ground:
     Scope:
         Pumpkin_On_Zoom: <Boolean>
         Scope_Skin: <Boolean>
+        Delayed_Scope_Skin: <String>-<Integer>,<etc.>
         Custom_Scope_Sound: <String>-<Double>-<Double>,<etc.>
         Fog: <Boolean>
         Second_Zoom:
@@ -424,6 +444,23 @@ Note: Used to make realistic scope using resource pack.
 If ```true``` weapon's skin will be changed on zoom.  
 Note: Durability is taken from skins folder from skin ```(WeaponTitle)_(Skin)_Scope```.  
 For example player zooms with weapon named ```Hunting``` which has skin ```Red``` then CSP takes new durability for weapon from skin ```Hunting_Red_Scope```.
+
+#### Delayed_Scope_Skin ####
+
+Makes delayed skins changing after zoom.  
+Example weapon's name is ```AK-47``` and it has ```Blue``` skin. ```Delayed_Scope_Skin``` value is ```First-10,Second-20,Third-30```.  
+
+Then inside skins folder its like this:  
+
+```
+AK-47_Blue_Scope:
+    Durability:
+        First: 6
+        Second: 7
+        Third: 8 <- That 8 is durability after 30 ticks
+```
+
+Note: I recommend to put last one normal skin's durability.  
 
 ### Custom_Scope_Sound ###
 
@@ -743,6 +780,7 @@ Note: Entities follow monkey bombs.
         Custom_Reload_Sound: <String>-<Double>-<Double>,<etc.>
         Custom_Reload_Complete_Sound: <String>-<Double>-<Double>,<etc.>
         Reload_Skin: <Boolean>
+        Delayed_Reload_Skin: <String>-<Integer>,<etc.>
         Visual_Reload:
             GUI:
                 Use_GUI_To_Select_Visual_Reload: <Boolean>
@@ -771,6 +809,23 @@ Note: ```<Sound>,<Volume>,<Pitch>```
 If ```true``` weapon's skin will be changed on reload.  
 Note: Durability is taken from skins folder from skin ```(WeaponTitle)_(Skin)_Reload```.  
 For example player zooms with weapon named ```Hunting``` which has skin ```Blue``` then CSP takes new durability for weapon from skin ```Hunting_Blue_Reload```.
+
+#### Delayed_Reload_Skin ####
+
+Makes delayed skins changing after reload.  
+Example weapon's name is ```AK-47``` and it has ```Blue``` skin. ```Delayed_Reload_Skin``` value is ```First-10,Second-20,Third-30```.  
+
+Then inside skins folder its like this:  
+
+```
+AK-47_Blue_Reload:
+    Durability:
+        First: 6
+        Second: 7
+        Third: 8 <- That 8 is durability after 30 ticks
+```
+
+Note: I recommend to put last one normal skin's durability.  
 
 ### Visual_Reload ###
 
@@ -876,28 +931,8 @@ Determines if weapon's attributes such as ```unbreakable``` tag should be hidden
 ### Update_Lore ###
 
 Determines new lore for weapon.  
-This node is called when changing held slot to weapon and adding/changing ```Skin```, ```Attachment```, ```Trail```, ```Visual Reload``` or when adding ```StatTrak``` point.
-
-Variables:  
- * #ATTACHMENTS# - Returns weapon's attachments.
- * #SKIN# - Returns weapon's skin.
- * #VISUALRELOAD# - Returns weapon's visual relaod.
- * #TRAIL# - Returns weapon's trail.
- * #HEADSHOT# - Returns amount of damage added to normal damage if headshot.
- * #BACKSTAB# - Returns amount of damage added to normal damage if backstab.
- * #CRITICAL_HIT# - Returns amount of damage added to normal damage if critical hit.
- * #DAMAGE# - Returns amount of normal damage.
- * #AMMO_TYPE# - Returns weapon's ammo type.
- * #ZOOM_AMOUNT# - Returns weapon's zoom amount.
- * #SECOND_ZOOM_AMOUNT# - Returns weapon's second zoom amount.
- * #SPREAD# - Returns weapon's spread.
- * #SNEAK_SPREAD# - Returns weapon's spread while sneaking.
- * #SCOPE_SPREAD# - Returns weapon's spread while zooming.
- * #FIRE_RATE# - Returns weapon's fire rate.
- * #ENERGY_DISTANCE# - Returns weapon's energy projectile distance.
- * #PROJECTILE_SPEED# - Returns weapon's projectile speed.
- * #RELOAD_DURATION# - Returns weapon's reload duration.
- * #RELOAD_AMOUNT# - Returns weapon's reload amount.
+This node is called when changing held slot to weapon and adding/changing ```Skin```, ```Attachment```, ```Trail```, ```Visual Reload``` or when adding ```StatTrak``` point.  
+Note: You might want to use [variables](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus/#variables) with this node.
 
 # *Explode* #
 ```
@@ -1741,3 +1776,141 @@ Silencer:
         - "&c- &7Reduced sound volume &c- &71.0"
         - "&c- &7Reduces damage &c- &73.0"
 ```
+
+```
+Attachment:
+    Attachment_Type: "SCOPE"
+    Increase_Zoom: <Integer>
+    Item:
+        Item_Type: <Integer>:<Byte>
+        Item_Name: <String>
+        Item_Lore:
+        - <String>
+        - <etc.>
+        Item_Durability: <Integer>
+```
+
+Note: This attachment stacks with other same kind of attachments.  
+
+Example:
+```
+Zoom_Increase:
+    Attachment_Type: "SCOPE"
+    Increase_Zoom: 2
+    Item:
+        Item_Type: "359"
+        Item_Name: "&cZoom Increase"
+        Item_Lore:
+        - "&7Stats&c:"
+        - "&c- &7Increase zoom &c- &72"
+```
+
+# *Variables* #
+```
+    Variables:
+        Maxium_Weapon_Weight: <Double>
+        Maxium_Headshot: <Integer>
+        Maxium_Backstab: <Integer>
+        Maxium_Crit: <Integer>
+        Maxium_Hit: <Integer>
+        Maxium_Scope: <Integer>
+        Maxium_Second_Scope: <Integer>
+        Minium_Spread: <Double>
+        Minium_Sneak_Spread: <Double>
+        Minium_Scope_Spread: <Double>
+        Maxium_Fire_Rate: <Integer>
+        Maxium_Reload_Amount: <Integer>
+```
+
+Note: If you want to use stats bar with something it needs to have calculated minium or maxium value for it.  
+Note: Take examples from default weapons ```AK-47_CSP```, ```Olympia_CSP``` and ```Carbine_CSP```  
+Below is a list of variables you can use in ```Update_Lore```.  
+
+ * #ATTACHMENTS# - Returns weapon's attachments.
+  * Returns ```No_Attachments_On_Lore_Update``` if no attachments.
+ * #SKIN# - Returns weapon's skin.
+  * Returns ```No_Skin_On_Lore_Update``` if no skin.
+ * #VISUALRELOAD# - Returns weapon's visual reload.
+  * Returns ```No_Visual_Reload_On_Lore_Update``` if no visual reload.
+ * #TRAIL# - Returns weapon's trail.
+  * Returns ```No_Trail_On_Lore_Update``` if no trail.
+ * #STATTRAK# - Returns weapon's StatTrak points.
+ * #WEIGHT# - Returns weapon's weight.
+  * Requires ```Maxium_Weapon_Weight``` if you want to use stats bar.
+ * #HEADSHOT# - Returns amount of damage added to normal damage if headshot.
+  * Requires ```Maxium_Headshot``` if you want to use stats bar.
+ * #BACKSTAB# - Returns amount of damage added to normal damage if backstab.
+  * Requires ```Maxium_Backstab``` if you want to use stats bar.
+ * #CRITICAL_HIT# - Returns amount of damage added to normal damage if critical hit.
+  * Requires ```Maxium_Crit``` if you want to use stats bar.
+ * #DAMAGE# - Returns amount of normal damage.
+  * Requires ```Maxium_Hit``` if you want to use stats bar.
+ * #AMMO_TYPE# - Returns weapon's ammo type.
+ * #ZOOM_AMOUNT# - Returns weapon's zoom amount.
+  * Requires ```Maxium_Scope``` if you want to use stats bar.
+ * #SECOND_ZOOM_AMOUNT# - Returns weapon's second zoom amount.
+  * Requires ```Maxium_Second_Scope``` if you want to use stats bar.
+ * #SPREAD# - Returns weapon's spread.
+  * Requires ```Minium_Spread``` if you want to use stats bar.
+ * #SNEAK_SPREAD# - Returns weapon's spread while sneaking.
+  * Requires ```Minium_Sneak_Spread``` if you want to use stats bar.
+ * #SCOPE_SPREAD# - Returns weapon's spread while zooming.
+  * Requires ```Minium_Scope_Spread``` if you want to use stats bar.
+ * #FIRE_RATE# - Returns weapon's fire rate.
+  * Requires ```Maxium_Fire_Rate``` if you want to use stats bar.
+ * #ENERGY_DISTANCE# - Returns weapon's energy projectile distance.
+ * #PROJECTILE_SPEED# - Returns weapon's projectile speed.
+ * #RELOAD_DURATION# - Returns weapon's reload duration.
+ * #RELOAD_AMOUNT# - Returns weapon's reload amount.
+  * Requires ```Maxium_Reload_Amount``` if you want to use stats bar.
+
+Few examples:  
+
+This would only have numbers and not stats bar.  
+```
+AK-47:
+    Held:
+        Update_Lore:
+        - "&c- &7Skin &c- &7#SKIN#"
+        - "&c- &7Fire Rate &c- &7#FIRE_RATE#"
+        - "&c- &7Projectile Speed &c- &7#PROJECTILE_SPEED#"
+        - "&c- &7Reload Duration &c- &7#RELOAD_DURATION#"
+        - "&c- &7Reload Amount &c- &7#RELOAD_AMOUNT#"
+    Skin:
+        GUI_Name: "&c- &7Skin &c-"
+        Default_Skin: "NoSkin"
+        Skins: "Blue,Pink,Red"
+    Attachment:
+        Add_Attachment_GUI_Name: "&c- &7Add Attachment &c-"
+        Detach_Attachment_GUI_Name: "&c- &7Detach Attachment &c-"
+        Attachments: "Extended_Clip,Rapid_Fire"
+        Maxium_Amount_Of_Attachments: 1
+```
+
+This would have stats bar for Fire Rate and Reload Amount.  
+```
+AK-47:
+    Held:
+        Update_Lore:
+        - "&c- &7Skin &c- &7#SKIN#"
+        - "&c- &7Fire Rate &c- &7#FIRE_RATE#"
+        - "&c- &7Projectile Speed &c- &7#PROJECTILE_SPEED#"
+        - "&c- &7Reload Duration &c- &7#RELOAD_DURATION#"
+        - "&c- &7Reload Amount &c- &7#RELOAD_AMOUNT#"
+    Skin:
+        GUI_Name: "&c- &7Skin &c-"
+        Default_Skin: "NoSkin"
+        Skins: "Blue,Pink,Red"
+    Attachment:
+        Add_Attachment_GUI_Name: "&c- &7Add Attachment &c-"
+        Detach_Attachment_GUI_Name: "&c- &7Detach Attachment &c-"
+        Attachments: "Extended_Clip,Rapid_Fire"
+        Maxium_Amount_Of_Attachments: 1
+    Variables:
+        Maxium_Fire_Rate: 8
+        Maxium_Reload_Amount: 36
+```
+
+Calculated maxium fire rate like this: inside CrackShot folder ```AK-47```'s ```Fire_Rate``` is ```6```. And since ```AK-47``` can have ```Rapid_Fire``` attachment which ```Increase_Fire_Rate``` is ```2``` then ```AK-47```'s maxium fire rate is ```8```.  
+
+Calculated maxium reload amount like this: inside CrackShot folder ```AK-47```'s ```Reload_Amount``` is ```30```. And since ```AK-47``` can have ```Extended_Clip``` attachment which ```Increase_Capacity_Per_Clip``` is ```6``` then ```AK-47```'s maxium reload amount is ```36```.  
