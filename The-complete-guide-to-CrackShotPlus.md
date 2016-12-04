@@ -1696,13 +1696,13 @@ Laser_Sight:
     Decrease_ZX_Spread_While_Standing_Or_Walking: 0.03
     Item:
         Item_Type: "359"
-        Item_Name: "&cGrip"
+        Item_Name: "&cLaser Sight"
         Item_Lore:
         - "&7Stats&c:"
         - "&c- &7Decrease spread &c-"
-        - " &c- &7While not touching ground &c- &70.0"
-        - " &c- &7While sprinting &c- &70.005"
-        - " &c- &7While sneaking &c- &70.01"
-        - " &c- &7While zooming &c- &70.1"
-        - " &c- &7While standing or walking &c- &70.15"
+        - " &c- &7While not touching ground &c- &Y 0.012 ZX 0.05"
+        - " &c- &7While sprinting &c- &7Y 0.01 ZX 0.04"
+        - " &c- &7While sneaking &c- &7Y 0.006 ZX 0.006"
+        - " &c- &7While zooming &c- &7Y 0.004 ZX 0.01"
+        - " &c- &7While standing or walking &c- &7Y 0.008 ZX 0.03"
 ```
