@@ -1781,6 +1781,7 @@ Silencer:
 Attachment:
     Attachment_Type: "SCOPE"
     Increase_Zoom: <Integer>
+    Night_Vision: <Boolean>
     Item:
         Item_Type: <Integer>:<Byte>
         Item_Name: <String>
@@ -1797,12 +1798,14 @@ Example:
 Zoom_Increase:
     Attachment_Type: "SCOPE"
     Increase_Zoom: 2
+    Night_Vision: false
     Item:
         Item_Type: "359"
         Item_Name: "&cZoom Increase"
         Item_Lore:
         - "&7Stats&c:"
         - "&c- &7Increase zoom &c- &72"
+        - "&c- &7Night vision &c- &7false"
 ```
 
 # *Variables* #
