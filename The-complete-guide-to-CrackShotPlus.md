@@ -1863,6 +1863,8 @@ Below is a list of variables you can use in ```Update_Lore```.
  * #RELOAD_DURATION# - Returns weapon's reload duration.
  * #RELOAD_AMOUNT# - Returns weapon's reload amount.
   * Requires ```Maxium_Reload_Amount``` if you want to use stats bar.
+ * #DAMAGE_MULTIPLIER# - Returns weapon's explosion damage multiplier.
+ * #EXPLOSION_RADIUS# - Returns weapon's explosion radius.
 
 Few examples:  
 
