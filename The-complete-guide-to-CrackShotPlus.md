@@ -1047,6 +1047,8 @@ Note: Entities follow monkey bombs.
         GUI_Name: <String>
         Default_Skin: <String>
         Skins: <String>,<etc.>
+        Change_Trail: <Boolean>
+        Change_Visual_Reload: <Boolean>
 ```
 
 ## Understading how skins work ##
@@ -1075,6 +1077,18 @@ For example player zooms with weapon named ```Hunting``` which has skin ```Red``
 Determines the skins which can be added for weapon.  
 Note: For multiple skins put ```,``` between them. For example ```Skins: "Skin1,Skin2,Skin3"```  
 Note: Skin names are decided inside skins folder.  
+
+### Change_Trail ###
+
+If ```true``` weapon's trail will be changed/added on skin add.  
+For example weapon's name is ```AK-47``` and player is adding ```Blue``` skin for it. Then CSP takes new trail for weapon from trail named ```AK-47_Blue_Trail```  
+Note: Take example from CSP default weapon ```AK-47_CSP```.  
+
+### Change_Visual_Reload ###
+
+If ```true``` weapon's visual reload will be changed/added on skin add.  
+For example weapon's name is ```AK-47``` and player is adding ```Red``` skin for it. Then CSP takes new visual reload for weapon from visual reload named ```AK-47_Red_Visual_Reload```  
+Note: Take example from CSP default weapon ```AK-47_CSP```.  
 
 #### Skin Folder ####
 
