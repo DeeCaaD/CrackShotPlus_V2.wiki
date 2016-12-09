@@ -1095,6 +1095,10 @@ Note: Take example from CSP default weapon ```AK-47_CSP```.
 ```
 Skins:
     Durability: <Integer>
+    Crafting:
+        Amount: <Integer>
+        Shaped_Recipe: <Boolean>
+        Recipe: <String>
     Item:
         Item_Type: <Integer>:<Byte>
         Item_Name: <String>
@@ -1106,6 +1110,11 @@ Skins:
 
 This were an example of things which weapon can have using skins.  
 Note: ```Durability``` determines weapon's durability while using skin.  
+Crafting works like in [CrackShot](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#crafting):  
+ * Amount = Quantity  
+ * Shaped_Recipe = Shaped  
+ * Recipe = Ingredients  
+
 Item is always necessary for skins. However ```Default_Skin```(s) doesn't need to have chosen Item. Only actual skins.  
 
 Examples:
@@ -1213,7 +1222,12 @@ Determines the maxium amount of attachments which can be added for this gun.
 #### Attachments Folder ####
 
 Item is always necessary for attachments.  
-Note: Node ```Attachments_Which_Denies``` is used to prevent players from adding attachment to weapon which has some of the attachments listed in ```Attachments_Which_Denies```
+Crafting works like in [CrackShot](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#crafting):  
+ * Amount = Quantity  
+ * Shaped_Recipe = Shaped  
+ * Recipe = Ingredients  
+
+Note: Node ```Attachments_Which_Denies``` is used to prevent players from adding attachment to weapon which has some of the attachments listed in ```Attachments_Which_Denies```  
 
 ```
 Attachment:
@@ -1224,6 +1238,10 @@ Attachment:
     Lose_Control_Distance: <Integer>
     Lose_Control_Time: <Integer>
     Lost_Control_Message: <String>
+    Crafting:
+        Amount: <Integer>
+        Shaped_Recipe: <Boolean>
+        Recipe: <String>
     Item:
         Item_Type: <Integer>:<Byte>
         Item_Name: <String>
@@ -1266,6 +1284,10 @@ Attachment:
     Message_To_Victim: <String>
     Lose_Control_Time: <Integer>
     Lost_Control_Message: <String>
+    Crafting:
+        Amount: <Integer>
+        Shaped_Recipe: <Boolean>
+        Recipe: <String>
     Item:
         Item_Type: <Integer>:<Byte>
         Item_Name: <String>
@@ -1305,6 +1327,10 @@ Attachment:
     Decrese_Velocity_Per_Bounce: <Double>
     Minium_Velocity: <Double>
     Bounce_Amount: <Integer>
+    Crafting:
+        Amount: <Integer>
+        Shaped_Recipe: <Boolean>
+        Recipe: <String>
     Item:
         Item_Type: <Integer>:<Byte>
         Item_Name: <String>
@@ -1340,6 +1366,10 @@ Attachment:
     Attachment_Type: "STATTRAK"
     Attachments_Which_Denies: <String>,<etc.>
     Only_Player_Kill: <Boolean>
+    Crafting:
+        Amount: <Integer>
+        Shaped_Recipe: <Boolean>
+        Recipe: <String>
     Item:
         Item_Type: <Integer>:<Byte>
         Item_Name: <String>
@@ -1369,6 +1399,10 @@ Attachment:
     Attachment_Type: "EXTENDED_CLIP"
     Attachments_Which_Denies: <String>,<etc.>
     Increase_Capacity_Per_Clip: <Integer>
+    Crafting:
+        Amount: <Integer>
+        Shaped_Recipe: <Boolean>
+        Recipe: <String>
     Item:
         Item_Type: <Integer>:<Byte>
         Item_Name: <String>
@@ -1399,6 +1433,10 @@ Attachment:
     Attachment_Type: "WEIGHT"
     Attachments_Which_Denies: <String>,<etc.>
     Decrease_Weapon_Weight: <Double>
+    Crafting:
+        Amount: <Integer>
+        Shaped_Recipe: <Boolean>
+        Recipe: <String>
     Item:
         Item_Type: <Integer>:<Byte>
         Item_Name: <String>
@@ -1430,6 +1468,10 @@ Attachment:
     Attachment_Type: "HEADSHOT"
     Attachments_Which_Denies: <String>,<etc.>
     Increase_Damage: <Double>
+    Crafting:
+        Amount: <Integer>
+        Shaped_Recipe: <Boolean>
+        Recipe: <String>
     Item:
         Item_Type: <Integer>:<Byte>
         Item_Name: <String>
@@ -1460,6 +1502,10 @@ Attachment:
     Attachment_Type: "BACKSTAB"
     Attachments_Which_Denies: <String>,<etc.>
     Increase_Damage: <Double>
+    Crafting:
+        Amount: <Integer>
+        Shaped_Recipe: <Boolean>
+        Recipe: <String>
     Item:
         Item_Type: <Integer>:<Byte>
         Item_Name: <String>
@@ -1490,6 +1536,10 @@ Attachment:
     Attachment_Type: "CRITICAL_HIT"
     Attachments_Which_Denies: <String>,<etc.>
     Increase_Damage: <Double>
+    Crafting:
+        Amount: <Integer>
+        Shaped_Recipe: <Boolean>
+        Recipe: <String>
     Item:
         Item_Type: <Integer>:<Byte>
         Item_Name: <String>
@@ -1520,6 +1570,10 @@ Attachment:
     Attachment_Type: "HIT"
     Attachments_Which_Denies: <String>,<etc.>
     Increase_Damage: <Double>
+    Crafting:
+        Amount: <Integer>
+        Shaped_Recipe: <Boolean>
+        Recipe: <String>
     Item:
         Item_Type: <Integer>:<Byte>
         Item_Name: <String>
@@ -1549,6 +1603,10 @@ Attachment:
     Attachment_Type: "INCENDIARY"
     Attachments_Which_Denies: <String>,<etc.>
     Incendiary_Time: <Integer>
+    Crafting:
+        Amount: <Integer>
+        Shaped_Recipe: <Boolean>
+        Recipe: <String>
     Item:
         Item_Type: <Integer>:<Byte>
         Item_Name: <String>
@@ -1578,6 +1636,10 @@ Flame_Gun:
 Attachment:
     Attachment_Type: "ATTACHMENT_TOGGLE"
     Attachments_Which_Denies: <String>,<etc.>
+    Crafting:
+        Amount: <Integer>
+        Shaped_Recipe: <Boolean>
+        Recipe: <String>
     Item:
         Item_Type: <Integer>:<Byte>
         Item_Name: <String>
@@ -1607,6 +1669,10 @@ Attachment:
     Attachment_Type: "ATTACHMENT"
     Attachments_Which_Denies: <String>,<etc.>
     CS_Attachment: <String>
+    Crafting:
+        Amount: <Integer>
+        Shaped_Recipe: <Boolean>
+        Recipe: <String>
     Item:
         Item_Type: <Integer>:<Byte>
         Item_Name: <String>
@@ -1637,6 +1703,10 @@ Bouncing_Gun:
 Attachment:
     Attachment_Type: "RAPID_FIRE"
     Increase_Fire_Rate: <Integer>
+    Crafting:
+        Amount: <Integer>
+        Shaped_Recipe: <Boolean>
+        Recipe: <String>
     Item:
         Item_Type: <Integer>:<Byte>
         Item_Name: <String>
@@ -1670,6 +1740,10 @@ Attachment:
     Decrease_Spread_While_Sneaking: <Double>
     Decrease_Spread_While_Zooming: <Double>
     Decrease_Spread_While_Standing_Or_Walking: <Double>
+    Crafting:
+        Amount: <Integer>
+        Shaped_Recipe: <Boolean>
+        Recipe: <String>
     Item:
         Item_Type: <Integer>:<Byte>
         Item_Name: <String>
@@ -1717,6 +1791,10 @@ Attachment:
     Decrease_ZX_Spread_While_Zooming: <Double>
     Decrease_Y_Spread_While_Standing_Or_Walking: <Double>
     Decrease_ZX_Spread_While_Standing_Or_Walking: <Double>
+    Crafting:
+        Amount: <Integer>
+        Shaped_Recipe: <Boolean>
+        Recipe: <String>
     Item:
         Item_Type: <Integer>:<Byte>
         Item_Name: <String>
@@ -1762,6 +1840,10 @@ Attachment:
     Hide_Trails: <Boolean>
     Reduce_Sound_Volume: <Double>
     Reduce_Damage: <Double>
+    Crafting:
+        Amount: <Integer>
+        Shaped_Recipe: <Boolean>
+        Recipe: <String>
     Item:
         Item_Type: <Integer>:<Byte>
         Item_Name: <String>
@@ -1796,6 +1878,10 @@ Attachment:
     Attachment_Type: "SCOPE"
     Increase_Zoom: <Integer>
     Night_Vision: <Boolean>
+    Crafting:
+        Amount: <Integer>
+        Shaped_Recipe: <Boolean>
+        Recipe: <String>
     Item:
         Item_Type: <Integer>:<Byte>
         Item_Name: <String>
