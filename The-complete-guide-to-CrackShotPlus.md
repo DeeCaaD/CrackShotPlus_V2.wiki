@@ -1839,6 +1839,7 @@ Attachment:
     Attachment_Type: "SILENCER"
     Hide_Trails: <Boolean>
     Reduce_Sound_Volume: <Double>
+    Change_Sounds: <String>
     Reduce_Damage: <Double>
     Crafting:
         Amount: <Integer>
@@ -1855,6 +1856,7 @@ Attachment:
 
 Note: This attachment stacks with other same kind of attachments.  
 Note: Supports custom sounds also.  
+Note: ```Change_Sounds``` changes custom shoot sound if used else it uses CrackShot [own](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#customizable-sounds-) sound playing system.  
 
 Example:
 ```
