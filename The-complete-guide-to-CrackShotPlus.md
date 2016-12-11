@@ -935,6 +935,7 @@ Item is only used and necessary if you are using Visual Reload GUI.
 
  * Enable_Ammo_Removing
   * If ```true``` player can remove ammo from weapon using GUI which opens by command ```ammo_remove```.
+  * Note: When ammo is removed player will receive ammo as item if its set in CrackShot configurations.
  * GUI_Name
   * Determines ammo removing GUI's name.  
   * Note: Don't never use same GUI name in any node expect in same.  
