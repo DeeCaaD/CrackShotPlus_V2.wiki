@@ -95,6 +95,17 @@ If node is asking boolean it is always necessary to put it's value to ```true```
         Bullet_Drop:
             Maxium_Distance_To_Targeted_Block: <Integer>
             Drop_Bullet_Above_Amount: <Integer>
+        Delay_Bar:
+            Left_Color: <String>
+            Right_Color: <String>
+            Symbol: <String>
+            Symbol_Amount: <Integer>
+            Action_Bar: <String>
+            Title: <String>
+            Subtitle: <String>
+            End_Action_Bar: <String>
+            End_Title: <String>
+            End_Subtitle: <String>
 ```
 
 #### Invisible_Projectiles ####
@@ -419,6 +430,20 @@ While_Not_Touching_Ground:
   * Determines maxium distance from where block can be taken for bullet to drop.
  * Drop_Bullet_Above_Amount
   * Determines how many blocks above bullet is droppen from chosen block.
+
+### Delay_Bar ###
+
+This works almost exactly like visual reload(take a look into it if you haven't yet), but time is taken from weapon's CrackShot node ```Delay_Between_Shots```.  
+Note these in ```Action_Bar```, ```Title``` and ```Subtitle```:  
+ * These messages are sent during delay is active.
+ * ```#WEAPON#``` is replaced to weapon's name.
+ * ```#BAR#``` is replaced to your chosen ```Symbol```, ```Symbol_Amount```, etc.
+ * ```#TIME#``` is replaced to time left in delay.  
+
+Note these in ```End_Action_Bar```, ```End_Title``` and ```End_Subtitle```:  
+ * These messages are sent when delay has ended.
+ * ```#WEAPON#``` is replaced to weapon's name.
+ * ```#SLOT#``` is replaced to integer of slot where weapon's delay ended.
 
 # *Scope* #
 ```
@@ -787,6 +812,9 @@ Note: Entities follow monkey bombs.
                 Default_Visual_Reload: <String>
                 GUI_Name: <String>
             Visual_Reload: <String>
+        Ammo:
+            Enable_Ammo_Removing: <Boolean>
+            GUI_Name: <String>
 ```
 
 ### Custom_Pre_Reload_Sound ###
@@ -902,6 +930,15 @@ Gray_Reload:
 ```
 
 Item is only used and necessary if you are using Visual Reload GUI.
+
+### Ammo ###
+
+ * Enable_Ammo_Removing
+  * If ```true``` player can remove ammo from weapon using GUI which opens by command ```ammo_remove```.
+ * GUI_Name
+  * Determines ammo removing GUI's name.  
+  * Note: Don't never use same GUI name in any node expect in same.  
+  * **TIP;** You can change GUI names without making actual seeable change by changing this ```GUI_Name: "&c- &7Ammo Inv &c-"``` to ```GUI_Name: "&c&c- &7Ammo Inv &c-"```  
 
 # *Held* #
 ```
