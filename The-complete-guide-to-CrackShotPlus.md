@@ -2008,6 +2008,7 @@ Below is a list of variables you can use in ```Update_Lore```.
   * Requires ```Maxium_Reload_Amount``` if you want to use stats bar.
  * #DAMAGE_MULTIPLIER# - Returns weapon's explosion damage multiplier.
  * #EXPLOSION_RADIUS# - Returns weapon's explosion radius.
+ * #BURST_FIRE_AMOUNT# - Returns weapon's burst fire amount.
 
 Few examples:  
 
