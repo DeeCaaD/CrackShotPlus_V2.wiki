@@ -229,7 +229,8 @@ EnergyTrail:
 
 This were an example of things which weapon which is using energy can have for trails.  
 Only ```Trail``` and ```Trail_Radius``` is necessary for energy trail to work others are just extra.  
-Item is only used and necessary if you are using Trail GUI.
+Item is only used and necessary if you are using Trail GUI.  
+```Trail_Go_Through``` can be ```all```, ```none```, ```entities``` or ```walls```.  
 
 Examples:
 
