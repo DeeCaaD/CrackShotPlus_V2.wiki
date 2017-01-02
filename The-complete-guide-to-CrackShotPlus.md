@@ -231,6 +231,10 @@ This were an example of things which weapon which is using energy can have for t
 Only ```Trail``` and ```Trail_Radius``` is necessary for energy trail to work others are just extra.  
 Item is only used and necessary if you are using Trail GUI.  
 ```Trail_Go_Through``` can be ```all```, ```none```, ```entities``` or ```walls```.  
+ * ```all``` means trails can go thru entities and walls  
+ * ```none``` means trails can't go thru entities or walls  
+ * ```entities``` means trails can go thru entities, but not walls  
+ * ```walls``` means trails can go thru walls, but not entities  
 
 Examples:
 
