@@ -1,0 +1,170 @@
+# *Damage* #
+```
+    Damage:
+        Damage_Hologram_Format: <String>
+        No_Knockback:
+            Affect_Players: <Boolean>
+            Affect_Mobs_And_Animals: <Boolean>
+        Title_And_Subtitle:
+            Shooter:
+                Headshot:
+                    Title: <String>
+                    Subtitle: <String>
+                Backstab:
+                    Title: <String>
+                    Subtitle: <String>
+                Critical_Hit:
+                    Title: <String>
+                    Subtitle: <String>
+                Hit:
+                    Title: <String>
+                    Subtitle: <String>
+            Victim:
+                Headshot:
+                    Title: <String>
+                    Subtitle: <String>
+                Backstab:
+                    Title: <String>
+                    Subtitle: <String>
+                Critical_Hit:
+                    Title: <String>
+                    Subtitle: <String>
+                Hit:
+                    Title: <String>
+                    Subtitle: <String>
+        Spawn_Firework:
+            Shape: <String>
+            Color: <Integer>-<Integer>-<Integer>
+            Flicker: <Boolean>
+        Custom_Sounds:
+            Shooter_Location:
+                Headshot: <String>-<Double>-<Double>,<etc.>
+                Backstab: <String>-<Double>-<Double>,<etc.>
+                Critical_Hit: <String>-<Double>-<Double>,<etc.>
+                Hit: <String>-<Double>-<Double>,<etc.>
+            Victim_Location:
+                Headshot: <String>-<Double>-<Double>,<etc.>
+                Backstab: <String>-<Double>-<Double>,<etc.>
+                Critical_Hit: <String>-<Double>-<Double>,<etc.>
+                Hit: <String>-<Double>-<Double>,<etc.>
+        Damage_Increase_Based_On_Armor:
+            Helmet:
+                LEATHER_HELMET: <Double>
+                IRON_HELMET: <Double>
+                CHAINMAIL_HELMET: <Double>
+                GOLD_HELMET: <Double>
+                DIAMOND_HELMET: <Double>
+            Chestplate:
+                LEATHER_CHESTPLATE: <Double>
+                IRON_CHESTPLATE: <Double>
+                CHAINMAIL_CHESTPLATE: <Double>
+                GOLD_CHESTPLATE: <Double>
+                DIAMOND_CHESTPLATE: <Double>
+            Leggings:
+                LEATHER_LEGGINGS: <Double>
+                IRON_LEGGINGS: <Double>
+                CHAINMAIL_LEGGINGS: <Double>
+                GOLD_LEGGINGS: <Double>
+                DIAMOND_LEGGINGS: <Double>
+            Boots:
+                LEATHER_BOOTS: <Double>
+                IRON_BOOTS: <Double>
+                CHAINMAIL_BOOTS: <Double>
+                GOLD_BOOTS: <Double>
+                DIAMOND_BOOTS: <Double>
+```
+
+### Damage_Hologram_Format ###
+
+Choose format for damage hologram.  
+Note: ```#DAMAGE#``` is replaced to damage amount.
+
+### No_Knockback ###
+
+ * Affect_Players
+  * If ```true``` then players wont get knocked from this weapon.
+ * Affect_Mobs_And_Animals
+  * If ```true``` then mobs or animals wont get knocked from this weapon.
+  * Note: This node doesn't work perfectly for mobs and animals. It works perfectly only for players.
+
+### Title_And_Subtitle ###
+
+ * Shooter
+  * Shows title and/or subtitle for shooter based on circumstance.
+  * Note:
+    * ```#DAMAGE#``` is replaced to damage amount.
+    * ```#SHOOTER#``` is replaced to shooter's name.
+    * ```#VICTIM#``` is replaced to victim's name.
+ * Victim
+  * Shows title and/or subtitle for victim based on circumstance.
+  * Note:
+    * ```#DAMAGE#``` is replaced to damage amount.
+    * ```#SHOOTER#``` is replaced to shooter's name.
+    * ```#VICTIM#``` is replaced to victim's name.
+
+### Spawn_Firework ###
+
+Example taken from ```Bazooka``` weapon.
+```
+Shape: "BALL"
+Color: "5-5-5"
+Flicker: false
+```
+
+ * Shape
+  * Determines the shape of firework.
+  * Note: Valid shapes are ```BALL```, ```BALL_LARGE```, ```BURST```, ```CREEPER``` and ```STAR```
+ * Color
+  * Determines firework's color from RGB
+  * Note: ```R-G-B```, every value needs to be between ```0``` and ```255```.
+  * [You can use this to find right colors](http://www.colorschemer.com/online.html)
+ * Flicker
+  * If ```true``` then firework's flicker will be enabled.
+
+### Custom_Sounds ###
+
+ * Shooter_Location
+  * Plays custom sound based on circumstance at shooter's location.
+  * Note: Note: ```<Sound>,<Volume>,<Pitch>```  
+ * Victim_Location
+  * Plays custom sound based on circumstance at victim's location.
+  * Note: Note: ```<Sound>,<Volume>,<Pitch>```  
+
+### Damage_Increase_Based_On_Armor ###
+
+Example taken from ```Gauss``` weapon.
+```
+Helmet:
+    LEATHER_HELMET: 1
+    IRON_HELMET: 2
+    CHAINMAIL_HELMET: 3
+    GOLD_HELMET: 4
+    DIAMOND_HELMET: 5
+Chestplate:
+    LEATHER_CHESTPLATE: 1
+    IRON_CHESTPLATE: 2
+    CHAINMAIL_CHESTPLATE: 4
+    GOLD_CHESTPLATE: 5
+    DIAMOND_CHESTPLATE: 7
+Leggings:
+    LEATHER_LEGGINGS: 1
+    IRON_LEGGINGS: 2
+    CHAINMAIL_LEGGINGS: 3
+    GOLD_LEGGINGS: 4
+    DIAMOND_LEGGINGS: 5
+Boots:
+    LEATHER_BOOTS: 1
+    IRON_BOOTS: 2
+    CHAINMAIL_BOOTS: 3
+    GOLD_BOOTS: 4
+    DIAMOND_BOOTS: 5
+```
+
+ * Helmet
+  * Increases damage based on what helmet victim is wearing.
+ * Chestplate
+  * Increases damage based on what chestplate victim is wearing.
+ * Leggings
+  * Increases damage based on what leggings victim is wearing.
+ * Boots
+  * Increases damage based on what boots victim is wearing.
