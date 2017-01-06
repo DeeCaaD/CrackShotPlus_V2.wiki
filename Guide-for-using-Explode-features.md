@@ -1,4 +1,3 @@
-# *Explode* #
 ```
     Explode:
         Custom_Sounds:
