@@ -96,7 +96,7 @@ Attachment:
         Item_Durability: <Integer>
 ```
 
-Check [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#projectile_control) if you want to use this attachment.  
+Check [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#projectile_control) if you want to use this attachment.  
 Note: Don't let weapons have multiple this kind of attachments.  
 
 Example:
@@ -142,7 +142,7 @@ Attachment:
         Item_Durability: <Integer>
 ```
 
-Check [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#homing_projectiles) if you want to use this attachment.  
+Check [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#homing_projectiles) if you want to use this attachment.  
 Note: Don't let weapons have multiple this kind of attachments.  
 
 Example:
@@ -185,7 +185,7 @@ Attachment:
         Item_Durability: <Integer>
 ```
 
-Check [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#bouncing_projectiles) if you want to use this attachment.  
+Check [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#bouncing_projectiles) if you want to use this attachment.  
 Note: Don't let weapons have multiple this kind of attachments.  
 
 Example:
@@ -291,7 +291,7 @@ Attachment:
         Item_Durability: <Integer>
 ```
 
-If using ```WEIGHT``` attachment type weapon needs to have [weapon weight](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#weapon_weight) also.
+If using ```WEIGHT``` attachment type weapon needs to have [weapon weight](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Held-features#weapon_weight) also.
 For example weapon's ```Weapon_Weight``` is ```-0.03```. Player adds ```WEIGHT``` attachment to weapon which ```Decrease_Weapon_Weight``` is ```0.01``` then weapon's weight will be ```-0.02```.  
 Note: This attachment stacks with other same kind of attachments.  
 
@@ -494,7 +494,7 @@ Attachment:
         Item_Durability: <Integer>
 ```
 
-Check [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#disable_using_cs_attachment_without_csp_attachment) if you want to use this attachment.  
+Check [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Attachments-feature#disable_using_cs_attachment_without_csp_attachment) if you want to use this attachment.  
 Note: If weapon has many this kind of attachments, it doesn't matter, but it isn't recommended to let weapons have multiple this kind of attachments. One is already enough to let players change to CrackShot attachment.  
 
 Example:
