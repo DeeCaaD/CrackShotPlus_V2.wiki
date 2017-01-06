@@ -1,4 +1,3 @@
-# *Skin* #
 ```
     Skin:
         GUI_Name: <String>
