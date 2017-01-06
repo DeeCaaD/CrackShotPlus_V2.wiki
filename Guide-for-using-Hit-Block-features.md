@@ -1,4 +1,3 @@
-# *Hit Block* #
 ```
     Hit_Block:
         Block_Crack_Animation:
