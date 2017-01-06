@@ -1,4 +1,3 @@
-# *Damage* #
 ```
     Damage:
         Damage_Hologram_Format: <String>
