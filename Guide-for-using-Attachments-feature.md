@@ -74,6 +74,8 @@ Crafting works like in [CrackShot](https://github.com/Shampaggon/CrackShot/wiki/
 
 Note: Node ```Attachments_Which_Denies``` is used to prevent players from adding attachment to weapon which has some of the attachments listed in ```Attachments_Which_Denies```  
 
+## *PROJECTILE_CONTROL* ##
+
 ```
 Attachment:
     Attachment_Type: "PROJECTILE_CONTROL"
@@ -118,6 +120,7 @@ Projectile_Control:
         - "&c- &7Lose control time &c- &77s"
 ```
 
+## *HOMING_PROJECTILES* ##
 
 ```
 Attachment:
@@ -165,6 +168,8 @@ Homing_Projectiles:
         - "&c- &7Crosshair to lock &c- &7FALSE"
 ```
 
+## *BOUNCING_PROJECTILES* ##
+
 ```
 Attachment:
     Attachment_Type: "BOUNCING_PROJECTILES"
@@ -206,6 +211,8 @@ Bouncing_Projectiles:
         - "&c- &7Bounce amount &c- &73"
 ```
 
+## *STATTRAK* ##
+
 ```
 Attachment:
     Attachment_Type: "STATTRAK"
@@ -238,6 +245,8 @@ StatTrak:
         - "&7Stats&c:"
         - "&c- &7Only player kills count &c- &7TRUE"
 ```
+
+## *EXTENDED_CLIP* ##
 
 ```
 Attachment:
@@ -272,6 +281,8 @@ Extended_Clip:
         - "&7Stats&c:"
         - "&c- &7Increases capacity &c- &76"
 ```
+
+## *WEIGHT* ##
 
 ```
 Attachment:
@@ -308,6 +319,8 @@ Lightweight:
         - "&c- &7Decrease weapon weight &c- &70.01"
 ```
 
+## *HEADSHOT* ##
+
 ```
 Attachment:
     Attachment_Type: "HEADSHOT"
@@ -341,6 +354,8 @@ High_Caliber_Rounds:
         - "&7Stats&c:"
         - "&c- &7Increases headshot damage &c- &76.0"
 ```
+
+## *BACKSTAB* ##
 
 ```
 Attachment:
@@ -376,6 +391,8 @@ Backstabber:
         - "&c- &7Increases backstab damage &c- &77.0"
 ```
 
+## *CRITICAL_HIT* ##
+
 ```
 Attachment:
     Attachment_Type: "CRITICAL_HIT"
@@ -410,6 +427,8 @@ Critical_Hit_Addon:
         - "&c- &7Increases critical hit damage &c- &74.0"
 ```
 
+## *HIT* ##
+
 ```
 Attachment:
     Attachment_Type: "HIT"
@@ -429,6 +448,7 @@ Attachment:
 ```
 
 Note: This attachment stacks with other same kind of attachments.  
+Note: This attachment affects all kind of damage cause by CrackShot (explosions, energy, projectiles).
 
 Example:
 ```
@@ -442,6 +462,8 @@ FMJ:
         - "&7Stats&c:"
         - "&c- &7Increases damage &c- &72.0"
 ```
+
+## *INCENDIARY* ##
 
 ```
 Attachment:
@@ -477,6 +499,8 @@ Flame_Gun:
         - "&c- &7Makes victims burn &c- &7TRUE"
 ```
 
+## *ATTACHMENT_TOGGLE* ##
+
 ```
 Attachment:
     Attachment_Type: "ATTACHMENT_TOGGLE"
@@ -508,6 +532,8 @@ Grenade_Launcher:
         - "&7Stats&c:"
         - "&c- &7Access to grenade launcher &c- &7TRUE"
 ```
+
+## *ATTACHMENT* ##
 
 ```
 Attachment:
@@ -544,6 +570,8 @@ Bouncing_Gun:
         - "&c- &7Access to bouncing gun attachment &c- &7TRUE"
 ```
 
+## *RAPID_FIRE* ##
+
 ```
 Attachment:
     Attachment_Type: "RAPID_FIRE"
@@ -576,6 +604,8 @@ Rapid_Fire:
         - "&7Stats&c:"
         - "&c- &7Increases fire rate &c- &72"
 ```
+
+## *SPREAD* ##
 
 ```
 Attachment:
@@ -622,6 +652,8 @@ Grip:
         - " &c- &7While zooming &c- &70.1"
         - " &c- &7While standing or walking &c- &70.15"
 ```
+
+## *CUSTOM_SPREAD* ##
 
 ```
 Attachment:
@@ -679,6 +711,8 @@ Laser_Sight:
         - " &c- &7While standing or walking &c- &7Y 0.008 ZX 0.03"
 ```
 
+## *SILENCER* ##
+
 ```
 Attachment:
     Attachment_Type: "SILENCER"
@@ -719,6 +753,8 @@ Silencer:
         - "&c- &7Reduced sound volume &c- &71.0"
         - "&c- &7Reduces damage &c- &73.0"
 ```
+
+## *SCOPE* ##
 
 ```
 Attachment:
