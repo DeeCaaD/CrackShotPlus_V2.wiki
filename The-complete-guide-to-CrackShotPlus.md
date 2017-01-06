@@ -34,6 +34,7 @@ If node is asking boolean it is always necessary to put it's value to ```true```
 ```
     Shoot:
         Invisible_Projectiles: <Boolean>
+        Disabled_Regions: <String>,<String>,<etc.>
         Delayed_Shoot_Skin: <String>-<Integer>,<etc.>
         Custom_Prepare_Shoot_Sound: <String>-<Double>-<Double>,<etc.>
         Custom_Pre_Shoot_Sound: <String>-<Double>-<Double>,<etc.>
@@ -112,6 +113,11 @@ If node is asking boolean it is always necessary to put it's value to ```true```
 
 If ```true``` shot projectiles will be hidden.  
 Note: Only works for projectiles such as ```arrow```, ```snowball```, ```egg```.  
+
+#### Disabled_Regions ####
+
+Determines in which regions weapon can't shoot.  
+Note: WorldGuard regions  
 
 #### Delayed_Shoot_Skin ####
 
