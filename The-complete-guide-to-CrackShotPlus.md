@@ -232,7 +232,7 @@ WITCH_MAGIC
 
 # *List Of Entity Types* #
 
-¨```
+```
 BAT
 BLAZE
 CAVE_SPIDER
@@ -280,4 +280,4 @@ WOLF
 ZOMBIE
 ZOMBIE_HORSE
 ZOMBIE_VILLAGER
-```
+```  
