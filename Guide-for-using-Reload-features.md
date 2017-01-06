@@ -1,4 +1,3 @@
-# *Reload* #
 ```
     Reload:
         Custom_Pre_Reload_Sound: <String>-<Double>-<Double>,<etc.>
