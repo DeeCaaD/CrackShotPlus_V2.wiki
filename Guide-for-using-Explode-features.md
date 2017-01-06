@@ -49,7 +49,7 @@ Note: Entities follow monkey bombs.
 
  * Entity_Type
   * Determines monkey bomb entity type.
-  * Note: [Here](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/List-of-entity-types) is list of entity types.
+  * Note: [Here](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#list-of-entity-types) is list of entity types.
  * Lasts_Before_Dying
   * Determines how long monkey bomb lasts before it dies.
  * Radius
