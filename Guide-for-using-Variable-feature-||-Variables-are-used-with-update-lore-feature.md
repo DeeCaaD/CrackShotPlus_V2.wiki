@@ -1,4 +1,3 @@
-# *Variables* #
 ```
     Variables:
         Maxium_Weapon_Weight: <Double>
