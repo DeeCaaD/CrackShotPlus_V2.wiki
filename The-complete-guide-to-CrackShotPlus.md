@@ -11,6 +11,13 @@
 * [Attachment](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus/#attachment)
 * [Variables](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus/#variables)
 
+# Other #
+* [Frequently Asked Questions](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#frequently-asked-questions)
+* [Permissions](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#permissions)
+* [CrackShotPlus API](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#crackshotplus-api)
+* [List Of Trails](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#list-of-trails)
+* [List Of Entity Types](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#list-of-entity-types)
+
 # *Getting started* #
 
 #### Strings and lists ####
@@ -29,6 +36,12 @@ If node is asking integer it is always necessary to put it's value like some of 
 #### Boolean ####
 
 If node is asking boolean it is always necessary to put it's value to ```true``` or ```false```.  
+
+#### Features ####
+
+There are some features which doesn't work in 1.8.  
+ * Resource Pack
+ * Skins
 
 # *Frequently Asked Questions* #
 
