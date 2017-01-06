@@ -1,4 +1,3 @@
-# *Held* #
 ```
     Held:
         Custom_Held_Sound: <String>-<Double>-<Double>,<etc.>
