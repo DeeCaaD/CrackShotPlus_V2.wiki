@@ -170,6 +170,7 @@ PiercedSmoke:
         Particle_Count: 3
 ```
 
+```Trail_Color``` uses RGB values. In this ```Rainbow``` example values are random because that random makes trail rainbow. For example ```Trail_Color: "0-0-0"``` would be black.
 ```
 Rainbow:
     Trail: "COLOURED_DUST"
@@ -223,6 +224,7 @@ PiercedMagic:
 
 ```
 
+```Trail_Color``` uses RGB values. In this ```StraightRainbow``` example values are random because that random makes trail rainbow. For example ```Trail_Color: "0-0-0"``` would be black.
 ```
 StraightRainbow:
     Trail: "COLOURED_DUST"
