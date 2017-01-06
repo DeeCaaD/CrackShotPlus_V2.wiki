@@ -1,4 +1,3 @@
-# *Scope* #
 ```
     Scope:
         Pumpkin_On_Zoom: <Boolean>
