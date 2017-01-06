@@ -293,4 +293,270 @@ WOLF
 ZOMBIE
 ZOMBIE_HORSE
 ZOMBIE_VILLAGER
-```  
+```
+
+# *List Of Modules* #
+
+Note: This is just an list of every module CrackShotPlus can have in ```weapons``` folder. This list doesn't contain anything from ```attachments```, ```otherconfig```, ```skins```, ```trails``` or ```visualreload``` folders. Only from ```weapons``` folder.
+
+```
+WeaponName:
+    Attachment:
+        Disable_Using_CS_Attachment_Without_CSP_Attachment: <Boolean>
+        Unable_To_Change_To_CS_Attachment_Message: <String>
+        Add_Attachment_GUI_Name: <String>
+        Detach_Attachment_GUI_Name: <String>
+        Attachments: <String>,<etc.>
+        Maxium_Amount_Of_Attachments: <Integer>
+    Damage:
+        Damage_Hologram_Format: <String>
+        No_Knockback:
+            Affect_Players: <Boolean>
+            Affect_Mobs_And_Animals: <Boolean>
+        Title_And_Subtitle:
+            Shooter:
+                Headshot:
+                    Title: <String>
+                    Subtitle: <String>
+                Backstab:
+                    Title: <String>
+                    Subtitle: <String>
+                Critical_Hit:
+                    Title: <String>
+                    Subtitle: <String>
+                Hit:
+                    Title: <String>
+                    Subtitle: <String>
+            Victim:
+                Headshot:
+                    Title: <String>
+                    Subtitle: <String>
+                Backstab:
+                    Title: <String>
+                    Subtitle: <String>
+                Critical_Hit:
+                    Title: <String>
+                    Subtitle: <String>
+                Hit:
+                    Title: <String>
+                    Subtitle: <String>
+        Spawn_Firework:
+            Shape: <String>
+            Color: <Integer>-<Integer>-<Integer>
+            Flicker: <Boolean>
+        Custom_Sounds:
+            Shooter_Location:
+                Headshot: <String>-<Double>-<Double>,<etc.>
+                Backstab: <String>-<Double>-<Double>,<etc.>
+                Critical_Hit: <String>-<Double>-<Double>,<etc.>
+                Hit: <String>-<Double>-<Double>,<etc.>
+            Victim_Location:
+                Headshot: <String>-<Double>-<Double>,<etc.>
+                Backstab: <String>-<Double>-<Double>,<etc.>
+                Critical_Hit: <String>-<Double>-<Double>,<etc.>
+                Hit: <String>-<Double>-<Double>,<etc.>
+        Damage_Increase_Based_On_Armor:
+            Helmet:
+                LEATHER_HELMET: <Double>
+                IRON_HELMET: <Double>
+                CHAINMAIL_HELMET: <Double>
+                GOLD_HELMET: <Double>
+                DIAMOND_HELMET: <Double>
+            Chestplate:
+                LEATHER_CHESTPLATE: <Double>
+                IRON_CHESTPLATE: <Double>
+                CHAINMAIL_CHESTPLATE: <Double>
+                GOLD_CHESTPLATE: <Double>
+                DIAMOND_CHESTPLATE: <Double>
+            Leggings:
+                LEATHER_LEGGINGS: <Double>
+                IRON_LEGGINGS: <Double>
+                CHAINMAIL_LEGGINGS: <Double>
+                GOLD_LEGGINGS: <Double>
+                DIAMOND_LEGGINGS: <Double>
+            Boots:
+                LEATHER_BOOTS: <Double>
+                IRON_BOOTS: <Double>
+                CHAINMAIL_BOOTS: <Double>
+                GOLD_BOOTS: <Double>
+                DIAMOND_BOOTS: <Double>
+    Explode:
+        Custom_Sounds:
+            Shooter_Location:
+                Airstrike: <String>-<Double>-<Double>,<etc.>
+                Split: <String>-<Double>-<Double>,<etc.>
+                Explode: <String>-<Double>-<Double>,<etc.>
+            Explode_Location:
+                Airstrike: <String>-<Double>-<Double>,<etc.>
+                Split: <String>-<Double>-<Double>,<etc.>
+                Explode: <String>-<Double>-<Double>,<etc.>
+        Monkey_Bomb:
+            Entity_Type: <String>
+            Lasts_Before_Dying: <Integer>
+            Radius: <Integer>
+            Works_For_Mobs: <Boolean>
+            Works_For_Animals: <Boolean>
+            Explosion_End:
+                Exploding_Weapon_Name: <String>
+    Held:
+        Custom_Held_Sound: <String>-<Double>-<Double>,<etc.>
+        Weapon_Weight: <Double>
+        Hide_Attributes: <Boolean>
+        Update_Lore:
+        - <String>
+        - <etc.>
+    Hit_Block:
+        Block_Crack_Animation:
+            Minium_Crack: <Integer>
+            Maxium_Crack: <Integer>
+        Block_Transform:
+            Transform_To_Block: <Integer>:<Byte>
+            Transform_From_Block_To_Block:
+            - <Integer>:<Byte> -> <Integer>:<Byte>
+            - <etc.>
+        Break_Blocks:
+            Blacklist: <Boolean>
+            Regen_Blocks_After_Milliseconds: <Integer>
+            Blocks_List:
+            - <Integer>:<Byte>
+            - <etc.>
+            Explosion:
+                Radius: <Integer>
+        Monkey_Bomb:
+            Entity_Type: <String>
+            Lasts_Before_Dying: <Integer>
+            Radius: <Integer>
+            Works_For_Mobs: <Boolean>
+            Works_For_Animals: <Boolean>
+            Explosion_End:
+                Exploding_Weapon_Name: <String>
+    Kill:
+        StatTrak:
+            Only_Player_Kill: <Boolean>
+        Title_And_Subtitle:
+            Only_Player_Kill: <Boolean>
+            Title: <String>
+            Subtitle: <String>
+        Custom_Sounds:
+            Shooter_Location: <String>-<Double>-<Double>,<etc.>
+            Victim_Location: <String>-<Double>-<Double>,<etc.>
+    Reload:
+        Custom_Pre_Reload_Sound: <String>-<Double>-<Double>,<etc.>
+        Custom_Reload_Sound: <String>-<Double>-<Double>,<etc.>
+        Custom_Reload_Complete_Sound: <String>-<Double>-<Double>,<etc.>
+        Reload_Skin: <Boolean>
+        Delayed_Reload_Skin: <String>-<Integer>,<etc.>
+        Visual_Reload:
+            GUI:
+                Use_GUI_To_Select_Visual_Reload: <Boolean>
+                Default_Visual_Reload: <String>
+                GUI_Name: <String>
+            Visual_Reload: <String>
+        Ammo:
+            Enable_Ammo_Removing: <Boolean>
+            GUI_Name: <String>
+    Scope:
+        Pumpkin_On_Zoom: <Boolean>
+        Scope_Skin: <Boolean>
+        Delayed_Scope_Skin: <String>-<Integer>,<etc.>
+        Custom_Scope_Sound: <String>-<Double>-<Double>,<etc.>
+        Fog: <Boolean>
+        Second_Zoom:
+            Amount: <Integer>
+            Fog: <Boolean>
+            Night_Vision: <Boolean>
+    Shoot:
+        Invisible_Projectiles: <Boolean>
+        Disabled_Regions: <String>,<String>,<etc.>
+        Delayed_Shoot_Skin: <String>-<Integer>,<etc.>
+        Custom_Prepare_Shoot_Sound: <String>-<Double>-<Double>,<etc.>
+        Custom_Pre_Shoot_Sound: <String>-<Double>-<Double>,<etc.>
+        Custom_Shoot_Sound: <String>-<Double>-<Double>,<etc.>
+        Trails:
+            GUI:
+                Use_GUI_To_Select_Trails: <Boolean>
+                Default_Trail: <String>
+                GUI_Name: <String>
+            Trail: <String>,<etc.>
+        Projectile_Control:
+            Velocity_Update_Interval: <Integer>
+            Control_Access_After: <Integer>
+            Lose_Control_Distance: <Integer>
+            Lose_Control_Time: <Integer>
+            Lost_Control_Message: <String>
+        Homing_Projectiles:
+            Radius_To_Nearest_Entity: <Integer>
+            Crosshair_To_Lock: <Boolean>
+            Message_To_Shooter: <String>
+            Message_To_Victim: <String>
+            Lose_Control_Time: <Integer>
+            Lost_Control_Message: <String>
+        Bouncing_Projectiles:
+            Decrese_Velocity_Per_Bounce: <Double>
+            Minium_Velocity: <Double>
+            Bounce_Amount: <Integer>
+        Increasing_Fire_Rate:
+            Starting_Rate: <Integer>
+            Add_Rate_Per_Shot: <Integer>
+            Minium_Rate_For_Shot: <Integer>
+            Maxium_Rate_For_Shot: <Integer>
+            Decrease_Back_to_Starting_Rate:
+                Minium_Milliseconds: <Integer>
+                Maxium_Milliseconds: <Integer>
+        Custom_Bullet_Spread:
+            Maxium_Y_Spread_Lower: <Double>
+            Maxium_Y_Spread_Higher: <Double>
+            Minium_Starting_Y_Spread: <Double>
+            Maxium_Starting_Y_Spread: <Double>
+            Decrease_Spread_Back_to_Normal:
+                Minium_Milliseconds: <Integer>
+                Maxium_Milliseconds: <Integer>
+            While_Zooming:
+                ZX_Spread: <Double>
+                Increase_Y_Spread_Per_Shot: <Double>
+            While_Sneaking:
+                ZX_Spread: <Double>
+                Increase_Y_Spread_Per_Shot: <Double>
+            While_Standing_Or_Walking:
+                ZX_Spread: <Double>
+                Increase_Y_Spread_Per_Shot: <Double>
+            While_Sprinting:
+                ZX_Spread: <Double>
+                Increase_Y_Spread_Per_Shot: <Double>
+            While_Not_Touching_Ground:
+                ZX_Spread: <Double>
+                Increase_Y_Spread_Per_Shot: <Double>
+        Bullet_Drop:
+            Maxium_Distance_To_Targeted_Block: <Integer>
+            Drop_Bullet_Above_Amount: <Integer>
+        Delay_Bar:
+            Left_Color: <String>
+            Right_Color: <String>
+            Symbol: <String>
+            Symbol_Amount: <Integer>
+            Action_Bar: <String>
+            Title: <String>
+            Subtitle: <String>
+            End_Action_Bar: <String>
+            End_Title: <String>
+            End_Subtitle: <String>
+    Skin:
+        GUI_Name: <String>
+        Default_Skin: <String>
+        Skins: <String>,<etc.>
+        Change_Trail: <Boolean>
+        Change_Visual_Reload: <Boolean>
+    Variables:
+        Maxium_Weapon_Weight: <Double>
+        Maxium_Headshot: <Integer>
+        Maxium_Backstab: <Integer>
+        Maxium_Crit: <Integer>
+        Maxium_Hit: <Integer>
+        Maxium_Scope: <Integer>
+        Maxium_Second_Scope: <Integer>
+        Minium_Spread: <Double>
+        Minium_Sneak_Spread: <Double>
+        Minium_Scope_Spread: <Double>
+        Maxium_Fire_Rate: <Integer>
+        Maxium_Reload_Amount: <Integer>
+```
