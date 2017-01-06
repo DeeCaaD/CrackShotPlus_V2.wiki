@@ -1,4 +1,3 @@
-# *Shoot* #
 ```
     Shoot:
         Invisible_Projectiles: <Boolean>
