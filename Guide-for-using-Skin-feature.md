@@ -59,6 +59,7 @@ Note: Take example from CSP default weapon ```AK-47_CSP```.
 ```
 Skins:
     Durability: <Integer>
+    Change_Item_Type: <Integer>:<Byte>
     Crafting:
         Amount: <Integer>
         Shaped_Recipe: <Boolean>
@@ -74,6 +75,8 @@ Skins:
 
 This were an example of things which weapon can have using skins.  
 Note: ```Durability``` determines weapon's durability while using skin.  
+Note: ```Change_Item_Type``` determines weapon's new item type while using skin.  
+Note: You can use both ```Durability``` and ```Change_Item_Type``` or just one of them, you choose. I personally prefer organizing stuff so I use both.  
 Crafting works like in [CrackShot](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#crafting):  
  * Amount = Quantity  
  * Shaped_Recipe = Shaped  
@@ -85,11 +88,13 @@ Examples:
 ```
 AK-47_NoSkin:
     Durability: 15
+    Change_Item_Type: "291"
 ```
 
 ```
 AK-47_Blue:
     Durability: 16
+    Change_Item_Type: "275"
     Item:
         Item_Type: "359"
         Item_Name: "&3Blue skin"
@@ -100,6 +105,7 @@ AK-47_Blue:
 ```
 AK-47_Pink:
     Durability: 17
+    Change_Item_Type: "274"
     Item:
         Item_Type: "359"
         Item_Name: "&dPink skin"
@@ -110,6 +116,7 @@ AK-47_Pink:
 ```
 AK-47_Red:
     Durability: 18
+    Change_Item_Type: "273"
     Item:
         Item_Type: "359"
         Item_Name: "&4Red skin"
