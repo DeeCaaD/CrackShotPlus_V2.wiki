@@ -46,6 +46,10 @@ There are some features which doesn't work in 1.8.
 
 # *Frequently Asked Questions* #
 
+### Are you developer of CrackShot ###
+
+No, Im not developer of CrackShot. CrackShot's developer is Shampaggon and CrackShotPlus developer is DeeCaaD. We don't work together, I have simply created an addon for Shampaggon's CrackShot plugin.  
+
 ### Do I need CrackShot for this to work? ###
 
 Yes. CrackShotPlus is an addon for CrackShot so you need them both.
