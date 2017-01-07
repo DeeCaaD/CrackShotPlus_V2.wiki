@@ -18,6 +18,14 @@
 * [SILENCER](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Attachments-feature#silencer)
 * [SCOPE](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Attachments-feature#scope)
 
+## *Applying Attachments* ##
+
+Each attachment has item configured for that specified attachment. That item is what you're going to need. I personally prefer adding Crafting Recipe for that attachment item, but some may not. If some doesn't want to add Crafting Recipe they can always use ```/attachment all``` command to take weapon's attachment items into inventory and then make Admin Shop ingame to sell those attachments.  
+
+After you have find your own way to get that attachment item then you can proceed.  
+
+So you have now attachment item in your inventory, next thing you're going to do is ```/attachment``` command (while holding weapon) which opens Attachment Crafting GUI which has 9 slots. At slot 3 is button which adds the attachment from slot 5 to weapon. At slot 5 you put that attachment item. At slot 7 is button which cancels attachment adding.  
+
 ```
     Attachment:
         Disable_Using_CS_Attachment_Without_CSP_Attachment: <Boolean>
