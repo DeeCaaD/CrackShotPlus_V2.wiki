@@ -1,3 +1,11 @@
+## *Applying Skins* ##
+
+Each skin has item configured for that specified skin. That item is what you're going to need. I personally prefer adding Crafting Recipe for that skin item, but some may not. If some doesn't want to add Crafting Recipe they can always use ```/skin all``` command to take weapon's skin items into inventory and then make Admin Shop ingame to sell those skins.  
+
+After you have find your own way to get that skin item then you can proceed.  
+
+So you have now skin item in your inventory, next thing you're going to do is ```/skin``` command (while holding weapon) which opens Skin Crafting GUI which has 9 slots. At slot 3 is button which adds the skin from slot 5 to weapon. At slot 5 you put that skin item. At slot 7 is button which removes weapon current skin.  
+
 ```
     Skin:
         GUI_Name: <String>
