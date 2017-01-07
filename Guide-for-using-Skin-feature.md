@@ -15,12 +15,14 @@ So you have now skin item in your inventory, next thing you're going to do is ``
         Change_Visual_Reload: <Boolean>
 ```
 
-## Understading how skins work ##
+## Understading how skins durability work ##
 
 Basically CrackShotPlus uses per durability texture feature in resource packs which came in 1.9 to minecraft. With this feature item can have as many textures for it as item has durability. For example wood hoe can have 60 different textures because it has 60 durability levels.  
 
 Best examples you get from CrackShotPlus's resource pack and CrackShotPlus's weapons.  
-[Here is great tutorial to help you setupping your resource pack and skins in CrackShotPlus. Read this tutorial well, because this thing you need to get yourself. I wont help you with setupping resource packs.](https://www.spigotmc.org/wiki/custom-item-models-in-1-9-and-up/)
+[Here is great tutorial to help you setupping your resource pack and skins in CrackShotPlus. Read this tutorial well, because this thing you need to get yourself. I wont help you with setupping resource packs.](https://www.spigotmc.org/wiki/custom-item-models-in-1-9-and-up/)  
+
+```Change_Item_Type``` simply changes item type. Use that to either organize your resource pack or to use skins in 1.8. If you use skins in 1.8 don't use ```Durability```.  
 
 ### GUI_Name ###
 
