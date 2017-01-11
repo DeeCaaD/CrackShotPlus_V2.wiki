@@ -209,6 +209,8 @@ CSPAPI csp = new CSPAPI();
 
 # *List Of Trails* #
 
+Note: This is trail list for 1.11.  
+
 ```
 CLOUD
 COLOURED_DUST (Can be used with particleColor)
@@ -249,6 +251,8 @@ WITCH_MAGIC
 ```
 
 # *List Of Entity Types* #
+
+Note: This is entity type list for 1.11.  
 
 ```
 BAT
