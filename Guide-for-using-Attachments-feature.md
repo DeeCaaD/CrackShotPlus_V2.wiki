@@ -1,22 +1,23 @@
 # Attachments #
-* [PROJECTILE_CONTROL](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Attachments-feature#projectile_control)
-* [HOMING_PROJECTILES](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Attachments-feature#homing_projectiles)
-* [BOUNCING_PROJECTILES](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Attachments-feature#bouncing_projectiles)
-* [STATTRAK](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Attachments-feature#stattrak)
-* [EXTENDED_CLIP](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Attachments-feature#extended_clip)
-* [WEIGHT](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Attachments-feature#weight)
-* [HEADSHOT](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Attachments-feature#headshot)
-* [BACKSTAB](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Attachments-feature#backstab)
-* [CRITICAL_HIT](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Attachments-feature#critical_hit)
-* [HIT](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Attachments-feature#hit)
-* [INCENDIARY](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Attachments-feature#incendiary)
-* [ATTACHMENT_TOGGLE](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Attachments-feature#attachment_toggle)
-* [ATTACHMENT](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Attachments-feature#attachment-1)
-* [RAPID_FIRE](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Attachments-feature#rapid_fire)
-* [SPREAD](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Attachments-feature#spread)
-* [CUSTOM_SPREAD](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Attachments-feature#custom_spread)
-* [SILENCER](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Attachments-feature#silencer)
-* [SCOPE](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Attachments-feature#scope)
+* [List Of Attachment Modules](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Attachments-feature/#list-of-attachment-modules)
+* PROJECTILE_CONTROL
+* HOMING_PROJECTILES
+* BOUNCING_PROJECTILES
+* STATTRAK
+* EXTENDED_CLIP
+* WEIGHT
+* HEADSHOT
+* BACKSTAB
+* CRITICAL_HIT
+* HIT
+* INCENDIARY
+* ATTACHMENT_TOGGLE
+* ATTACHMENT
+* RAPID_FIRE
+* SPREAD
+* CUSTOM_SPREAD
+* SILENCER
+* SCOPE
 
 ## *Applying Attachments* ##
 
