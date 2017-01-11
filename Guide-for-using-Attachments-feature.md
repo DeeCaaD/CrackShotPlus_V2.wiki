@@ -91,6 +91,8 @@ Note: Node ```Attachments_Which_Denies``` is used to prevent players from adding
 
 #### Attachments Folder ####
 
+# *List Of Attachment Modules* #
+
 ```
 Attachment:
     Attachments_Which_Denies: <String>,<String>,<etc.>
