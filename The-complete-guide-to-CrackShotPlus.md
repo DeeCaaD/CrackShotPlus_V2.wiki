@@ -38,12 +38,6 @@ If node is asking integer it is always necessary to put it's value like some of 
 
 If node is asking boolean it is always necessary to put it's value to ```true``` or ```false```.  
 
-#### Features ####
-
-There are some features which doesn't work in 1.8.  
- * Resource Pack
- * Skins
-
 # *Frequently Asked Questions* #
 
 ### Are you developer of CrackShot? ###
