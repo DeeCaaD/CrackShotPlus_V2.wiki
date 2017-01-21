@@ -31,6 +31,7 @@
 Note: If you want to use stats bar with something it needs to have calculated minium or maxium value for it.  
 Note: Take examples from default weapons ```AK-47_CSP```, ```Olympia_CSP``` and ```Carbine_CSP```  
 Below is a list of variables you can use in ```Update_Lore```.  
+Note: You can use only other Maxium or Minium per "thing". Not both.  
 
  * #ATTACHMENTS# - Returns weapon's attachments.
   * Returns ```No_Attachments_On_Lore_Update``` if no attachments.
