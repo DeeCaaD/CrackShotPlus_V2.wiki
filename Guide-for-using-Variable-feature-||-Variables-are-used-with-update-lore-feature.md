@@ -24,6 +24,8 @@
         Maxium_Fire_Rate: <Integer>
         Minium_Reload_Amount: <Integer>
         Maxium_Reload_Amount: <Integer>
+        Minium_Reload_Duration: <Integer>
+        Maxium_Reload_Duration: <Integer>
         Minium_Projectile_Speed: <Integer>
         Maxium_Projectile_Speed: <Integer>
 ```
@@ -69,6 +71,7 @@ Note: You can use only other Maxium or Minium per "thing". Not both.
  * #PROJECTILE_SPEED# - Returns weapon's projectile speed.
   * Requires ```Maxium/Minium_Projectile_Speed``` if you want to use stats bar.
  * #RELOAD_DURATION# - Returns weapon's reload duration.
+  * Requires ```Maxium/Minium_Reload_Duration``` if you want to use stats bar.
  * #RELOAD_AMOUNT# - Returns weapon's reload amount.
   * Requires ```Maxium/Minium_Reload_Amount``` if you want to use stats bar.
  * #DAMAGE_MULTIPLIER# - Returns weapon's explosion damage multiplier.
