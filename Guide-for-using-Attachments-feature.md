@@ -155,6 +155,7 @@ Attachment:
         Reduce_Sound_Volume: <Double>
         Change_Sounds: <String>
         Reduce_Damage: <Double>
+        Multiply_Projectile_Speed: <Double>
     Scope:
         Increase_Zoom: <Integer>
         Night_Vision: <Boolean>
