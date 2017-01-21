@@ -264,6 +264,7 @@ Note: This attachment affects CrackShotPlus's custom bullet spread, not CrackSho
 
 Note: This attachment stacks with other same kind of attachments.  
 Note: Supports custom sounds also.  
+Note: ```Multiply_Projectile_Speed``` is always by default 1.0. For example if attachment has ```Multiply_Projectile_Speed: 0.3``` then projectile speed will be multiplied with ```1.3```(projectile goes faster) and if ```Multiply_Projectile_Speed``` is ```-0.4``` then projectile speed will be multiplied with ```0.6```(projectile goes slower).  
 Note: ```Change_Sounds``` changes custom shoot sound if used else it uses CrackShot [own](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#customizable-sounds-) sound playing system.  
 
 ## *SCOPE* ##
