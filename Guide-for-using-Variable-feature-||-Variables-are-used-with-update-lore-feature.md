@@ -1,17 +1,31 @@
 ```
     Variables:
+        Minium_Weapon_Weight: <Double>
         Maxium_Weapon_Weight: <Double>
+        Minium_Headshot: <Integer>
         Maxium_Headshot: <Integer>
+        Minium_Backstab: <Integer>
         Maxium_Backstab: <Integer>
+        Minium_Crit: <Integer>
         Maxium_Crit: <Integer>
+        Minium_Hit: <Integer>
         Maxium_Hit: <Integer>
+        Minium_Scope: <Integer>
         Maxium_Scope: <Integer>
+        Minium_Second_Scope: <Integer>
         Maxium_Second_Scope: <Integer>
         Minium_Spread: <Double>
+        Maxium_Spread: <Double>
         Minium_Sneak_Spread: <Double>
+        Maxium_Sneak_Spread: <Double>
         Minium_Scope_Spread: <Double>
+        Maxium_Scope_Spread: <Double>
+        Minium_Fire_Rate: <Integer>
         Maxium_Fire_Rate: <Integer>
+        Minium_Reload_Amount: <Integer>
         Maxium_Reload_Amount: <Integer>
+        Minium_Projectile_Speed: <Integer>
+        Maxium_Projectile_Speed: <Integer>
 ```
 
 Note: If you want to use stats bar with something it needs to have calculated minium or maxium value for it.  
@@ -28,33 +42,34 @@ Below is a list of variables you can use in ```Update_Lore```.
   * Returns ```No_Trail_On_Lore_Update``` if no trail.
  * #STATTRAK# - Returns weapon's StatTrak points.
  * #WEIGHT# - Returns weapon's weight.
-  * Requires ```Maxium_Weapon_Weight``` if you want to use stats bar.
+  * Requires ```Maxium/Minium_Weapon_Weight``` if you want to use stats bar.
  * #HEADSHOT# - Returns amount of damage added to normal damage if headshot.
-  * Requires ```Maxium_Headshot``` if you want to use stats bar.
+  * Requires ```Maxium/Minium_Headshot``` if you want to use stats bar.
  * #BACKSTAB# - Returns amount of damage added to normal damage if backstab.
-  * Requires ```Maxium_Backstab``` if you want to use stats bar.
+  * Requires ```Maxium/Minium_Backstab``` if you want to use stats bar.
  * #CRITICAL_HIT# - Returns amount of damage added to normal damage if critical hit.
-  * Requires ```Maxium_Crit``` if you want to use stats bar.
+  * Requires ```Maxium/Minium_Crit``` if you want to use stats bar.
  * #DAMAGE# - Returns amount of normal damage.
-  * Requires ```Maxium_Hit``` if you want to use stats bar.
+  * Requires ```Maxium/Minium_Hit``` if you want to use stats bar.
  * #AMMO_TYPE# - Returns weapon's ammo type.
  * #ZOOM_AMOUNT# - Returns weapon's zoom amount.
-  * Requires ```Maxium_Scope``` if you want to use stats bar.
+  * Requires ```Maxium/Minium_Scope``` if you want to use stats bar.
  * #SECOND_ZOOM_AMOUNT# - Returns weapon's second zoom amount.
-  * Requires ```Maxium_Second_Scope``` if you want to use stats bar.
+  * Requires ```Maxium/Minium_Second_Scope``` if you want to use stats bar.
  * #SPREAD# - Returns weapon's spread.
-  * Requires ```Minium_Spread``` if you want to use stats bar.
+  * Requires ```Maxium/Minium_Spread``` if you want to use stats bar.
  * #SNEAK_SPREAD# - Returns weapon's spread while sneaking.
-  * Requires ```Minium_Sneak_Spread``` if you want to use stats bar.
+  * Requires ```Maxium/Minium_Sneak_Spread``` if you want to use stats bar.
  * #SCOPE_SPREAD# - Returns weapon's spread while zooming.
-  * Requires ```Minium_Scope_Spread``` if you want to use stats bar.
+  * Requires ```Maxium/Minium_Scope_Spread``` if you want to use stats bar.
  * #FIRE_RATE# - Returns weapon's fire rate.
-  * Requires ```Maxium_Fire_Rate``` if you want to use stats bar.
+  * Requires ```Maxium/Minium_Fire_Rate``` if you want to use stats bar.
  * #ENERGY_DISTANCE# - Returns weapon's energy projectile distance.
  * #PROJECTILE_SPEED# - Returns weapon's projectile speed.
+  * Requires ```Maxium/Minium_Projectile_Speed``` if you want to use stats bar.
  * #RELOAD_DURATION# - Returns weapon's reload duration.
  * #RELOAD_AMOUNT# - Returns weapon's reload amount.
-  * Requires ```Maxium_Reload_Amount``` if you want to use stats bar.
+  * Requires ```Maxium/Minium_Reload_Amount``` if you want to use stats bar.
  * #DAMAGE_MULTIPLIER# - Returns weapon's explosion damage multiplier.
  * #EXPLOSION_RADIUS# - Returns weapon's explosion radius.
  * #BURST_FIRE_AMOUNT# - Returns weapon's burst fire amount.
