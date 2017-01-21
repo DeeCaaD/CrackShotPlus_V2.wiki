@@ -90,6 +90,7 @@ Crafting works like in [CrackShot](https://github.com/Shampaggon/CrackShot/wiki/
  * Recipe = Ingredients  
 
 Note: Node ```Attachments_Which_Denies``` is used to prevent players from adding attachment to weapon which has some of the attachments listed in ```Attachments_Which_Denies```  
+Note: ```Maxium_Stack_Amount``` is used if you want to stack exactly same attachment. By default its ```1```.
 
 #### Attachments Folder ####
 
@@ -97,6 +98,7 @@ Note: Node ```Attachments_Which_Denies``` is used to prevent players from adding
 
 ```
 Attachment:
+    Maxium_Stack_Amount: <Integer>
     Attachments_Which_Denies: <String>,<String>,<etc.>
     Attachment_Toggle: <Boolean>
     Projectile_Control:
