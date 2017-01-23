@@ -147,6 +147,9 @@ ProjectileTrail:
     Trail_Settings:
         Speed: <Double>
         Particle_Count: <Integer>
+    Trail_Catch:
+        Required_Distance_To_Catch: <Double>
+        Space_Between_Trails: <Double>
     Item:
         Item_Type: <Integer>:<Byte>
         Item_Name: <String>
