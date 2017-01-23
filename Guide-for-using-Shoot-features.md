@@ -195,6 +195,8 @@ EnergyTrail:
     Trail_Settings:
         Speed: <Double>
         Particle_Count: <Integer>
+    Circle:
+        Maxium_Circle_Size: <Double>
     Item:
         Item_Type: <Integer>:<Byte>
         Item_Name: <String>
