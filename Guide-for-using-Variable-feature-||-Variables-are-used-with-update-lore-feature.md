@@ -78,7 +78,7 @@ Note: You can use only other Maxium or Minium per "thing". Not both.
  * #EXPLOSION_RADIUS# - Returns weapon's explosion radius.
  * #BURST_FIRE_AMOUNT# - Returns weapon's burst fire amount.
 
-# Few examples #  
+# Few examples #
 
 This would only have numbers and not stats bar.  
 ```
