@@ -140,6 +140,8 @@ Note: ```<Sound>,<Volume>,<Pitch>```
 
 #### Trails Folder ####
 
+# Projectile #
+
 ```
 ProjectileTrail:
     Trail: <String>
@@ -184,6 +186,8 @@ Rainbow:
 Flame:
     Trail: "FLAME"
 ```
+
+# Energy #
 
 ```
 EnergyTrail:
