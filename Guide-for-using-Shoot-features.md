@@ -6,6 +6,8 @@
         Custom_Prepare_Shoot_Sound: <String>-<Double>-<Double>,<etc.>
         Custom_Pre_Shoot_Sound: <String>-<Double>-<Double>,<etc.>
         Custom_Shoot_Sound: <String>-<Double>-<Double>,<etc.>
+        Require_Both_Hands: <Boolean>
+        Require_Both_Hands_Message: <String>
         Trails:
             GUI:
                 Use_GUI_To_Select_Trails: <Boolean>
@@ -117,6 +119,15 @@ Note: ```<Sound>,<Volume>,<Pitch>```
 
 Plays custom sound at player's location.  
 Note: ```<Sound>,<Volume>,<Pitch>```  
+
+#### Require_Both_Hands ####
+
+If true player can't shoot without having both hands free.  
+Note: If using ```Copy_Weapon_To_Off_Hand``` player can shoot when player has right item in offhand.  
+
+#### Require_Both_Hands_Message ####
+
+Message player gets when trying to shoot while ```Require_Both_Hands``` is true and player has item in offhand.  
 
 ### Trails ###
 
