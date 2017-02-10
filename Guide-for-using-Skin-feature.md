@@ -1,5 +1,7 @@
 ## *Applying Skins* ##
 
+In case weapon has default skin it will be applied instantly when hovered over weapon slot in inventory.
+
 Each skin has item configured for that specified skin. That item is what you're going to need. I personally prefer adding Crafting Recipe for that skin item, but some may not. If some doesn't want to add Crafting Recipe they can always use ```/skin all``` command to take weapon's skin items into inventory and then make Admin Shop ingame to sell those skins.  
 
 After you have find your own way to get that skin item then you can proceed.  
