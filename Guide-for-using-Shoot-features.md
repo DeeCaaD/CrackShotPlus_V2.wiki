@@ -174,7 +174,8 @@ ProjectileTrail:
 
 This were an example of things which weapon which is using projectiles can have for trails.  
 Only ```Trail``` is necessary for projectile trail to work others are just extra.  
-Item is only used and necessary if you are using Trail GUI.
+Item is only used and necessary if you are using Trail GUI.  
+Note: ```Trail_Catch``` category for trails is used to not have that big space between trails with weapons using projectiles with high bullet speed. For example weapon's ```Projectile_Speed``` is ```100``` you would more likely use catch with these kind of values ```Required_Distance_To_Catch: 1.0``` and ```Space_Between_Trails: 1.0```.
 
 Examples:
 
@@ -229,6 +230,7 @@ Item is only used and necessary if you are using Trail GUI.
  * ```none``` means trails can't go thru entities or walls  
  * ```entities``` means trails can go thru entities, but not walls  
  * ```walls``` means trails can go thru walls, but not entities  
+Note: ```Maxium_Circle_Size``` is used if instead of straight trail you want increasing circle trail. For example if your weapon's energy does damage in radius of ```3.5``` then you would more likely put this to ```3.5```.  
 
 Examples:
 
