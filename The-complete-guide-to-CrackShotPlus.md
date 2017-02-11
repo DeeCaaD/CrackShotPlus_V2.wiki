@@ -300,7 +300,7 @@ ZOMBIE_VILLAGER
 
 # *List Of Modules* #
 
-Note: This is just an list of every module CrackShotPlus can have in ```weapons``` folder. This list doesn't contain anything from ```attachments```, ```otherconfig```, ```skins```, ```trails``` or ```visualreload``` folders. Only from ```weapons``` folder.
+Note: This is just an list of every module CrackShotPlus can have in ```weapons``` folder. This list doesn't contain anything from ```attachments```, ```otherconfig```, ```skins```, ```trails``` or ```visualreload``` folders. Only from ```weapons``` folder. This isn't always up-to-date.  
 
 ```
 WeaponName:
