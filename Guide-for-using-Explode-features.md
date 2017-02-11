@@ -17,6 +17,8 @@
             Works_For_Animals: <Boolean>
             Explosion_End:
                 Exploding_Weapon_Name: <String>
+        Smoke_Grenade:
+            Active_Time: <Integer>
 ```
 
 ### Custom_Sounds ###
@@ -60,3 +62,8 @@ Note: Entities follow monkey bombs.
  * Exploding_Weapon_Name
   * Determines expoding weapon's name since you can't use same weapon's explosion again.
   * Note: This node is optional.
+
+### Smoke_Grenade ###
+
+```Active_Time``` determines how long smoke grenades creates smoke.  
+Note: Suggested to use [Sounds_Explode](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#sounds_explode) module in CrackShot to make some extra sounds after explosion, otherwise it will be just smoke without sounds.  
