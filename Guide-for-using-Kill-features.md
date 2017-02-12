@@ -9,6 +9,10 @@
         Custom_Sounds:
             Shooter_Location: <String>-<Double>-<Double>,<etc.>
             Victim_Location: <String>-<Double>-<Double>,<etc.>
+        Killfeed:
+            Only_Player_Kills: <Boolean>
+            Title: <String>
+            Time: <Integer>
 ```
 
 ### StatTrak ###
@@ -39,3 +43,19 @@
  * Victim_Location
   * Plays custom sound at victim's location.  
   * Note: ```<Sound>,<Volume>,<Pitch>```  
+
+### Killfeed ###
+
+DOES NOT WORK IN 1.8!
+
+ * Only_Player_Kills
+  * If ```true``` then killfeed will only be showen if killed is player.
+  * Note: Suggested to have this true to prevent unwanted spam.
+ * Title
+  * Bossbar's title
+  * Note:
+    * ```#KILLED#``` is replaced to victim's name.
+    * ```#KILLER#``` is replaced to killer's name.
+ * Time
+  * Time in ticks how long bossbar stays.
+  * Note: Recommended to have maxium of ```60``` ticks.
