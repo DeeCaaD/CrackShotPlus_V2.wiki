@@ -46,7 +46,8 @@
 
 ### Killfeed ###
 
-DOES NOT WORK IN 1.8!
+DOES NOT WORK IN 1.8!  
+Note: To see killfeed player needs permission ```csp.see.killfeed```  
 
  * Only_Player_Kills
   * If ```true``` then killfeed will only be showen if killed is player.
