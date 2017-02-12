@@ -81,7 +81,7 @@ Suggested to add permissions like this:
 
  * **Admin**: ```csp.reload``` permissions.
  * **VIP**: ```csp.visualreload.(visualReloadName)``` and/or ```csp.visualreload.all```, ```csp.trail.(trailName)``` and/or ```csp.trail.all``` and ```csp.skin.(skinName)``` and/or ```csp.skin.all```.
- * **Everyone**: ```csp.use.(weaponName)``` and/or ```csp.use.all```, ```csp.attachment.(attachmentName)``` and/or ```csp.attachment.all``` and ```csp.ammo.all``` and/or ```csp.ammo.(weaponName)```.
+ * **Everyone**: ```csp.use.(weaponName)``` and/or ```csp.use.all```, ```csp.attachment.(attachmentName)``` and/or ```csp.attachment.all```, ```csp.ammo.all``` and/or ```csp.ammo.(weaponName)``` and ```csp.see.killfeed```.
  * **csp.reload**
   * Reloading CrackShotPlus, getting notification from updates... etc.
  * **csp.use**
@@ -99,6 +99,8 @@ Suggested to add permissions like this:
  * **csp.skin**
   * Being able to change skin and use current one.
   * Note: If player doesn't have permissions for skin he will have ```Default_Skin``` skin.
+ * **csp.see.killfeed**
+  * Being able to see killfeed.
 
 # *CrackShotPlus API* #
 ```
