@@ -27,7 +27,8 @@ Determines if weapon's attributes such as ```unbreakable``` tag should be hidden
 
 Determines new lore for weapon.  
 This node is called when changing held slot to weapon and adding/changing ```Skin```, ```Attachment```, ```Trail```, ```Visual Reload``` or when adding ```StatTrak``` point.  
-Note: You might want to use [variables](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Variable-feature-%7C%7C-Variables-are-used-with-update-lore-feature) with this node.
+Note: You might want to use [variables](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Variable-feature-%7C%7C-Variables-are-used-with-update-lore-feature) with this node.  
+Note: Supports PlaceholderAPI.
 
 ### Copy_Weapon_To_Off_Hand ###
 
