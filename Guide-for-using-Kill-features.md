@@ -54,6 +54,8 @@ Note: To see killfeed player needs permission ```csp.see.killfeed```
   * Note: Suggested to have this true to prevent unwanted spam.
  * Title
   * Bossbar's title
+  * Note: Don't add spaces into title.
+   * They're added automatically to make title be as much as it can be in right corner.
   * Note:
     * ```#KILLED#``` is replaced to victim's name.
     * ```#KILLER#``` is replaced to killer's name.
