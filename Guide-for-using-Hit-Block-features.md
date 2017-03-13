@@ -1,5 +1,6 @@
 ```
     Hit_Block:
+        Custom_Hit_Block_Sound: <String>-<Double>-<Double>,<etc.>
         Block_Crack_Animation:
             Minium_Crack: <Integer>
             Maxium_Crack: <Integer>
@@ -25,6 +26,11 @@
             Explosion_End:
                 Exploding_Weapon_Name: <String>
 ```
+
+#### Custom_Hit_Block_Sound ####
+
+Plays custom sound at block hit's location.  
+Note: ```<Sound>,<Volume>,<Pitch>```  
 
 ### Block_Crack_Animation ###
 
