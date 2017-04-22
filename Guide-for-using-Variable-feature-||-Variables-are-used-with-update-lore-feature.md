@@ -36,44 +36,26 @@ Below is a list of variables you can use in ```Update_Lore```.
 Note: You can use only other Maxium or Minium per "thing". Not both.  
 
  * #ATTACHMENTS# - Returns weapon's attachments.
-  * Returns ```No_Attachments_On_Lore_Update``` if no attachments.
  * #SKIN# - Returns weapon's skin.
-  * Returns ```No_Skin_On_Lore_Update``` if no skin.
  * #VISUALRELOAD# - Returns weapon's visual reload.
-  * Returns ```No_Visual_Reload_On_Lore_Update``` if no visual reload.
  * #TRAIL# - Returns weapon's trail.
-  * Returns ```No_Trail_On_Lore_Update``` if no trail.
  * #STATTRAK# - Returns weapon's StatTrak points.
  * #WEIGHT# - Returns weapon's weight.
-  * Requires ```Maxium/Minium_Weapon_Weight``` if you want to use stats bar.
  * #HEADSHOT# - Returns amount of damage added to normal damage if headshot.
-  * Requires ```Maxium/Minium_Headshot``` if you want to use stats bar.
  * #BACKSTAB# - Returns amount of damage added to normal damage if backstab.
-  * Requires ```Maxium/Minium_Backstab``` if you want to use stats bar.
  * #CRITICAL_HIT# - Returns amount of damage added to normal damage if critical hit.
-  * Requires ```Maxium/Minium_Crit``` if you want to use stats bar.
  * #DAMAGE# - Returns amount of normal damage.
-  * Requires ```Maxium/Minium_Hit``` if you want to use stats bar.
  * #AMMO_TYPE# - Returns weapon's ammo type.
  * #ZOOM_AMOUNT# - Returns weapon's zoom amount.
-  * Requires ```Maxium/Minium_Scope``` if you want to use stats bar.
  * #SECOND_ZOOM_AMOUNT# - Returns weapon's second zoom amount.
-  * Requires ```Maxium/Minium_Second_Scope``` if you want to use stats bar.
  * #SPREAD# - Returns weapon's spread.
-  * Requires ```Maxium/Minium_Spread``` if you want to use stats bar.
  * #SNEAK_SPREAD# - Returns weapon's spread while sneaking.
-  * Requires ```Maxium/Minium_Sneak_Spread``` if you want to use stats bar.
  * #SCOPE_SPREAD# - Returns weapon's spread while zooming.
-  * Requires ```Maxium/Minium_Scope_Spread``` if you want to use stats bar.
  * #FIRE_RATE# - Returns weapon's fire rate.
-  * Requires ```Maxium/Minium_Fire_Rate``` if you want to use stats bar.
  * #ENERGY_DISTANCE# - Returns weapon's energy projectile distance.
  * #PROJECTILE_SPEED# - Returns weapon's projectile speed.
-  * Requires ```Maxium/Minium_Projectile_Speed``` if you want to use stats bar.
  * #RELOAD_DURATION# - Returns weapon's reload duration.
-  * Requires ```Maxium/Minium_Reload_Duration``` if you want to use stats bar.
  * #RELOAD_AMOUNT# - Returns weapon's reload amount.
-  * Requires ```Maxium/Minium_Reload_Amount``` if you want to use stats bar.
  * #DAMAGE_MULTIPLIER# - Returns weapon's explosion damage multiplier.
  * #EXPLOSION_RADIUS# - Returns weapon's explosion radius.
  * #BURST_FIRE_AMOUNT# - Returns weapon's burst fire amount.
