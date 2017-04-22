@@ -1,33 +1,23 @@
 ```
     Variables:
-        Minium_Weapon_Weight: <Double>
-        Maxium_Weapon_Weight: <Double>
-        Minium_Headshot: <Integer>
-        Maxium_Headshot: <Integer>
-        Minium_Backstab: <Integer>
-        Maxium_Backstab: <Integer>
-        Minium_Crit: <Integer>
-        Maxium_Crit: <Integer>
-        Minium_Hit: <Integer>
-        Maxium_Hit: <Integer>
-        Minium_Scope: <Integer>
-        Maxium_Scope: <Integer>
-        Minium_Second_Scope: <Integer>
-        Maxium_Second_Scope: <Integer>
-        Minium_Spread: <Double>
-        Maxium_Spread: <Double>
-        Minium_Sneak_Spread: <Double>
-        Maxium_Sneak_Spread: <Double>
-        Minium_Scope_Spread: <Double>
-        Maxium_Scope_Spread: <Double>
-        Minium_Fire_Rate: <Integer>
-        Maxium_Fire_Rate: <Integer>
-        Minium_Reload_Amount: <Integer>
-        Maxium_Reload_Amount: <Integer>
-        Minium_Reload_Duration: <Integer>
-        Maxium_Reload_Duration: <Integer>
-        Minium_Projectile_Speed: <Integer>
-        Maxium_Projectile_Speed: <Integer>
+        Weapon_Weight: <String>~<Double>~<Double>
+        Headshot: <String>~<Double>~<Double>
+        Backstab: <String>~<Double>~<Double>
+        Critical_Hit: <String>~<Double>~<Double>
+        Scope: <String>~<Double>~<Double>
+        Second_Scope: <String>~<Double>~<Double>
+        Spread: <String>~<Double>~<Double>
+        Sneak_Spread: <String>~<Double>~<Double>
+        Scope_Spread: <String>~<Double>~<Double>
+        Fire_Rate: <String>~<Double>~<Double>
+        Energy_Distance: <String>~<Double>~<Double>
+        Projectile_Speed: <String>~<Double>~<Double>
+        Reload_Duration: <String>~<Double>~<Double>
+        Reload_Amount: <String>~<Double>~<Double>
+        Explosion_Damage_Multiplier: <String>~<Double>~<Double>
+        Explosion_Radius: <String>~<Double>~<Double>
+        Burst_Fire_Amount: <String>~<Double>~<Double>
+        Bounce_Amount: <String>~<Double>~<Double>
 ```
 
 Note: If you want to use stats bar with something it needs to have calculated minium or maxium value for it.  
