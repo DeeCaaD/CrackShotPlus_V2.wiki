@@ -24,6 +24,8 @@
 Note: About this <String>~<Double>~<Double>  
  * String has to be one of these NUMBER, PERCENTAGE or BAR.  
  * First double is minium that thing can be and second double is maxium that thing can be.  
+
+
 Below is a list of variables you can use in ```Update_Lore```.  
 
  * #ATTACHMENTS# - Returns weapon's attachments.
@@ -52,4 +54,4 @@ Below is a list of variables you can use in ```Update_Lore```.
  * #BURST_FIRE_AMOUNT# - Returns weapon's burst fire amount.
  * #BOUNCE_AMOUNT# - Returns weapon's bullet bounce amount.
 
-**Take examples from default weapons**
+## **Take examples from default weapons!** ##
