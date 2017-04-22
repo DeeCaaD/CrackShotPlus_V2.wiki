@@ -4,6 +4,7 @@
         Headshot: <String>~<Double>~<Double>
         Backstab: <String>~<Double>~<Double>
         Critical_Hit: <String>~<Double>~<Double>
+        Damage: <String>~<Double>~<Double>
         Scope: <String>~<Double>~<Double>
         Second_Scope: <String>~<Double>~<Double>
         Spread: <String>~<Double>~<Double>
