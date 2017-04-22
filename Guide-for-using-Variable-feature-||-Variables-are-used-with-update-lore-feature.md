@@ -21,10 +21,10 @@
         Bounce_Amount: <String>~<Double>~<Double>
 ```
 
-Note: If you want to use stats bar with something it needs to have calculated minium or maxium value for it.  
-Note: Take examples from default weapons ```AK-47_CSP```, ```Olympia_CSP``` and ```Carbine_CSP```  
+Note: About this <String>~<Double>~<Double>  
+ * String has to be one of these NUMBER, PERCENTAGE or BAR.  
+ * First double is minium that thing can be and second double is maxium that thing can be.  
 Below is a list of variables you can use in ```Update_Lore```.  
-Note: You can use only other Maxium or Minium per "thing". Not both.  
 
  * #ATTACHMENTS# - Returns weapon's attachments.
  * #SKIN# - Returns weapon's skin.
@@ -50,54 +50,6 @@ Note: You can use only other Maxium or Minium per "thing". Not both.
  * #DAMAGE_MULTIPLIER# - Returns weapon's explosion damage multiplier.
  * #EXPLOSION_RADIUS# - Returns weapon's explosion radius.
  * #BURST_FIRE_AMOUNT# - Returns weapon's burst fire amount.
+ * #BOUNCE_AMOUNT# - Returns weapon's bullet bounce amount.
 
-# Few examples #
-
-This would only have numbers and not stats bar.  
-```
-AK-47:
-    Held:
-        Update_Lore:
-        - "&c- &7Skin &c- &7#SKIN#"
-        - "&c- &7Fire Rate &c- &7#FIRE_RATE#"
-        - "&c- &7Projectile Speed &c- &7#PROJECTILE_SPEED#"
-        - "&c- &7Reload Duration &c- &7#RELOAD_DURATION#"
-        - "&c- &7Reload Amount &c- &7#RELOAD_AMOUNT#"
-    Skin:
-        GUI_Name: "&c- &7Skin &c-"
-        Default_Skin: "NoSkin"
-        Skins: "Blue,Pink,Red"
-    Attachment:
-        Add_Attachment_GUI_Name: "&c- &7Add Attachment &c-"
-        Detach_Attachment_GUI_Name: "&c- &7Detach Attachment &c-"
-        Attachments: "Extended_Clip,Rapid_Fire"
-        Maxium_Amount_Of_Attachments: 1
-```
-
-This would have stats bar for Fire Rate and Reload Amount.  
-```
-AK-47:
-    Held:
-        Update_Lore:
-        - "&c- &7Skin &c- &7#SKIN#"
-        - "&c- &7Fire Rate &c- &7#FIRE_RATE#"
-        - "&c- &7Projectile Speed &c- &7#PROJECTILE_SPEED#"
-        - "&c- &7Reload Duration &c- &7#RELOAD_DURATION#"
-        - "&c- &7Reload Amount &c- &7#RELOAD_AMOUNT#"
-    Skin:
-        GUI_Name: "&c- &7Skin &c-"
-        Default_Skin: "NoSkin"
-        Skins: "Blue,Pink,Red"
-    Attachment:
-        Add_Attachment_GUI_Name: "&c- &7Add Attachment &c-"
-        Detach_Attachment_GUI_Name: "&c- &7Detach Attachment &c-"
-        Attachments: "Extended_Clip,Rapid_Fire"
-        Maxium_Amount_Of_Attachments: 1
-    Variables:
-        Maxium_Fire_Rate: 8
-        Maxium_Reload_Amount: 36
-```
-
-Calculated maxium fire rate like this: inside CrackShot folder ```AK-47```'s ```Fire_Rate``` is ```6```. And since ```AK-47``` can have ```Rapid_Fire``` attachment which ```Increase_Fire_Rate``` is ```2``` then ```AK-47```'s maxium fire rate is ```8```.  
-
-Calculated maxium reload amount like this: inside CrackShot folder ```AK-47```'s ```Reload_Amount``` is ```30```. And since ```AK-47``` can have ```Extended_Clip``` attachment which ```Increase_Capacity_Per_Clip``` is ```6``` then ```AK-47```'s maxium reload amount is ```36```.  
+**Take examples from default weapons**
