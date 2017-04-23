@@ -135,6 +135,7 @@ Attachment:
     Rapid_Fire:
         Increase_Fire_Rate: <Double>
     Spread:
+        Decrease_Spread_While_Not_Touching_Ground: <Double>
         Decrease_Spread_While_Sprinting: <Double>
         Decrease_Spread_While_Sneaking: <Double>
         Decrease_Spread_While_Zooming: <Double>
