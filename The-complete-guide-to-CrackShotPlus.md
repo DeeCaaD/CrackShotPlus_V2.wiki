@@ -164,6 +164,7 @@ CSPAPI csp = new CSPAPI();
  * setSecondZoomAmount() - Sets event's second zoom amount.
  * getSecondZoomAmount()- Returns event's second zoom amount.
  * getSlot() - Returns event's player held slot.
+ * isZoomIn() - Returns ```true``` if zooming second scope in.
 
 ## *WeaponSkinEvent* ##
  * setCancelled() - Sets event's cancellation state.
