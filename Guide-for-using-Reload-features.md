@@ -4,7 +4,6 @@
         Custom_Reload_Sound: <String>-<Double>-<Double>,<etc.>
         Custom_Reload_Complete_Sound: <String>-<Double>-<Double>,<etc.>
         Reload_Skin: <Boolean>
-        Delayed_Reload_Skin: <String>-<Integer>,<etc.>
         Visual_Reload:
             GUI:
                 Use_GUI_To_Select_Visual_Reload: <Boolean>
@@ -36,23 +35,6 @@ Note: ```<Sound>,<Volume>,<Pitch>```
 If ```true``` weapon's skin will be changed on reload.  
 Note: Durability is taken from skins folder from skin ```(WeaponTitle)_(Skin)_Reload```.  
 For example player zooms with weapon named ```Hunting``` which has skin ```Blue``` then CSP takes new durability for weapon from skin ```Hunting_Blue_Reload```.
-
-#### Delayed_Reload_Skin ####
-
-Makes delayed skins changing after reload.  
-Example weapon's name is ```AK-47``` and it has ```Blue``` skin. ```Delayed_Reload_Skin``` value is ```First-10,Second-20,Third-30```.  
-
-Then inside skins folder its like this:  
-
-```
-AK-47_Blue_Reload:
-    Durability:
-        First: 6
-        Second: 7
-        Third: 8 <- That 8 is durability after 30 ticks
-```
-
-Note: I recommend to put last one normal skin's durability.  
 
 ### Visual_Reload ###
 
