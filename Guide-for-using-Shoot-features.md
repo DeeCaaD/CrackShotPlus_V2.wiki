@@ -2,7 +2,6 @@
     Shoot:
         Invisible_Projectiles: <Boolean>
         Disabled_Regions: <String>,<String>,<etc.>
-        Delayed_Shoot_Skin: <String>-<Integer>,<etc.>
         Custom_Prepare_Shoot_Sound: <String>-<Double>-<Double>,<etc.>
         Custom_Pre_Shoot_Sound: <String>-<Double>-<Double>,<etc.>
         Custom_Shoot_Sound: <String>-<Double>-<Double>,<etc.>
@@ -87,23 +86,6 @@ Note: Only works for projectiles such as ```arrow```, ```snowball```, ```egg```.
 
 Determines in which regions weapon can't shoot.  
 Note: WorldGuard regions  
-
-#### Delayed_Shoot_Skin ####
-
-Makes delayed skins changing after shot.  
-Example weapon's name is ```AK-47``` and it has ```Blue``` skin. ```Delayed_Shoot_Skin``` value is ```First-10,Second-20,Third-30```.  
-
-Then inside skins folder its like this:  
-
-```
-AK-47_Blue_Shoot:
-    Durability:
-        First: 6
-        Second: 7
-        Third: 8 <- That 8 is durability after 30 ticks
-```
-
-Note: I recommend to put last one normal skin's durability.  
 
 #### Custom_Prepare_Shoot_Sound ####
 
