@@ -19,6 +19,7 @@
 
  * Only_Player_Kill
   * If ```true``` then only player kills will be counted to weapon's StatTrak stats.
+  * Note: Use [Update_Lore](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Held-features#update_lore) and #STATTRAK# variable in it to let players see their StatTrak points.
 			
 ### Title_And_Subtitle ###
 
