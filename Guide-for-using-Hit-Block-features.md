@@ -35,11 +35,11 @@ Note: ```<Sound>,<Volume>,<Pitch>```
 ### Block_Crack_Animation ###
 
  * Minium_Crack
-  * Determines minium crack amount for blocks from this weapon.
-  * Note: Value needs to be between ```1``` and ```9```.
+   * Determines minium crack amount for blocks from this weapon.
+   * Note: Value needs to be between ```1``` and ```9```.
  * Maxium_Crack
-  * Determines maxium crack amount for blocks from this weapon.
-  * Note: Value needs to be between ```1``` and ```9```.
+   * Determines maxium crack amount for blocks from this weapon.
+   * Note: Value needs to be between ```1``` and ```9```.
 
 ### Block_Transform ###
 
@@ -50,12 +50,12 @@ Transform_From_Block_To_Block:
 ```
 
  * Transform_To_Block
-  * If this node exists then every block which get hit by this weapon's are changed to chosen block.
-  * Note: This node supports terrain protection plugins like ```WorldGuard```.
+   * If this node exists then every block which get hit by this weapon's are changed to chosen block.
+   * Note: This node supports terrain protection plugins like ```WorldGuard```.
  * Transform_From_Block_To_Block
-  * Determines which blocks will be changed from block X to block X.
-  * Note: ``` -> ``` is needed in this node to split blocks.
-  * Note: This node supports terrain protection plugins like ```WorldGuard```.
+   * Determines which blocks will be changed from block X to block X.
+   * Note: ``` -> ``` is needed in this node to split blocks.
+   * Note: This node supports terrain protection plugins like ```WorldGuard```.
 
 ### Break_Blocks ###
 
@@ -88,35 +88,35 @@ Regen_Blocks_After_Milliseconds: 10000
 ```
 
  * Blacklist
-  * If ```false``` then blocks listed in ```Blocks_List``` can only be breaked.
-  * Note: This node doesn't support explosions.
+   * If ```false``` then blocks listed in ```Blocks_List``` can only be breaked.
+   * Note: This node doesn't support explosions.
  * Regen_Blocks_After_Milliseconds
-  * Determines time in milliseconds after blocks should be regenerated.
-  * Note: From ```config.yml``` can be chosen how usually breaked blocks are checked using node ```Break_Blocks_Update_Interval```.
-  * Note: ```1000``` = 1 second.
+   * Determines time in milliseconds after blocks should be regenerated.
+   * Note: From ```config.yml``` can be chosen how usually breaked blocks are checked using node ```Break_Blocks_Update_Interval```.
+   * Note: ```1000``` = 1 second.
  * Blocks_List
-  * Determines blocks which can't be breaked or can be breaked.
+   * Determines blocks which can't be breaked or can be breaked.
  * Explosion
-  * Radius
-    * Determines explosion's radius.
-    * Use this if you want to specify which blocks can be breaked by this weapon.
-      * Let CrackShot explosions have ```Explosion_No_Grief: false``` and just use ```Regen_Blocks_After_Milliseconds``` if you want each block to be destroyed and regenerated.
+   * Radius
+     * Determines explosion's radius.
+     * Use this if you want to specify which blocks can be breaked by this weapon.
+       * Let CrackShot explosions have ```Explosion_No_Grief: false``` and just use ```Regen_Blocks_After_Milliseconds``` if you want each block to be destroyed and regenerated.
 
 ### Monkey_Bomb ###
 
 Note: Entities follow monkey bombs.  
 
  * Entity_Type
-  * Determines monkey bomb entity type.
-  * Note: [Here](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#list-of-entity-types) is list of entity types.
+   * Determines monkey bomb entity type.
+   * Note: [Here](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#list-of-entity-types) is list of entity types.
  * Lasts_Before_Dying
-  * Determines how long monkey bomb lasts before it dies.
+   * Determines how long monkey bomb lasts before it dies.
  * Radius
-  * Determines the radius from which entities are taken.
+   * Determines the radius from which entities are taken.
  * Works_For_Mobs
-  * Determines if this should work for mobs.
+   * Determines if this should work for mobs.
  * Works_For_Animals
-  * Determines if this should work for animals.
+   * Determines if this should work for animals.
  * Exploding_Weapon_Name
-  * Determines expoding weapon's name since you can't use same weapon's explosion again.
-  * Note: This node is optional.
+   * Determines expoding weapon's name since you can't use same weapon's explosion again.
+   * Note: This node is optional. 
