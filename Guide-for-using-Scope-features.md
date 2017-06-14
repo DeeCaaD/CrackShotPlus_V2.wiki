@@ -35,9 +35,9 @@ Makes fast fog for player on zoom to prevent player from instantly shooting targ
 Actication by rezooming while zoom is activated.
 
  * Amount
-  * Determines second zoom amount.
-  * Note: This should be higher than in CrackShot configurations.
+   * Determines second zoom amount.
+   * Note: This should be higher than in CrackShot configurations.
  * Fog
-  * Makes fast fog for player on zoom to prevent player from instantly shooting targets far away.
+   * Makes fast fog for player on zoom to prevent player from instantly shooting targets far away.
  * Night_Vision
-  * If ```true``` gives player night vision while second zooming
+   * If ```true``` gives player night vision while second zooming
