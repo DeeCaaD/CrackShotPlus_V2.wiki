@@ -39,21 +39,21 @@ For example player zooms with weapon named ```Hunting``` which has skin ```Blue`
 ### Visual_Reload ###
 
  * Use_GUI_To_Select_Visual_Reload
-  * If ```true``` visual reload will be ```Default_Visual_Reload``` if not changed.  
-  * Note: Using this node players can change weapon's visual reload using GUI.
+   * If ```true``` visual reload will be ```Default_Visual_Reload``` if not changed.  
+   * Note: Using this node players can change weapon's visual reload using GUI.
 
  * Default_Visual_Reload
-  * Determines weapon's default visual reload.  
-  * Note: Visual Reload names are chosen inside visualreload folder.
+   * Determines weapon's default visual reload.  
+   * Note: Visual Reload names are chosen inside visualreload folder.
 
  * GUI_Name
-  * Determines visual reload GUI's name.  
-  * Note: Don't never use same GUI name in any node expect in same.  
-  * **TIP;** You can change GUI names without making actual seeable change by changing this ```GUI_Name: "&c- &7Visual Reload &c-"``` to ```GUI_Name: "&c&c- &7Visual Reload &c-"```
+   * Determines visual reload GUI's name.  
+   * Note: Don't never use same GUI name in any node expect in same.  
+   * **TIP;** You can change GUI names without making actual seeable change by changing this ```GUI_Name: "&c- &7Visual Reload &c-"``` to ```GUI_Name: "&c&c- &7Visual Reload &c-"```
 
  * Visual_Reload
-  * Determines weapon's visual reload(s).  
-  * Note: If ```Use_GUI_To_Select_Visual_Reload``` is ```true``` then visual reloads listed in this node will be added into GUI to choosing.
+   * Determines weapon's visual reload(s).  
+   * Note: If ```Use_GUI_To_Select_Visual_Reload``` is ```true``` then visual reloads listed in this node will be added into GUI to choosing.
 
 #### Visual Reload Folder ####
 
@@ -115,9 +115,9 @@ Item is only used and necessary if you are using Visual Reload GUI.
 ### Ammo ###
 
  * Enable_Ammo_Removing
-  * If ```true``` player can remove ammo from weapon using GUI which opens by command ```ammo_remove```.
-  * Note: When ammo is removed player will receive ammo as item if its set in CrackShot configurations.
+   * If ```true``` player can remove ammo from weapon using GUI which opens by command ```ammo_remove```.
+   * Note: When ammo is removed player will receive ammo as item if its set in CrackShot configurations.
  * GUI_Name
-  * Determines ammo removing GUI's name.  
-  * Note: Don't never use same GUI name in any node expect in same.  
-  * **TIP;** You can change GUI names without making actual seeable change by changing this ```GUI_Name: "&c- &7Ammo Inv &c-"``` to ```GUI_Name: "&c&c- &7Ammo Inv &c-"```  
+   * Determines ammo removing GUI's name.  
+   * Note: Don't never use same GUI name in any node expect in same.  
+   * **TIP;** You can change GUI names without making actual seeable change by changing this ```GUI_Name: "&c- &7Ammo Inv &c-"``` to ```GUI_Name: "&c&c- &7Ammo Inv &c-"```  
