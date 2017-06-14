@@ -114,22 +114,22 @@ Message player gets when trying to shoot while ```Require_Both_Hands``` is true 
 ### Trails ###
 
  * Use_GUI_To_Select_Trails
-  * If ```true``` trail will be ```Default_Trail``` if not changed.  
-  * Note: Using this node players can change weapon's trail using GUI.
+   * If ```true``` trail will be ```Default_Trail``` if not changed.  
+   * Note: Using this node players can change weapon's trail using GUI.
 
  * Default_Trail
-  * Determines weapon's default trail.  
-  * Note: Trail names are chosen inside trails folder.
+   * Determines weapon's default trail.  
+   * Note: Trail names are chosen inside trails folder.
 
  * GUI_Name
-  * Determines trail GUI's name.  
-  * Note: Don't never use same GUI name in any node expect in same.  
-  * **TIP;** You can change GUI names without making actual seeable change by changing this ```GUI_Name: "&c- &7Trail &c-"``` to ```GUI_Name: "&c&c- &7Trail &c-"```
+   * Determines trail GUI's name.  
+   * Note: Don't never use same GUI name in any node expect in same.  
+   * **TIP;** You can change GUI names without making actual seeable change by changing this ```GUI_Name: "&c- &7Trail &c-"``` to ```GUI_Name: "&c&c- &7Trail &c-"```
 
  * Trail
-  * Determines weapon's trail(s).  
-  * Note: If you want to use multiple trails put ```,``` between them. For example ```Trail: "Trail1,Trail2,Trail3"```  
-  * Note: If ```Use_GUI_To_Select_Trails``` is ```true``` then trails listed in this node will be added into GUI to choosing.
+   * Determines weapon's trail(s).  
+   * Note: If you want to use multiple trails put ```,``` between them. For example ```Trail: "Trail1,Trail2,Trail3"```  
+   * Note: If ```Use_GUI_To_Select_Trails``` is ```true``` then trails listed in this node will be added into GUI to choosing.
 
 #### Trails Folder ####
 
@@ -256,19 +256,19 @@ Lost_Control_Message: "&7You have lost control to projectile!"
 ```
 
  * Velocity_Update_Interval  
-  * Determines when projectile's velocity should be updated to right direction.
+   * Determines when projectile's velocity should be updated to right direction.
 
  * Control_Access_After  
-  * Determines the time after shot player gets control to projectile.
+   * Determines the time after shot player gets control to projectile.
 
  * Lose_Control_Distance  
-  * Determines how far projectile can travel before player loses control projectile.
+   * Determines how far projectile can travel before player loses control projectile.
 
  * Lose_Control_Time  
-  * Determines time after players loses control to projectile.
+   * Determines time after players loses control to projectile.
 
  * Lost_Control_Message  
-  * Message player gets when he loses control to projectile.
+   * Message player gets when he loses control to projectile.
 
 ### Homing_Projectiles ###
 
@@ -286,26 +286,26 @@ Homing_Projectiles:
 ```
 
  * Radius_To_Nearest_Entity
-  * If victim is further than this radius player's homing projectiles can't try to target victim.
+   * If victim is further than this radius player's homing projectiles can't try to target victim.
  * Crosshair_To_Lock
-  * If ```true``` then only victims in player's crosshair can get locked to homing projectile's target.
+   * If ```true``` then only victims in player's crosshair can get locked to homing projectile's target.
  * Message_To_Shooter
-  * Determines the message sent for shooter when homing projectiles finds target.
-  * Note:
-    * ```#SHOOTER#``` is replaced to shooter's name.
-    * ```#VICTIM#``` is replaced to victim's name.
+   * Determines the message sent for shooter when homing projectiles finds target.
+   * Note:
+     * ```#SHOOTER#``` is replaced to shooter's name.
+     * ```#VICTIM#``` is replaced to victim's name.
  * Message_To_Victim
-  * Determines the message sent for victim when homing projectiles lock to him.
-  * Note:
-    * ```#SHOOTER#``` is replaced to shooter's name.
-    * ```#VICTIM#``` is replaced to victim's name.
+   * Determines the message sent for victim when homing projectiles lock to him.
+   * Note:
+     * ```#SHOOTER#``` is replaced to shooter's name.
+     * ```#VICTIM#``` is replaced to victim's name.
  * Lose_Control_Time
-  * Determines after how many ticks homing projectile will stop chasing victim.
+   * Determines after how many ticks homing projectile will stop chasing victim.
  * Lost_Control_Message
-  * Determines the message sent for player when homing projectile stops chasing its target.
-  * Note:
-    * ```#SHOOTER#``` is replaced to shooter's name.
-    * ```#VICTIM#``` is replaced to victim's name.
+   * Determines the message sent for player when homing projectile stops chasing its target.
+   * Note:
+     * ```#SHOOTER#``` is replaced to shooter's name.
+     * ```#VICTIM#``` is replaced to victim's name.
 
 ### Bouncing_Projectiles ###
 
@@ -317,13 +317,13 @@ Bounce_Amount: 3
 ```
 
  * Decrese_Velocity_Per_Bounce
-  * Determines how much projectile's speed is decreased per bounce.
-  * ```0.6``` is recommended. If this value is higher than ```1.0``` then projectile's speed will be increased.
+   * Determines how much projectile's speed is decreased per bounce.
+   * ```0.6``` is recommended. If this value is higher than ```1.0``` then projectile's speed will be increased.
  * Minium_Velocity
-  * Determines minium speed for projectile on bounce to keep bouncing.
-  * ```0.6``` is recommended for this also.
+   * Determines minium speed for projectile on bounce to keep bouncing.
+   * ```0.6``` is recommended for this also.
  * Bounce_Amount
-  * Determines maxium amount of bounces for projectile.
+   * Determines maxium amount of bounces for projectile.
 
 ### Increasing_Fire_Rate ###
 
@@ -339,24 +339,24 @@ Decrease_Back_to_Starting_Rate:
 ```
 
  * Starting_Rate
-  * Determines starting fire rate
-  * Note: Value needs to be between ```1``` and ```16```.
+   * Determines starting fire rate
+   * Note: Value needs to be between ```1``` and ```16```.
  * Add_Rate_Per_Shot
-  * Determines how much fire rate is added per shot.
-  * Note: Use negative values to decrease fire rate per shot.
+   * Determines how much fire rate is added per shot.
+   * Note: Use negative values to decrease fire rate per shot.
  * Minium_Rate_For_Shot
-  * Determines minium fire rate for weapon.
-  * Note: Value needs to be between ```1``` and ```16```.
+   * Determines minium fire rate for weapon.
+   * Note: Value needs to be between ```1``` and ```16```.
  * Maxium_Rate_For_Shot
-  * Determines maxium fire rate for weapon.
-  * Note: Value needs to be between ```1``` and ```16```.
+   * Determines maxium fire rate for weapon.
+   * Note: Value needs to be between ```1``` and ```16```.
  * Decrease_Back_to_Starting_Rate
-  * Minium_Milliseconds
-    * Determines minium time in milliseconds after weapon's fire rate is decreased back to ```Starting_Rate```.
-    * Note: ```1000``` = 1 second.
-  * Maxium_Milliseconds
-    * Determines maxium time in milliseconds after weapon's fire rate is decreased back to ```Starting_Rate```.
-    * Note: ```1000``` = 1 second.
+   * Minium_Milliseconds
+     * Determines minium time in milliseconds after weapon's fire rate is decreased back to ```Starting_Rate```.
+     * Note: ```1000``` = 1 second.
+   * Maxium_Milliseconds
+     * Determines maxium time in milliseconds after weapon's fire rate is decreased back to ```Starting_Rate```.
+     * Note: ```1000``` = 1 second.
 
 ### Custom_Bullet_Spread ###
 
@@ -387,33 +387,33 @@ While_Not_Touching_Ground:
 ```
 
  * Maxium_Y_Spread_Lower
-  * Determines maxium amount of Y spread for lower value.
-  * Note: This needs to be lower than ```Maxium_Y_Spread_Higher```.
+   * Determines maxium amount of Y spread for lower value.
+   * Note: This needs to be lower than ```Maxium_Y_Spread_Higher```.
  * Maxium_Y_Spread_Higher
-  * Determines maxium amount of Y spread for higher value.
-  * Note: This needs to be higher than ```Maxium_Y_Spread_Lower```.
+   * Determines maxium amount of Y spread for higher value.
+   * Note: This needs to be higher than ```Maxium_Y_Spread_Lower```.
  * Minium_Starting_Y_Spread
-  * Determines minium amount for Y starting spread.
+   * Determines minium amount for Y starting spread.
  * Maxium_Starting_Y_Spread
-  * Determines maxium amount for Y starting spread.
+   * Determines maxium amount for Y starting spread.
  * Decrease_Spread_Back_to_Normal
-  * Minium_Milliseconds
-    * Determines minium time in milliseconds after weapon's spread is decreased back to ```Minium_Starting_Y_Spread``` and ```Maxium_Starting_Y_Spread```.
-    * Note: ```1000``` = 1 second.
-  * Maxium_Milliseconds
-    * Determines maxium time in milliseconds after weapon's spread is decreased back to ```Minium_Starting_Y_Spread``` and ```Maxium_Starting_Y_Spread```.
-    * Note: ```1000``` = 1 second.
+   * Minium_Milliseconds
+     * Determines minium time in milliseconds after weapon's spread is decreased back to ```Minium_Starting_Y_Spread``` and ```Maxium_Starting_Y_Spread```.
+     * Note: ```1000``` = 1 second.
+   * Maxium_Milliseconds
+     * Determines maxium time in milliseconds after weapon's spread is decreased back to ```Minium_Starting_Y_Spread``` and ```Maxium_Starting_Y_Spread```.
+     * Note: ```1000``` = 1 second.
  * ZX_Spread
-  * Determines width spread per circumstance.
+   * Determines width spread per circumstance.
  * Increase_Y_Spread_Per_Shot
-  * Determines height spread increase per circumstance.
+   * Determines height spread increase per circumstance.
 
 ### Bullet_Drop ###
 
  * Maxium_Distance_To_Targeted_Block
-  * Determines maxium distance from where block can be taken for bullet to drop.
+   * Determines maxium distance from where block can be taken for bullet to drop.
  * Drop_Bullet_Above_Amount
-  * Determines how many blocks above bullet is droppen from chosen block.
+   * Determines how many blocks above bullet is droppen from chosen block.
 
 ### Delay_Bar ###
 
