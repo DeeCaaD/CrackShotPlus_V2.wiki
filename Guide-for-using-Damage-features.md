@@ -81,25 +81,25 @@ Note: ```#DAMAGE#``` is replaced to damage amount.
 ### No_Knockback ###
 
  * Affect_Players
-  * If ```true``` then players wont get knocked from this weapon.
+   * If ```true``` then players wont get knocked from this weapon.
  * Affect_Mobs_And_Animals
-  * If ```true``` then mobs or animals wont get knocked from this weapon.
-  * Note: This node doesn't work perfectly for mobs and animals. It works perfectly only for players.
+   * If ```true``` then mobs or animals wont get knocked from this weapon.
+   * Note: This node doesn't work perfectly for mobs and animals. It works perfectly only for players.
 
 ### Title_And_Subtitle ###
 
  * Shooter
-  * Shows title and/or subtitle for shooter based on circumstance.
-  * Note:
-    * ```#DAMAGE#``` is replaced to damage amount.
-    * ```#SHOOTER#``` is replaced to shooter's name.
-    * ```#VICTIM#``` is replaced to victim's name.
+   * Shows title and/or subtitle for shooter based on circumstance.
+   * Note:
+     * ```#DAMAGE#``` is replaced to damage amount.
+     * ```#SHOOTER#``` is replaced to shooter's name.
+     * ```#VICTIM#``` is replaced to victim's name.
  * Victim
-  * Shows title and/or subtitle for victim based on circumstance.
-  * Note:
-    * ```#DAMAGE#``` is replaced to damage amount.
-    * ```#SHOOTER#``` is replaced to shooter's name.
-    * ```#VICTIM#``` is replaced to victim's name.
+   * Shows title and/or subtitle for victim based on circumstance.
+   * Note:
+     * ```#DAMAGE#``` is replaced to damage amount.
+     * ```#SHOOTER#``` is replaced to shooter's name.
+     * ```#VICTIM#``` is replaced to victim's name.
 
 ### Spawn_Firework ###
 
@@ -111,23 +111,23 @@ Flicker: false
 ```
 
  * Shape
-  * Determines the shape of firework.
-  * Note: Valid shapes are ```BALL```, ```BALL_LARGE```, ```BURST```, ```CREEPER``` and ```STAR```
+   * Determines the shape of firework.
+   * Note: Valid shapes are ```BALL```, ```BALL_LARGE```, ```BURST```, ```CREEPER``` and ```STAR```
  * Color
-  * Determines firework's color from RGB
-  * Note: ```R-G-B```, every value needs to be between ```0``` and ```255```.
-  * [You can use this to find right colors](http://www.colorschemer.com/online.html)
+   * Determines firework's color from RGB
+   * Note: ```R-G-B```, every value needs to be between ```0``` and ```255```.
+   * [You can use this to find right colors](http://www.colorschemer.com/online.html)
  * Flicker
-  * If ```true``` then firework's flicker will be enabled.
+   * If ```true``` then firework's flicker will be enabled.
 
 ### Custom_Sounds ###
 
  * Shooter_Location
-  * Plays custom sound based on circumstance at shooter's location.
-  * Note: Note: ```<Sound>,<Volume>,<Pitch>```  
+   * Plays custom sound based on circumstance at shooter's location.
+   * Note: Note: ```<Sound>,<Volume>,<Pitch>```  
  * Victim_Location
-  * Plays custom sound based on circumstance at victim's location.
-  * Note: Note: ```<Sound>,<Volume>,<Pitch>```  
+   * Plays custom sound based on circumstance at victim's location.
+   * Note: Note: ```<Sound>,<Volume>,<Pitch>```  
 
 ### Damage_Increase_Based_On_Armor ###
 
@@ -160,10 +160,10 @@ Boots:
 ```
 
  * Helmet
-  * Increases damage based on what helmet victim is wearing.
+   * Increases damage based on what helmet victim is wearing.
  * Chestplate
-  * Increases damage based on what chestplate victim is wearing.
+   * Increases damage based on what chestplate victim is wearing.
  * Leggings
-  * Increases damage based on what leggings victim is wearing.
+   * Increases damage based on what leggings victim is wearing.
  * Boots
-  * Increases damage based on what boots victim is wearing.
+   * Increases damage based on what boots victim is wearing.
