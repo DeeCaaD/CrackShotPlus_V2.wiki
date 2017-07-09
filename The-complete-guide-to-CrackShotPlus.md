@@ -77,11 +77,35 @@ CrackShotPlus's resource pack is inside CrackShotPlus.jar. It generates itself i
 
 # *Permissions* #
 
-Suggested to add permissions like this:
+ * **List of permissions**
+   * csp.reload
+   * csp.use.all
+   * csp.attachment.all
+   * csp.ammo.all
+   * csp.visualreload.all
+   * csp.trail.all
+   * csp.skin.all
+   * csp.see.killfeed
 
- * **Admin**: ```csp.reload``` permissions.
- * **VIP**: ```csp.visualreload.(visualReloadName)``` and/or ```csp.visualreload.all```, ```csp.trail.(trailName)``` and/or ```csp.trail.all``` and ```csp.skin.(skinName)``` and/or ```csp.skin.all```.
- * **Everyone**: ```csp.use.(weaponName)``` and/or ```csp.use.all```, ```csp.attachment.(attachmentName)``` and/or ```csp.attachment.all```, ```csp.ammo.all``` and/or ```csp.ammo.(weaponName)``` and ```csp.see.killfeed```.
+ * **List of permissions granted by default**
+   * csp.use.all
+   * csp.attachment.all
+   * csp.ammo.all
+   * csp.visualreload.all
+   * csp.trail.all
+   * csp.skin.all
+   * csp.see.killfeed
+     * Because those permissions are granted by default you must negate them incase you want to specify which weapons your players can use.
+	 * Negating permissions is easy, simply add that same permission, but with dash. Ex. -csp.use.all
+	 
+ * In this example player wouldn't be able to use any other skin expect ```Blue``` and ```Red``` because ```-csp.skin.all``` permission is added to negate default granted permission ```csp.skin.all```.
+```
+permissions:
+- -csp.skin.all
+- csp.skin.Blue
+- csp.skin.Red 
+```
+
  * **csp.reload**
    * Reloading CrackShotPlus, getting notification from updates... etc.
  * **csp.use**
@@ -203,6 +227,13 @@ CSPAPI csp = new CSPAPI();
  * getItemStack() - Returns event's weapon as itemstack.
  * isAddingVisualReload() - Returns ```true``` if adding visual reload and ```false``` if detaching.
  * getNewVisualReload() - Returns event's new visual reload.
+
+## *WeaponPickupEvent* ##
+ * setCancelled() - Sets event's cancellation state.
+ * isCancelled() - Returns event's cancellation state.
+ * getWeaponTitle() - Returns event's weapon's weapon title.
+ * getPlayer() - Returns event's player.
+ * getItemStack() - Returns event's weapon as itemstack.
 
 # *List Of Trails* #
 
