@@ -1,5 +1,8 @@
 ```
     Kill:
+        Command:
+            Only_Player_Kills: <Boolean>
+            Run_Command: <String>,<String>,<etc.>
         StatTrak:
             Only_Player_Kill: <Boolean>
         Title_And_Subtitle:
@@ -13,6 +16,30 @@
             Only_Player_Kills: <Boolean>
             Title: <String>
             Time: <Integer>
+```
+
+### Command ###  
+
+ * Only_Player_Kill  
+   * If ```true``` then ```Run_Command``` will only be ran if victim is player  
+
+**Run_Command**  
+
+Make victim, killer or console run command when kill killer kills victim.  
+Note: Start command with #V# (victim), #K# (killer)or #C# (console).  
+Note:  
+ * ```#KILLED#``` is replaced to victim's name.  
+ * ```#KILLER#``` is replaced to killer's name.  
+ * ```#WEAPON#``` is replaced to weapon's name which killed victim.  
+
+Example to make **console** run command which gives killer ```apple``` and victim ```dirt```.  
+```
+Run_Command: "#C#minecraft:give #KILLER# minecraft:apple 1,#C#minecraft:give #KILLED# minecraft:dirt 1"  
+```
+
+Example to make **killer** run command which sends message to ```victim``` and **killed* run command which sends message to ```killer```  
+```
+Run_Command: "#K#minecraft:tell #KILLED# I killed you,#V#minecraft:tell #KILLER# You killed me"  
 ```
 
 ### StatTrak ###
