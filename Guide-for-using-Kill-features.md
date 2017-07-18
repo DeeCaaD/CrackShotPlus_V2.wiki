@@ -20,7 +20,7 @@
 
 ### Command ###  
 
- * Only_Player_Kill  
+ * Only_Player_Kills  
    * If ```true``` then ```Run_Command``` will only be ran if victim is player  
 
 **Run_Command**  
