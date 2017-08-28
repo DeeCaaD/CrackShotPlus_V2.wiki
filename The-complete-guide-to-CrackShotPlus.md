@@ -146,6 +146,11 @@ CSPAPI csp = new CSPAPI();
  * ```getVisualReload(ItemStack gun)``` - Returns weapon's visual reload as string.  
  * ```updateItemStackFeatures(String WeaponTitle, ItemStack Gun, Player p)``` - Returns weapon with updated CrackShotPlus features such as gun weight, skin, hide attributes... as itemstack.  
  * ```setWeaponAmmoAmount(ItemStack gun, int amount)``` - Returns weapon with changed amount of ammo as itemstack. **DOES NOT WORK FOR DUALWIELDED WEAPONS**
+ * ```getAttachmentsForWeapon(String WeaponTitle)``` - Returns all configured attachments for weapon as string list. Null if not found.
+ * ```getRandomAttachmentForWeapon(String WeaponTitle, Random Random)``` - Returns random attachment from weapon's configured attachments. Null if not found.
+ * ```getSkinsForWeapon(String weaponName)``` - Returns all configured skins for weapon as string list. Null if not found.
+ * ```getRandomSkinForWeapon(String WeaponTitle, Random Random)``` - Returns random skin from weapon's configured skins. Null if not found.
+
 
 ## *WeaponAttachmentEvent* ##
  * setCancelled() - Sets event's cancellation state.
