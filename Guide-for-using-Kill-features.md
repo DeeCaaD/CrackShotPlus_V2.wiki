@@ -94,8 +94,8 @@ Note: To see killfeed player needs permission ```csp.see.killfeed```
    * Time in ticks how long bossbar stays.
    * Note: Recommended to have maxium of ```60``` ticks.
  * Bar
-   * Color can be one of these ```BLUE```, ```GREEN```, ```PINK```, ```PURPLE```, ```RED```, ```WHITE``` or ```YELLOW```.
-   * Style can be one of these.
+   * ```Color``` can be one of these ```BLUE```, ```GREEN```, ```PINK```, ```PURPLE```, ```RED```, ```WHITE``` or ```YELLOW```.
+   * ```Style``` can be one of these.
      * ```SEGMENTED_10```
        * Splits the boss bar into 10 segments
      * ```SEGMENTED_12```
