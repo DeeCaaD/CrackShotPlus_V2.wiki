@@ -16,6 +16,9 @@
             Only_Player_Kills: <Boolean>
             Title: <String>
             Time: <Integer>
+            Bar:
+                Color: <String>
+                Style: <String>
 ```
 
 ### Command ###  
@@ -90,3 +93,16 @@ Note: To see killfeed player needs permission ```csp.see.killfeed```
  * Time
    * Time in ticks how long bossbar stays.
    * Note: Recommended to have maxium of ```60``` ticks.
+ * Bar
+   * Color can be one of these ```BLUE```, ```GREEN```, ```PINK```, ```PURPLE```, ```RED```, ```WHITE``` or ```YELLOW```.
+   * Style can be one of these.
+     * ```SEGMENTED_10```
+       * Splits the boss bar into 10 segments
+     * ```SEGMENTED_12```
+       * Splits the boss bar into 12 segments
+     * ```SEGMENTED_20```
+       * Splits the boss bar into 20 segments
+     * ```SEGMENTED_6```
+       * Splits the boss bar into 6 segments
+     * ```SOLID```
+       * Makes the boss bar solid (no segments)
