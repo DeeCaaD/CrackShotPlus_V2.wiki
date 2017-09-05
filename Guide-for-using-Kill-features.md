@@ -94,6 +94,7 @@ Note: To see killfeed player needs permission ```csp.see.killfeed```
    * Time in ticks how long bossbar stays.
    * Note: Recommended to have maxium of ```60``` ticks.
  * Bar
+   * NOTE: Only ```Color: "WHITE"``` and ```Style: SEGMENTED_20``` is hidden by default resource pack from CrackShotPlus.
    * ```Color``` can be one of these ```BLUE```, ```GREEN```, ```PINK```, ```PURPLE```, ```RED```, ```WHITE``` or ```YELLOW```.
    * ```Style``` can be one of these.
      * ```SEGMENTED_10```
