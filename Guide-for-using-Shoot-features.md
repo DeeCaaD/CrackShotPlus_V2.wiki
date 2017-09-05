@@ -75,6 +75,13 @@
             End_Action_Bar: <String>
             End_Title: <String>
             End_Subtitle: <String>
+        Camera_Recoil:
+            Upwards:
+                Minium: <Double>
+                Maxium: <Double>
+            Sideways:
+                Minium: <Double>
+                Maxium: <Double>
 ```
 
 #### Invisible_Projectiles ####
@@ -428,3 +435,10 @@ Note these in ```End_Action_Bar```, ```End_Title``` and ```End_Subtitle```:
  * These messages are sent when delay has ended.
  * ```#WEAPON#``` is replaced to weapon's name.
  * ```#SLOT#``` is replaced to integer of slot where weapon's delay ended.
+
+### Camera_Recoil ###
+
+ * Upwards
+   * Determines how much after shot player's view is moved up (minium & maxium)
+ * Sideways
+   * Determines how much after shot player's view is moved sideways (minium & maxium)
