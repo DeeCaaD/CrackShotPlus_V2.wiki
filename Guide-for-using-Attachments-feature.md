@@ -19,6 +19,7 @@
 * SILENCER
 * SCOPE
 * RELOAD
+* CAMERA_RECOIL
 
 ## *Applying Attachments* ##
 
@@ -167,6 +168,13 @@ Attachment:
     Reload:
         Change_Reload_Duration: <Integer>
         Change_Reload_Sounds: <String>
+    Camera_Recoil:
+        Decrease_Upwards:
+            Minium: <Double>
+            Maxium: <Double>
+        Decrease_Sideways:
+            Minium: <Double>
+            Maxium: <Double>
     Crafting:
         Amount: <Integer>
         Shaped_Recipe: <Boolean>
@@ -277,3 +285,7 @@ Note: This attachment stacks with other same kind of attachments.
 Note: Supports custom sounds also.  
 Note: ```Change_Reload_Sounds``` changes custom reload sound if used else it uses CrackShot [own](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#customizable-sounds-) sound playing system.  
 Note: Don't let weapons have multiple this kind of attachments and if you do only last added this kind of attachment will work.  
+
+## *CAMERA_RECOIL* ##
+
+Note: This attachment stacks with other same kind of attachments.  
