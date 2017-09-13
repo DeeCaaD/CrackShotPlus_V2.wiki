@@ -53,5 +53,7 @@ Below is a list of variables you can use in ```Update_Lore```.
  * #EXPLOSION_RADIUS# - Returns weapon's explosion radius.
  * #BURST_FIRE_AMOUNT# - Returns weapon's burst fire amount.
  * #BOUNCE_AMOUNT# - Returns weapon's bullet bounce amount.
+ * #CAMERA_RECOIL_UPWARDS# - Returns weapon's camera recoil upwards.
+ * #CAMERA_RECOIL_SIDEWAYS# - Returns weapon's camera recoil sideways.
 
 ## **Take examples from default weapons!** ##
