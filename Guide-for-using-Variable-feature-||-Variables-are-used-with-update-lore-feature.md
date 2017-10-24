@@ -49,7 +49,7 @@ Below is a list of variables you can use in ```Update_Lore```.
  * #PROJECTILE_SPEED# - Returns weapon's projectile speed.
  * #RELOAD_DURATION# - Returns weapon's reload duration.
  * #RELOAD_AMOUNT# - Returns weapon's reload amount.
- * #DAMAGE_MULTIPLIER# - Returns weapon's explosion damage multiplier.
+ * #EXPLOSION_DAMAGE_MULTIPLIER# - Returns weapon's explosion damage multiplier.
  * #EXPLOSION_RADIUS# - Returns weapon's explosion radius.
  * #BURST_FIRE_AMOUNT# - Returns weapon's burst fire amount.
  * #BOUNCE_AMOUNT# - Returns weapon's bullet bounce amount.
