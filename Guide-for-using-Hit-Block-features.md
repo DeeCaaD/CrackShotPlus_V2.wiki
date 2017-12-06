@@ -13,7 +13,7 @@
             Blacklist: <Boolean>
             Regen_Blocks_After_Milliseconds: <Integer>
             Blocks_List:
-            - <Integer>:<Byte>
+            - <Integer>:<Byte>~<Integer>
             - <etc.>
             Explosion:
                 Radius: <Integer>
@@ -72,12 +72,14 @@ Blocks_List:
 
 Example taken from ```Bazooka``` weapon.
 ```
-Regen_Blocks_After_Milliseconds: 10000
-Blocks_List:
-- "20"
-- "95"
-- "102"
-- "160"
+Break_Blocks:
+    Blacklist: false
+    Regen_Blocks_After_Milliseconds: 10000
+    Blocks_List:
+    - "20"
+    - "95"
+    - "102"
+    - "160"
 Explosion:
     Radius: 5
 ```
@@ -89,13 +91,19 @@ Regen_Blocks_After_Milliseconds: 10000
 
  * Blacklist
    * If ```false``` then blocks listed in ```Blocks_List``` can only be breaked.
-   * Note: This node doesn't support explosions.
  * Regen_Blocks_After_Milliseconds
    * Determines time in milliseconds after blocks should be regenerated.
    * Note: From ```config.yml``` can be chosen how usually breaked blocks are checked using node ```Break_Blocks_Update_Interval```.
    * Note: ```1000``` = 1 second.
  * Blocks_List
    * Determines blocks which can't be breaked or can be breaked.
+   * This ```- <Integer>:<Byte>~<Integer>``` means
+     * ```- ID:DATA~SHOTS REQUIRED TO DESTROY```
+     * Three examples:
+       * ```- 20``` Destroys glass with one shot
+       * ```- 5:1``` Destroys spruce planks with one shot
+       * ```- 49~5``` Destroys obsidain with five shots
+     * Note: SHOTS REQUIRED TO DESTROY doesn't support ```Blacklist: false```
  * Explosion
    * Radius
      * Determines explosion's radius.
