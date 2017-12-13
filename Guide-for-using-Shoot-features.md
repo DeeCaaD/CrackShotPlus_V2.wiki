@@ -202,6 +202,7 @@ EnergyTrail:
         Particle_Count: <Integer>
     Circle:
         Maxium_Circle_Size: <Double>
+        Non_Increasing_Circle: <Boolean>
     Item:
         Item_Type: <Integer>:<Byte>
         Item_Name: <String>
@@ -215,6 +216,7 @@ This were an example of things which weapon which is using energy can have for t
 Only ```Trail``` and ```Trail_Radius``` is necessary for energy trail to work others are just extra.  
 Item is only used and necessary if you are using Trail GUI.  
 Note: ```Maxium_Circle_Size``` is used if instead of straight trail you want increasing circle trail. For example if your weapon's energy does damage in radius of ```3.5``` then you would more likely put this to ```3.5```.  
+Note: ```Non_Increasing_Circle``` value ```true``` means circle will be always ```Maxium_Circle_Size``` and value ```false``` means circle will slowly increase its size to ```Maxium_Circle_Size```
 ```Trail_Go_Through``` can be ```all```, ```none```, ```entities``` or ```walls```.  
  * ```all``` means trails can go thru entities and walls  
  * ```none``` means trails can't go thru entities or walls  
