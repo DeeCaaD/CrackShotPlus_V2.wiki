@@ -72,7 +72,7 @@ VisualReload:
         Title: <String>
         Subtitle: <String>
     Item:
-        Item_Type: <ID>:<BYTE>
+        Item_Type: <String>:<BYTE>
         Item_Name: <String>
         Item_Lore:
         - <String>
@@ -103,7 +103,7 @@ Gray_Reload:
     Reload_Complete_Message:
         Action_Bar: "&7Reload completed&c!"
     Item:
-        Item_Type: "359"
+        Item_Type: "SHEARS"
         Item_Name: "&7Rel&coad"
         Item_Lore:
         - "&7Stats&c:"
