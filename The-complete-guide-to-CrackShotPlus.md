@@ -15,7 +15,8 @@
 * [Frequently Asked Questions](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#frequently-asked-questions)
 * [Permissions](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#permissions)
 * [CrackShotPlus API](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#crackshotplus-api)
-* [List Of Trails](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#list-of-trails)
+* [List Of Trails (effect)](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#list-of-effects)
+* [List Of Trails (particle)](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#list-of-particles)
 * [List Of Entity Types](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#list-of-entity-types)
 
 # *Getting started* #
@@ -240,9 +241,10 @@ CSPAPI csp = new CSPAPI();
  * getPlayer() - Returns event's player.
  * getItemStack() - Returns event's weapon as itemstack.
 
-# *List Of Trails* #
+# *List Of Effects* #
 
 Note: This is trail list for 1.11.  
+Note: Effects can be used in any version and can be enabled by changing ```Use_To_Spawn_Trails``` in ```basic.yml``` to  ```EFFECT```. Effects doesn't contain newest particles in minecraft.  
 
 ```
 CLOUD
@@ -268,8 +270,8 @@ NOTE
 PARTICLE_SMOKE
 PORTAL
 POTION_BREAK
-POTION_SWIRL (Can be used with particleColor)
-POTION_SWIRL_TRANSPARENT (Can be used with particleColor)
+POTION_SWIRL
+POTION_SWIRL_TRANSPARENT
 SLIME
 SMALL_SMOKE
 SMOKE
@@ -283,9 +285,65 @@ WATERDRIP
 WITCH_MAGIC
 ```
 
+# *List Of Particles* #
+
+Note: Particles can be used in 1.9 and above and can be enabled by changing ```Use_To_Spawn_Trails``` in ```basic.yml``` to  ```PARTICLE```  
+
+```
+BARRIER 
+BLOCK_CRACK 
+BLOCK_DUST 
+CLOUD 
+CRIT 
+CRIT_MAGIC 
+DAMAGE_INDICATOR 
+DRAGON_BREATH 
+DRIP_LAVA 
+DRIP_WATER 
+ENCHANTMENT_TABLE 
+END_ROD 
+EXPLOSION_HUGE 
+EXPLOSION_LARGE 
+EXPLOSION_NORMAL 
+FALLING_DUST 
+FIREWORKS_SPARK 
+FLAME 
+FOOTSTEP 
+HEART 
+ITEM_CRACK 
+ITEM_TAKE 
+LAVA 
+MOB_APPEARANCE 
+NOTE 
+PORTAL 
+REDSTONE (Can be used with particleColor)
+SLIME 
+SMOKE_LARGE 
+SMOKE_NORMAL 
+SNOW_SHOVEL 
+SNOWBALL 
+SPELL 
+SPELL_INSTANT 
+SPELL_MOB 
+SPELL_MOB_AMBIENT 
+SPELL_WITCH 
+SPIT 
+SUSPENDED 
+SUSPENDED_DEPTH 
+SWEEP_ATTACK 
+TOTEM 
+TOWN_AURA 
+VILLAGER_ANGRY 
+VILLAGER_HAPPY 
+WATER_BUBBLE 
+WATER_DROP 
+WATER_SPLASH 
+WATER_WAKE 
+```
+
 # *List Of Entity Types* #
 
-Note: This is entity type list for 1.11.  
+Note: This is entity type list for 1.11.
 
 ```
 BAT
