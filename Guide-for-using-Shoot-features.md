@@ -21,6 +21,7 @@
             Lost_Control_Message: <String>
         Homing_Projectiles:
             Radius_To_Nearest_Entity: <Integer>
+            Projectile_Turn_Ratio: <Double>
             Crosshair_To_Lock: <Boolean>
             Message_To_Shooter: <String>
             Message_To_Victim: <String>
@@ -284,9 +285,9 @@ Lost_Control_Message: "&7You have lost control to projectile!"
 Example taken from ```Homing_Projectiles``` attachment.
 ```
 Homing_Projectiles:
-    Attachment_Type: "HOMING_PROJECTILES"
     Attachments_Which_Denies: "Projectile_Control,Bouncing_Projectiles"
     Radius_To_Nearest_Entity: 48
+    Projectile_Turn_Ratio: 0.16
     Crosshair_To_Lock: false
     Message_To_Shooter: "&7You launched homing projectile to seek &c#VICTIM#&7!"
     Message_To_Victim: "&7You are being chased by &c#SHOOTER# &7homing projectile!"
@@ -296,6 +297,8 @@ Homing_Projectiles:
 
  * Radius_To_Nearest_Entity
    * If victim is further than this radius player's homing projectiles can't try to target victim.
+ * Projectile_Turn_Ratio:
+   * Choose how fast projectile turns to target
  * Crosshair_To_Lock
    * If ```true``` then only victims in player's crosshair can get locked to homing projectile's target.
  * Message_To_Shooter
