@@ -101,6 +101,8 @@ Note: Entities follow monkey bombs.
 
 ### Temporary_Turret ###
 
+Note: Player can only spawn one ```Temporary_Turret``` and it needs to disappear before spawning another ```Temporary_Turret```  
+
  * Maxium_Shots
    * Maxium amount of shots this turret can shoot before disappearing
  * Maxium_Alive_Time
