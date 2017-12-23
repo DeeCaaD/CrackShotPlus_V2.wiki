@@ -154,7 +154,7 @@ ProjectileTrail:
         Required_Distance_To_Catch: <Double>
         Space_Between_Trails: <Double>
     Item:
-        Item_Type: <Integer>:<Byte>
+        Item_Type: <String>:<Byte>
         Item_Name: <String>
         Item_Lore:
         - <String>
@@ -205,7 +205,7 @@ EnergyTrail:
         Maxium_Circle_Size: <Double>
         Non_Increasing_Circle: <Boolean>
     Item:
-        Item_Type: <Integer>:<Byte>
+        Item_Type: <String>:<Byte>
         Item_Name: <String>
         Item_Lore:
         - <String>
