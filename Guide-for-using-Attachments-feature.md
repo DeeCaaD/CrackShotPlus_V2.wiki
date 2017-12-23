@@ -181,7 +181,7 @@ Attachment:
         Shaped_Recipe: <Boolean>
         Recipe: <String>
     Item:
-        Item_Type: <Integer>:<Byte>
+        Item_Type: <String>:<Byte>
         Item_Name: <String>
         Item_Lore:
         - <String>
