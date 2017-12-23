@@ -110,6 +110,7 @@ Attachment:
         Lost_Control_Message: <String>
     Homing_Projectiles:
         Radius_To_Nearest_Entity: <Integer>
+        Projectile_Turn_Ratio: <Double>
         Crosshair_To_Lock: <Boolean>
         Message_To_Shooter: <String>
         Message_To_Victim: <String>
