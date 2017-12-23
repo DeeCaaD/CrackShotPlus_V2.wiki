@@ -5,15 +5,15 @@
             Minium_Crack: <Integer>
             Maxium_Crack: <Integer>
         Block_Transform:
-            Transform_To_Block: <Integer>:<Byte>
+            Transform_To_Block: <String>:<Byte>
             Transform_From_Block_To_Block:
-            - <Integer>:<Byte> -> <Integer>:<Byte>
+            - <String>:<Byte> -> <String>:<Byte>
             - <etc.>
         Break_Blocks:
             Blacklist: <Boolean>
             Regen_Blocks_After_Milliseconds: <Integer>
             Blocks_List:
-            - <Integer>:<Byte>~<Integer>
+            - <String>:<Byte>~<Integer>
             - <etc.>
             Explosion:
                 Radius: <Integer>
@@ -49,12 +49,6 @@ Note: ```<Sound>,<Volume>,<Pitch>```
 
 ### Block_Transform ###
 
-Example taken from ```Olympia``` weapon.
-```
-Transform_From_Block_To_Block:
-- "3:0 -> 2"
-```
-
  * Transform_To_Block
    * If this node exists then every block which get hit by this weapon's are changed to chosen block.
    * Note: This node supports terrain protection plugins like ```WorldGuard```.
@@ -64,36 +58,6 @@ Transform_From_Block_To_Block:
    * Note: This node supports terrain protection plugins like ```WorldGuard```.
 
 ### Break_Blocks ###
-
-Example taken from ```AK-47``` weapon.
-```
-Blacklist: false
-Regen_Blocks_After_Milliseconds: 10000
-Blocks_List:
-- "20"
-- "95"
-- "102"
-- "160"
-```
-
-Example taken from ```Bazooka``` weapon.
-```
-Break_Blocks:
-    Blacklist: false
-    Regen_Blocks_After_Milliseconds: 10000
-    Blocks_List:
-    - "20"
-    - "95"
-    - "102"
-    - "160"
-Explosion:
-    Radius: 5
-```
-
-Example taken from ```Grenade``` weapon.
-```
-Regen_Blocks_After_Milliseconds: 10000
-```
 
  * Blacklist
    * If ```false``` then blocks listed in ```Blocks_List``` can only be breaked.
@@ -106,9 +70,9 @@ Regen_Blocks_After_Milliseconds: 10000
    * This ```- <Integer>:<Byte>~<Integer>``` means
      * ```- ID:DATA~SHOTS REQUIRED TO DESTROY```
      * Three examples:
-       * ```- 20``` Destroys glass with one shot
-       * ```- 5:1``` Destroys spruce planks with one shot
-       * ```- 49~5``` Destroys obsidain with five shots
+       * ```- GLASS``` Destroys glass with one shot
+       * ```- STAINED_GLASS_PANE:7``` Destroys gray glass panels with one shot
+       * ```- OBSIDIAN~5``` Destroys obsidian with five shots
      * Note: SHOTS REQUIRED TO DESTROY doesn't support ```Blacklist: false```
  * Explosion
    * Radius
