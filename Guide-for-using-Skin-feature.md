@@ -69,7 +69,7 @@ Skins:
         Shaped_Recipe: <Boolean>
         Recipe: <String>
     Item:
-        Item_Type: <Integer>:<Byte>
+        Item_Type: <String>:<Byte>
         Item_Name: <String>
         Item_Lore:
         - <String>
@@ -87,43 +87,3 @@ Crafting works like in [CrackShot](https://github.com/Shampaggon/CrackShot/wiki/
  * Recipe = Ingredients  
 
 Item is always necessary for skins. However ```Default_Skin```(s) doesn't need to have chosen Item. Only actual skins.  
-
-Examples:
-```
-AK-47_NoSkin:
-    Durability: 15
-    Change_Item_Type: "291"
-```
-
-```
-AK-47_Blue:
-    Durability: 16
-    Change_Item_Type: "275"
-    Item:
-        Item_Type: "359"
-        Item_Name: "&3Blue skin"
-        Item_Lore:
-        - "&7Change your weapon skin to &3Blue&7!"
-```
-
-```
-AK-47_Pink:
-    Durability: 17
-    Change_Item_Type: "274"
-    Item:
-        Item_Type: "359"
-        Item_Name: "&dPink skin"
-        Item_Lore:
-        - "&7Change your weapon skin to &dPink&7!"
-```
-
-```
-AK-47_Red:
-    Durability: 18
-    Change_Item_Type: "273"
-    Item:
-        Item_Type: "359"
-        Item_Name: "&4Red skin"
-        Item_Lore:
-        - "&7Change your weapon skin to &4Red&7!"
-```
