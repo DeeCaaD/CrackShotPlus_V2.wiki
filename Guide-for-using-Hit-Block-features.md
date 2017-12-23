@@ -25,6 +25,12 @@
             Works_For_Animals: <Boolean>
             Explosion_End:
                 Exploding_Weapon_Name: <String>
+        Temporary_Turret:
+            Maxium_Shots: <Integer>
+            Maxium_Alive_Time: <Integer>
+            Fire_Rate: <Integer>
+            Radius_To_Nearest_Entity: <Integer>
+            Weapon_Used_To_Shoot: <String>
 ```
 
 #### Custom_Hit_Block_Sound ####
@@ -128,3 +134,19 @@ Note: Entities follow monkey bombs.
  * Exploding_Weapon_Name
    * Determines expoding weapon's name since you can't use same weapon's explosion again.
    * Note: This node is optional. 
+
+### Temporary_Turret ###
+
+ * Maxium_Shots
+   * Maxium amount of shots this turret can shoot before disappearing
+ * Maxium_Alive_Time
+   * Maxium time turret can be alive before disappearing
+   * Note: 20 = 1 second
+ * Fire_Rate
+   * How fast turret shoots
+   * Note: 20 = every 1 second one bullet
+ * Radius_To_Nearest_Entity
+   * If victim is further than this radius turret can't reach victim.
+ * Weapon_Used_To_Shoot:
+   * Decide which CrackShot weapon's projectile this turret shoots
+   * Note: Only ```arrow```, ```egg```, ```fireball```, ```witherskull``` and ```snowball``` projectile types supported
