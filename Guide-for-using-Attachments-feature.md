@@ -163,6 +163,8 @@ Attachment:
     Kill:
         Only_Player_Kills: <Boolean>
         Run_Command: <String>,<String>,<etc.>
+    Shoot:
+        Run_Command: <String>,<String>,<etc.>
     Crafting:
         Amount: <Integer>
         Shaped_Recipe: <Boolean>
@@ -287,5 +289,10 @@ Note: Don't let weapons have multiple this kind of attachments and if you do onl
 
 ## *KILL* ##
 
-Take example from [kill features](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Kill-features#command)
+Take example from [kill features](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Kill-features#command)  
+Note: This attachment stacks with other same kind of attachments.  
+
+## *SHOOT* ##
+
+Take example from [shoot features](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#run_command)  
 Note: This attachment stacks with other same kind of attachments.  
