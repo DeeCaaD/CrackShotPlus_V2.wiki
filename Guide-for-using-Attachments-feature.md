@@ -129,13 +129,16 @@ Attachment:
             Command: <String>,<String>,<etc.>
     Rapid_Fire:
         Increase_Fire_Rate: <Double>
+        Potions_Affect_Fire_Rate: <String>-<Integer>-<Integer>,<String>-<Integer>-<Integer>,<etc.>
     Spread:
+        Potions_Affect_Spread: <String>-<Double>-<Integer>,<String>-<Double>-<Integer>,<etc.>
         Decrease_Spread_While_Not_Touching_Ground: <Double>
         Decrease_Spread_While_Sprinting: <Double>
         Decrease_Spread_While_Sneaking: <Double>
         Decrease_Spread_While_Zooming: <Double>
         Decrease_Spread_While_Standing_Or_Walking: <Double>
     Custom_Spread:
+        Potions_Affect_Spread: <String>-<Double>-<Integer>,<String>-<Double>-<Integer>,<etc.>
         Decrease_Y_Spread_While_Not_Touching_Ground: <Double>
         Decrease_ZX_Spread_While_Not_Touching_Ground: <Double>
         Decrease_Y_Spread_While_Sprinting: <Double>
@@ -269,18 +272,21 @@ Note: Don't let weapons have multiple this kind of attachments
 
 ## *RAPID_FIRE* ##
 
-Note: Don't let fire rate go above ```16``` or below ```1```.  
+Note: Don't let fire rate go above ```16``` or below ```1```. If it goes CrackShotPlus changes it automatically to 1 or 16 though.  
 Note: This attachment stacks with other same kind of attachments.  
+Note: For check potions affect fire rate check [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#potions_affect_fire_rate)  
 
 ## *SPREAD* ##
 
 Note: This attachment stacks with other same kind of attachments.  
-Note: This attachment affects only to CrackShot's bullet spread, not CrackShotPlus's custom bullet spread.
+Note: This attachment affects only to CrackShot's bullet spread, not CrackShotPlus's custom bullet spread.  
+Note: For potions affect spread check [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features/#potions_affect_spread)  
 
 ## *CUSTOM_SPREAD* ##
 
 Note: This attachment stacks with other same kind of attachments.  
-Note: This attachment affects CrackShotPlus's custom bullet spread, not CrackShot's bullet spread.
+Note: This attachment affects CrackShotPlus's custom bullet spread, not CrackShot's bullet spread.  
+Note: For potions affect spread check [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features/#potions_affect_spread)  
 
 ## *SILENCER* ##
 
