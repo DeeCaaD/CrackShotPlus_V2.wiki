@@ -27,6 +27,9 @@
             Message_To_Victim: <String>
             Lose_Control_Time: <Integer>
             Lost_Control_Message: <String>
+            Entity_Target_List:
+            - <String>
+            - <etc.>
         Bouncing_Projectiles:
             Decrese_Velocity_Per_Bounce: <Double>
             Minium_Velocity: <Double>
