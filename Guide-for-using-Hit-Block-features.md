@@ -31,6 +31,7 @@
             Fire_Rate: <Integer>
             Radius_To_Nearest_Entity: <Integer>
             Weapon_Used_To_Shoot: <String>
+            Trail: <String>,<etc.>
 ```
 
 #### Custom_Hit_Block_Sound ####
@@ -116,3 +117,5 @@ Note: Player can only spawn one ```Temporary_Turret``` and it needs to disappear
  * Weapon_Used_To_Shoot:
    * Decide which CrackShot weapon's projectile this turret shoots
    * Note: Only ```arrow```, ```egg```, ```fireball```, ```witherskull``` and ```snowball``` projectile types supported
+ * Trail
+   * Used like you would normally use trails for weapon ([Trails](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#trails))
