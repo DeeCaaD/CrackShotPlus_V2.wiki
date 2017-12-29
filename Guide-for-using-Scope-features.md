@@ -33,7 +33,7 @@ Makes fast fog for player on zoom to prevent player from instantly shooting targ
 
 ### Scope_Affect_Fire_Rate ###
 
-Note: Fire rate is CURRENT FIRE RATE + CHANGE RATE. So if value is ```+ (positive)``` then fire rate is increased and if value is ```- (negative)``` then fire rate is decreased  
+Note: Fire rate is CURRENT FIRE RATE + CHANGE RATE. So if value is ```+ (positive)``` then fire rate is ```increased``` and if value is ```- (negative)``` then fire rate is ```decreased  ```
 
 ### Second_Zoom ###
 
