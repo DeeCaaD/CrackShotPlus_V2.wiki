@@ -1,26 +1,3 @@
-# Attachments #
-* [List Of Attachment Modules](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Attachments-feature/#list-of-attachment-modules)
-* PROJECTILE_CONTROL
-* HOMING_PROJECTILES
-* BOUNCING_PROJECTILES
-* STATTRAK
-* EXTENDED_CLIP
-* WEIGHT
-* HEADSHOT
-* BACKSTAB
-* CRITICAL_HIT
-* HIT
-* INCENDIARY
-* ATTACHMENT_TOGGLE
-* ATTACHMENT
-* RAPID_FIRE
-* SPREAD
-* CUSTOM_SPREAD
-* SILENCER
-* SCOPE
-* RELOAD
-* CAMERA_RECOIL
-
 ## *Applying Attachments* ##
 
 Each attachment has item configured for that specified attachment. That item is what you're going to need. I personally prefer adding Crafting Recipe for that attachment item, but some may not. If some doesn't want to add Crafting Recipe they can always use ```/attachment all``` command to take weapon's attachment items into inventory and then make Admin Shop ingame to sell those attachments.  
@@ -116,6 +93,10 @@ Attachment:
         Message_To_Victim: <String>
         Lose_Control_Time: <Integer>
         Lost_Control_Message: <String>
+        Entity_Target_Blacklist: <Boolean>
+        Entity_Target_List:
+        - <String>
+        - <etc.>
     Bouncing_Projectiles:
         Decrese_Velocity_Per_Bounce: <Double>
         Minium_Velocity: <Double>
