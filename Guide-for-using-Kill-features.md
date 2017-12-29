@@ -26,7 +26,7 @@
  * Only_Player_Kills  
    * If ```true``` then ```Run_Command``` will only be ran if victim is player  
 
-**Run_Command**  
+#### **Run_Command** ####  
 
 Make victim, killer or console run command when kill killer kills victim.  
 Note: Start command with #V# (victim), #K# (killer) or #C# (console).  
