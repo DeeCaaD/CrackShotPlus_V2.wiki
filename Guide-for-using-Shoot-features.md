@@ -7,7 +7,7 @@
         Custom_Shoot_Sound: <String>-<Double>-<Double>,<etc.>
         Require_Both_Hands: <Boolean>
         Require_Both_Hands_Message: <String>
-        Run_Command: <String>,<String>,<etc.>
+        Shoot_Run_Command: <String>,<String>,<etc.>
         Trails:
             GUI:
                 Use_GUI_To_Select_Trails: <Boolean>
@@ -124,7 +124,7 @@ Note: If using ```Copy_Weapon_To_Off_Hand``` player can shoot when player has ri
 
 Message player gets when trying to shoot while ```Require_Both_Hands``` is true and player has item in offhand.  
 
-#### Run_Command ####
+#### Shoot_Run_Command ####
 
 Make shooter or console run command when shooting 
 Note: Start command with #P# (shooter) or #C# (console).  
