@@ -8,6 +8,7 @@
         Require_Both_Hands: <Boolean>
         Require_Both_Hands_Message: <String>
         Shoot_Run_Command: <String>,<String>,<etc.>
+        Potions_Affect_Spread: <String>-<Double>-<Integer>,<String>-<Double>-<Integer>,<etc.>
         Trails:
             GUI:
                 Use_GUI_To_Select_Trails: <Boolean>
@@ -131,6 +132,14 @@ Note: Start command with #P# (shooter) or #C# (console).
 Note:  
  * ```#PLAYER#``` is replaced to shooter's name.  
  * ```#WEAPON#``` is replaced to weapon's name which shot.  
+
+#### Potions_Affect_Spread ####
+
+[Potion Effect Type list](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#list-of-potion-effect-types)  
+Note: ```<Potion Effect Type>-<Change rate>-<Potion amplifier check>,<etc.>```  
+Note: Final spread is CURRENT SPREAD * CHANGE RATE. So if change rate is 0.6 then final spread is 60% from normal and if change rate is 1.4 then final spread is 140%.  
+Note: Potion amplifier check isn't much. This works like this also ```<Potion Effect Type>-<Change rate>,<etc.>```  
+Note: Supports custom spread also
 
 ### Trails ###
 
