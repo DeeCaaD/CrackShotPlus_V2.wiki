@@ -162,6 +162,7 @@ Attachment:
     Scope:
         Increase_Zoom: <Integer>
         Night_Vision: <Boolean>
+        Scope_Affect_Fire_Rate: <Integer>
     Incendiary:
         Incendiary_Time: <Integer>
     Attachment:
@@ -305,6 +306,7 @@ Note: ```Change_Sounds``` changes custom shoot sound if used else it uses CrackS
 
 ## *SCOPE* ##
 
+Note: For scope affect fire rate check [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Scope-features#scope_affect_fire_rate)  
 Note: This attachment stacks with other same kind of attachments.  
 
 ## *RELOAD* ##
