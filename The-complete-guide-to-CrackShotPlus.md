@@ -287,6 +287,7 @@ WITCH_MAGIC
 
 # *List Of Particles* #
 
+Note: This is trail list for 1.12.  
 Note: Particles can be used in 1.9 and above and can be enabled by changing ```Use_To_Spawn_Trails``` in ```basic.yml``` to  ```PARTICLE```  
 
 ```
