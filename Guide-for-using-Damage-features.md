@@ -2,6 +2,10 @@
     Damage:
         Damage_Hologram_Format: <String>
         Shooter_Knockback: <Double>
+        Potions_Affect_Headshot: <String>-<Integer>-<Integer>,<String>-<Integer>-<Integer>,<etc.>
+        Potions_Affect_Backstab: <String>-<Integer>-<Integer>,<String>-<Integer>-<Integer>,<etc.>
+        Potions_Affect_Critical_Hit: <String>-<Integer>-<Integer>,<String>-<Integer>-<Integer>,<etc.>
+        Potions_Affect_Hit: <String>-<Integer>-<Integer>,<String>-<Integer>-<Integer>,<etc.>
         No_Knockback:
             Affect_Players: <Boolean>
             Affect_Mobs_And_Animals: <Boolean>
@@ -96,6 +100,13 @@ Note: ```#DAMAGE#``` is replaced to damage amount.
 
 Knockback shooter on damage.  
 Note: Positive value makes damager go closer to victim and negative value makes shooter go backwards from victim
+
+### Potions_Affect ###
+
+[Potion Effect Type list](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#list-of-potion-effect-types)  
+Note: ```<Potion Effect Type>-<Change rate>-<Potion amplifier check>,<etc.>```  
+Note: Damage is CURRENT DAMAGE + CHANGE RATE. So if value is ```+ (positive)``` then damage is ```increased``` and if value is ```- (negative)``` then damage is ```decreased```  
+Note: Potion amplifier check isn't much. This works like this also ```<Potion Effect Type>-<Change rate>,<etc.>```  
 
 ### No_Knockback ###
 
