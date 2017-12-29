@@ -9,6 +9,7 @@
         Require_Both_Hands_Message: <String>
         Shoot_Run_Command: <String>,<String>,<etc.>
         Potions_Affect_Spread: <String>-<Double>-<Integer>,<String>-<Double>-<Integer>,<etc.>
+        Potions_Affect_Fire_Rate: <String>-<Integer>-<Integer>,<String>-<Integer>-<Integer>,<etc.>
         Trails:
             GUI:
                 Use_GUI_To_Select_Trails: <Boolean>
@@ -137,9 +138,16 @@ Note:
 
 [Potion Effect Type list](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#list-of-potion-effect-types)  
 Note: ```<Potion Effect Type>-<Change rate>-<Potion amplifier check>,<etc.>```  
-Note: Final spread is CURRENT SPREAD * CHANGE RATE. So if change rate is 0.6 then final spread is 60% from normal and if change rate is 1.4 then final spread is 140%.  
+Note: Spread is CURRENT SPREAD * CHANGE RATE. So if change rate is ```0.6``` then final spread is ```60%``` from normal and if change rate is ```1.4``` then final spread is ```140%```.  
 Note: Potion amplifier check isn't much. This works like this also ```<Potion Effect Type>-<Change rate>,<etc.>```  
-Note: Supports custom spread also
+Note: Supports custom spread also  
+
+#### Potions_Affect_Fire_Rate ####
+
+[Potion Effect Type list](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#list-of-potion-effect-types)  
+Note: ```<Potion Effect Type>-<Change rate>-<Potion amplifier check>,<etc.>```  
+Note: Fire rate is CURRENT FIRE RATE + CHANGE RATE. So if value is ```+ (positive)``` then fire rate is ```increased``` and if value is ```- (negative)``` then fire rate is ```decreased```  
+Note: Potion amplifier check isn't much. This works like this also ```<Potion Effect Type>-<Change rate>,<etc.>```  
 
 ### Trails ###
 
