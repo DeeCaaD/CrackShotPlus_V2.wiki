@@ -157,6 +157,9 @@ Attachment:
         Decrease_Sideways:
             Minium: <Double>
             Maxium: <Double>
+    Explode:
+        Weapon_Used_For_Explosion: <String>
+        Explosion_Trigger: <String>
     Crafting:
         Amount: <Integer>
         Shaped_Recipe: <Boolean>
@@ -271,3 +274,10 @@ Note: Don't let weapons have multiple this kind of attachments and if you do onl
 ## *CAMERA_RECOIL* ##
 
 Note: This attachment stacks with other same kind of attachments.  
+
+## *EXPLODE* ##
+
+```Weapon_Used_For_Explosion``` determines which weapon is used to create the explosion.  
+```Explosion_Trigger``` has to be one of these ```BOTH```, ```HIT_BLOCK``` or ```DAMAGE```.  
+Note: ```HIT_BLOCK``` doesn't always work, even after damaging victim hit block even can still be triggered  
+Note: Don't let weapons have multiple this kind of attachments and if you do only last added this kind of attachment will work.  
