@@ -4,6 +4,7 @@
         Scope_Skin: <Boolean>
         Custom_Scope_Sound: <String>-<Double>-<Double>,<etc.>
         Fog: <Boolean>
+        Scope_Affect_Fire_Rate: <Integer>
         Second_Zoom:
             Amount: <Integer>
             Fog: <Boolean>
@@ -29,6 +30,10 @@ Note: ```<Sound>,<Volume>,<Pitch>```
 ### Fog ###
 
 Makes fast fog for player on zoom to prevent player from instantly shooting targets far away.  
+
+### Scope_Affect_Fire_Rate ###
+
+Note: Fire rate is CURRENT FIRE RATE + CHANGE RATE. So if value is ```+ (positive)``` then fire rate is increased and if value is ```- (negative)``` then fire rate is decreased  
 
 ### Second_Zoom ###
 
