@@ -274,7 +274,8 @@ Note: This attachment stacks with other same kind of attachments.
 
 ## *RELOAD* ##
 
-For ```Reload_Run_Command``` and ```Reload_Complete_Run_Command``` take example from [reload features](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Reload-features#reload_run_command). Also ```Reload_Run_Command``` and ```Reload_Complete_Run_Command``` can stack with attachments
+For ```Reload_Run_Command``` and ```Reload_Complete_Run_Command``` take example from [reload features](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Reload-features#reload_run_command). Also ```Reload_Run_Command``` and ```Reload_Complete_Run_Command``` can stack with attachments  
+
 Note: Supports custom sounds also.  
 Note: ```Change_Reload_Sounds``` changes custom reload sound if used else it uses CrackShot [own](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#customizable-sounds-) sound playing system.  
 Note: Don't let weapons have multiple this kind of attachments and if you do only last added this kind of attachment will work.  
