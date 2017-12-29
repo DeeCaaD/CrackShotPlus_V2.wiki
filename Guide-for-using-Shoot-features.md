@@ -130,7 +130,7 @@ Make shooter or console run command when shooting
 Note: Start command with #P# (shooter) or #C# (console).  
 Note:  
  * ```#PLAYER#``` is replaced to shooter's name.  
- * ```#WEAPON#``` is replaced to weapon's name which killed victim.  
+ * ```#WEAPON#``` is replaced to weapon's name which shot.  
 
 ### Trails ###
 
