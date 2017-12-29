@@ -109,21 +109,25 @@ Attachment:
         Decrease_Weapon_Weight: <Double>
     Headshot:
         Increase_Damage: <Double>
+        Potions_Affect: <String>-<Integer>-<Integer>,<String>-<Integer>-<Integer>,<etc.>
         Run_Command:
             Only_Player_Damage: <Boolean>
             Command: <String>,<String>,<etc.>
     Backstab:
         Increase_Damage: <Double>
+        Potions_Affect: <String>-<Integer>-<Integer>,<String>-<Integer>-<Integer>,<etc.>
         Run_Command:
             Only_Player_Damage: <Boolean>
             Command: <String>,<String>,<etc.>
     Critical_Hit:
         Increase_Damage: <Double>
+        Potions_Affect: <String>-<Integer>-<Integer>,<String>-<Integer>-<Integer>,<etc.>
         Run_Command:
             Only_Player_Damage: <Boolean>
             Command: <String>,<String>,<etc.>
     Hit:
         Increase_Damage: <Double>
+        Potions_Affect: <String>-<Integer>-<Integer>,<String>-<Integer>-<Integer>,<etc.>
         Run_Command:
             Only_Player_Damage: <Boolean>
             Command: <String>,<String>,<etc.>
@@ -232,6 +236,7 @@ For ```Run_Command``` take example from [damage features](https://github.com/Dee
 
 If using headshot attachment weapon needs to have [headshots](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#-headshots-) enabled.  
 Note: This attachment stacks with other same kind of attachments.  
+Note: For potions affect headshot check [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#potions_affect)  
 
 ## *BACKSTAB* ##
 
@@ -239,6 +244,7 @@ For ```Run_Command``` take example from [damage features](https://github.com/Dee
 
 If using backstab attachment weapon needs to have [backstabs](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#-backstabs-) enabled.  
 Note: This attachment stacks with other same kind of attachments.  
+Note: For potions affect backstab check [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#potions_affect)  
 
 ## *CRITICAL_HIT* ##
 
@@ -246,13 +252,15 @@ For ```Run_Command``` take example from [damage features](https://github.com/Dee
 
 If using critical hit attachment weapon needs to have [critical hits](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#-critical-hits-) enabled.  
 Note: This attachment stacks with other same kind of attachments.  
+Note: For potions affect critical hit check [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#potions_affect)  
 
 ## *HIT* ##
 
 For ```Run_Command``` take example from [damage features](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#run_command). Also ```Run_Command``` can stack with attachments  
 
 Note: This attachment stacks with other same kind of attachments.  
-Note: This attachment affects all kind of damage cause by CrackShot (explosions, energy, projectiles).
+Note: This attachment affects all kind of damage cause by CrackShot (explosions, energy, projectiles).  
+Note: For potions affect hit check [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#potions_affect)  
 
 ## *INCENDIARY* ##
 
@@ -274,7 +282,7 @@ Note: Don't let weapons have multiple this kind of attachments
 
 Note: Don't let fire rate go above ```16``` or below ```1```. If it goes CrackShotPlus changes it automatically to 1 or 16 though.  
 Note: This attachment stacks with other same kind of attachments.  
-Note: For check potions affect fire rate check [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#potions_affect_fire_rate)  
+Note: For potions affect fire rate check [this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#potions_affect_fire_rate)  
 
 ## *SPREAD* ##
 
