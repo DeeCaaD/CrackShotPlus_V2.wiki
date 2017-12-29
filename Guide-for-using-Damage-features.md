@@ -72,6 +72,19 @@
                 CHAINMAIL_BOOTS: <Double>
                 GOLD_BOOTS: <Double>
                 DIAMOND_BOOTS: <Double>
+        Run_Command:
+            Headshot:
+                Command: <String>,<String>,<etc.>
+                Only_Player_Damage: <Boolean>
+            Backstab:
+                Command: <String>,<String>,<etc.>
+                Only_Player_Damage: <Boolean>
+            Critical_Hit:
+                Command: <String>,<String>,<etc.>
+                Only_Player_Damage: <Boolean>
+            Hit:
+                Command: <String>,<String>,<etc.>
+                Only_Player_Damage: <Boolean>
 ```
 
 ### Damage_Hologram_Format ###
@@ -172,4 +185,20 @@ Boots:
  * Leggings
    * Increases damage based on what leggings victim is wearing.
  * Boots
-   * Increases damage based on what boots victim is wearing.
+   * Increases damage based on what boots victim is wearing.  
+
+### Run_Command ###
+
+#### Command ####  
+
+ * Only_Player_Damage  
+   * If ```true``` then ```Command``` will only be ran if victim is player  
+
+#### Command ####  
+
+Make victim, damager or console run command when damager damages victim based on circumstance.  
+Note: Start command with #V# (victim), #P# (damager) or #C# (console).  
+Note:  
+ * ```#DAMAGED#``` is replaced to victim's name.  
+ * ```#PLAYER#``` is replaced to damager's name.  
+ * ```#WEAPON#``` is replaced to weapon's name which damaged victim.  
