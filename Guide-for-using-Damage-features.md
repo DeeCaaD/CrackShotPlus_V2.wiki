@@ -1,6 +1,7 @@
 ```
     Damage:
         Damage_Hologram_Format: <String>
+        Shooter_Knockback: <Double>
         No_Knockback:
             Affect_Players: <Boolean>
             Affect_Mobs_And_Animals: <Boolean>
@@ -77,6 +78,11 @@
 
 Choose format for damage hologram.  
 Note: ```#DAMAGE#``` is replaced to damage amount.
+
+### Shooter_Knockback ###
+
+Knockback shooter on damage.  
+Note: Positive value makes damager go closer to victim and negative value makes shooter go backwards from victim
 
 ### No_Knockback ###
 
