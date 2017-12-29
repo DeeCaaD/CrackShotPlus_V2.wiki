@@ -109,12 +109,24 @@ Attachment:
         Decrease_Weapon_Weight: <Double>
     Headshot:
         Increase_Damage: <Double>
+        Run_Command:
+            Only_Player_Damage: <Boolean>
+            Command: <String>,<String>,<etc.>
     Backstab:
         Increase_Damage: <Double>
+        Run_Command:
+            Only_Player_Damage: <Boolean>
+            Command: <String>,<String>,<etc.>
     Critical_Hit:
         Increase_Damage: <Double>
+        Run_Command:
+            Only_Player_Damage: <Boolean>
+            Command: <String>,<String>,<etc.>
     Hit:
         Increase_Damage: <Double>
+        Run_Command:
+            Only_Player_Damage: <Boolean>
+            Command: <String>,<String>,<etc.>
     Rapid_Fire:
         Increase_Fire_Rate: <Double>
     Spread:
@@ -150,8 +162,9 @@ Attachment:
     Reload:
         Change_Reload_Duration: <Integer>
         Change_Reload_Sounds: <String>
-        Reload_Run_Command: <String>,<String>,<etc.>
-        Reload_Complete_Run_Command: <String>,<String>,<etc.>
+        Run_Command:
+            Reload: <String>,<String>,<etc.>
+            Reload_Complete: <String>,<String>,<etc.>
     Camera_Recoil:
         Decrease_Upwards:
             Minium: <Double>
@@ -212,20 +225,28 @@ Note: This attachment stacks with other same kind of attachments.
 
 ## *HEADSHOT* ##
 
+For ```Run_Command``` take example from [damage features](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#run_command). Also ```Run_Command``` can stack with attachments  
+
 If using headshot attachment weapon needs to have [headshots](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#-headshots-) enabled.  
 Note: This attachment stacks with other same kind of attachments.  
 
 ## *BACKSTAB* ##
+
+For ```Run_Command``` take example from [damage features](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#run_command). Also ```Run_Command``` can stack with attachments  
 
 If using backstab attachment weapon needs to have [backstabs](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#-backstabs-) enabled.  
 Note: This attachment stacks with other same kind of attachments.  
 
 ## *CRITICAL_HIT* ##
 
+For ```Run_Command``` take example from [damage features](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#run_command). Also ```Run_Command``` can stack with attachments  
+
 If using critical hit attachment weapon needs to have [critical hits](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#-critical-hits-) enabled.  
 Note: This attachment stacks with other same kind of attachments.  
 
 ## *HIT* ##
+
+For ```Run_Command``` take example from [damage features](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Damage-features#run_command). Also ```Run_Command``` can stack with attachments  
 
 Note: This attachment stacks with other same kind of attachments.  
 Note: This attachment affects all kind of damage cause by CrackShot (explosions, energy, projectiles).
@@ -274,7 +295,7 @@ Note: This attachment stacks with other same kind of attachments.
 
 ## *RELOAD* ##
 
-For ```Reload_Run_Command``` and ```Reload_Complete_Run_Command``` take example from [reload features](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Reload-features#reload_run_command). Also ```Reload_Run_Command``` and ```Reload_Complete_Run_Command``` can stack with attachments  
+For ```Reload``` and ```Reload_Complete``` take example from [reload features](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Reload-features#reload_run_command). Also ```Reload``` and ```Reload_Complete``` can stack with attachments  
 
 Note: Supports custom sounds also.  
 Note: ```Change_Reload_Sounds``` changes custom reload sound if used else it uses CrackShot [own](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#customizable-sounds-) sound playing system.  
