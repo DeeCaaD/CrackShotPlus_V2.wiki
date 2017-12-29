@@ -28,7 +28,7 @@
 
 #### **Run_Command** ####  
 
-Make victim, killer or console run command when kill killer kills victim.  
+Make victim, killer or console run command when killer kills victim.  
 Note: Start command with #V# (victim), #K# (killer) or #C# (console).  
 Note:  
  * ```#KILLED#``` is replaced to victim's name.  
