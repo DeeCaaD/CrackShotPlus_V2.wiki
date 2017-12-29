@@ -74,7 +74,6 @@ Note: ```<Sound>,<Volume>,<Pitch>```
        * ```- GLASS``` Destroys glass with one shot
        * ```- STAINED_GLASS_PANE:7``` Destroys gray glass panels with one shot
        * ```- OBSIDIAN~5``` Destroys obsidian with five shots
-     * Note: SHOTS REQUIRED TO DESTROY doesn't support ```Blacklist: false```
  * Explosion
    * Radius
      * Determines explosion's radius.
