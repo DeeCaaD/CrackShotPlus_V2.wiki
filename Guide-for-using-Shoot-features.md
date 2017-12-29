@@ -27,6 +27,7 @@
             Message_To_Victim: <String>
             Lose_Control_Time: <Integer>
             Lost_Control_Message: <String>
+            Entity_Target_Blacklist: <Boolean>
             Entity_Target_List:
             - <String>
             - <etc.>
@@ -321,6 +322,11 @@ Homing_Projectiles:
    * Note:
      * ```#SHOOTER#``` is replaced to shooter's name.
      * ```#VICTIM#``` is replaced to victim's name.
+ * Entity_Target_Blacklist
+   * If ```false``` then entities listed in ```Entity_Target_List``` can only be targeted.
+ * Entity_Target_List
+   * Choose which entities homing projectiles can target
+   * Note: [Entity type list](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#list-of-entity-types)
 
 ### Bouncing_Projectiles ###
 
