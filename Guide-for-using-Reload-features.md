@@ -4,6 +4,8 @@
         Custom_Reload_Sound: <String>-<Double>-<Double>,<etc.>
         Custom_Reload_Complete_Sound: <String>-<Double>-<Double>,<etc.>
         Reload_Skin: <Boolean>
+        Reload_Run_Command: <String>,<String>,<etc.>
+        Reload_Complete_Run_Command: <String>,<String>,<etc.>
         Visual_Reload:
             GUI:
                 Use_GUI_To_Select_Visual_Reload: <Boolean>
@@ -34,7 +36,23 @@ Note: ```<Sound>,<Volume>,<Pitch>```
 
 If ```true``` weapon's skin will be changed on reload.  
 Note: Durability is taken from skins folder from skin ```(WeaponTitle)_(Skin)_Reload```.  
-For example player zooms with weapon named ```Hunting``` which has skin ```Blue``` then CSP takes new durability for weapon from skin ```Hunting_Blue_Reload```.
+For example player zooms with weapon named ```Hunting``` which has skin ```Blue``` then CSP takes new durability for weapon from skin ```Hunting_Blue_Reload```.  
+
+### Reload_Run_Command ###
+
+Make reloader or console run command when reloading  
+Note: Start command with #P# (reloader) or #C# (console).  
+Note:  
+ * ```#PLAYER#``` is replaced to shooter's name.  
+ * ```#WEAPON#``` is replaced to weapon's name which is reloading.  
+
+### Reload_Complete_Run_Command ###
+
+Make reloader or console run command when reload completes  
+Note: Start command with #P# (reloader) or #C# (console).  
+Note:  
+ * ```#PLAYER#``` is replaced to shooter's name.  
+ * ```#WEAPON#``` is replaced to weapon's name which completed reload.  
 
 ### Visual_Reload ###
 
