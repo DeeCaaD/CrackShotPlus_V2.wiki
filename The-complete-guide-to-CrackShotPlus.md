@@ -18,6 +18,7 @@
 * [List Of Trails (effect)](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#list-of-effects)
 * [List Of Trails (particle)](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#list-of-particles)
 * [List Of Entity Types](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#list-of-entity-types)
+* [List Of Potion Effect Types](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#list-of-potion-effect-types)
 
 # *Getting started* #
 
@@ -394,4 +395,38 @@ WOLF
 ZOMBIE
 ZOMBIE_HORSE
 ZOMBIE_VILLAGER
+```
+
+# *List Of Potion Effect Types* #
+
+Note: This is potion effect type list for 1.12.
+
+```
+ABSORPTION
+BLINDNESS
+CONFUSION
+DAMAGE_RESISTANCE
+FAST_DIGGING
+FIRE_RESISTANCE
+GLOWING
+HARM
+HEAL
+HEALTH_BOOST
+HUNGER
+INCREASE_DAMAGE
+INVISIBILITY
+JUMP
+LEVITATION
+LUCK
+NIGHT_VISION
+POISON
+REGENERATION
+SATURATION
+SLOW
+SLOW_DIGGING
+SPEED
+UNLUCK
+WATER_BREATHING
+WEAKNESS
+WITHER
 ```
