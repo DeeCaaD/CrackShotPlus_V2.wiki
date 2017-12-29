@@ -126,7 +126,7 @@ Message player gets when trying to shoot while ```Require_Both_Hands``` is true 
 
 #### Shoot_Run_Command ####
 
-Make shooter or console run command when shooting 
+Make shooter or console run command when shooting  
 Note: Start command with #P# (shooter) or #C# (console).  
 Note:  
  * ```#PLAYER#``` is replaced to shooter's name.  
