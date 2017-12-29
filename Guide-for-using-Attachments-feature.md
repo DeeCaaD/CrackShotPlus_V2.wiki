@@ -150,6 +150,8 @@ Attachment:
     Reload:
         Change_Reload_Duration: <Integer>
         Change_Reload_Sounds: <String>
+        Reload_Run_Command: <String>,<String>,<etc.>
+        Reload_Complete_Run_Command: <String>,<String>,<etc.>
     Camera_Recoil:
         Decrease_Upwards:
             Minium: <Double>
@@ -272,6 +274,7 @@ Note: This attachment stacks with other same kind of attachments.
 
 ## *RELOAD* ##
 
+For ```Reload_Run_Command``` and ```Reload_Complete_Run_Command``` take example from [reload features](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Reload-features#reload_run_command). Also ```Reload_Run_Command``` and ```Reload_Complete_Run_Command``` can stack with attachments
 Note: Supports custom sounds also.  
 Note: ```Change_Reload_Sounds``` changes custom reload sound if used else it uses CrackShot [own](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#customizable-sounds-) sound playing system.  
 Note: Don't let weapons have multiple this kind of attachments and if you do only last added this kind of attachment will work.  
@@ -294,5 +297,5 @@ Note: This attachment stacks with other same kind of attachments.
 
 ## *SHOOT* ##
 
-Take example from [shoot features](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#run_command)  
+Take example from [shoot features](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#shoot_run_command)  
 Note: This attachment stacks with other same kind of attachments.  
