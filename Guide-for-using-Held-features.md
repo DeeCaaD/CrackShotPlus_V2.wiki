@@ -28,8 +28,9 @@ Determines if weapon's attributes such as ```unbreakable``` tag should be hidden
 
 ### Update_Lore ###
 
-Example:
-```        Update_Lore:
+Example from ```AK-47```:
+```
+        Update_Lore:
             Maxium_Attachments_Per_Line: 2
             New_Line_Format: "&7✴   &c➣ &7#ATTACHMENTS#"
             Lore:
@@ -44,7 +45,8 @@ Example:
             - "&7✴ &c➣ &7#RELOAD_DURATION# &c&l⟸&r &7Reload Duration"
             - "&7✴ &c➣ &7#RELOAD_AMOUNT# &c&l⟸&r &7Reload Amount"
             #- "&7✴ &c➣ &7#EXPLOSION_RADIUS# &c&l⟸&r &7Explosion Radius"
-            - "&7✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴  "```  
+            - "&7✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴  "
+```
 
 Determines new lore for weapon.  
 This node is called when changing held slot to weapon and adding/changing ```Skin```, ```Attachment```, ```Trail```, ```Visual Reload``` or when adding ```StatTrak``` point.  
