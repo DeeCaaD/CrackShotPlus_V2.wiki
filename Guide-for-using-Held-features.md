@@ -4,8 +4,11 @@
         Weapon_Weight: <Double>
         Hide_Attributes: <Boolean>
         Update_Lore:
-        - <String>
-        - <etc.>
+            Maxium_Attachments_Per_Line: <Integer>
+            New_Line_Format: <String>
+            Lore:
+            - <String>
+            - <etc.>
         Copy_Weapon_To_Off_Hand: <Boolean>
 ```
 
@@ -25,10 +28,28 @@ Determines if weapon's attributes such as ```unbreakable``` tag should be hidden
 
 ### Update_Lore ###
 
+Example:
+```        Update_Lore:
+            Maxium_Attachments_Per_Line: 2
+            New_Line_Format: "&7✴   &c➣ &7#ATTACHMENTS#"
+            Lore:
+            - "&7✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴  "
+            - "&7✴ &c➣ &7Attachments #ATTACHMENTS#"
+            - "&7✴ &c➣ &7Skin &c⟹ &7#SKIN#"
+            #- "&7✴ &c➣ &7StatTrak &c⟹ &7#STATTRAK#"
+            - "&7✴ &c➣ &7#DAMAGE# &c&l⟸&r &7Damage"
+            - "&7✴ &c➣ &7#WEIGHT# &c&l⟸&r &7Weight"
+            #- "&7✴ &c➣ &7#SPREAD# &c&l⟸&r &7Spread"
+            - "&7✴ &c➣ &7#PROJECTILE_SPEED# &c&l⟸&r &7Projectile Speed"
+            - "&7✴ &c➣ &7#RELOAD_DURATION# &c&l⟸&r &7Reload Duration"
+            - "&7✴ &c➣ &7#RELOAD_AMOUNT# &c&l⟸&r &7Reload Amount"
+            #- "&7✴ &c➣ &7#EXPLOSION_RADIUS# &c&l⟸&r &7Explosion Radius"
+            - "&7✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴ ✴  "```  
+
 Determines new lore for weapon.  
 This node is called when changing held slot to weapon and adding/changing ```Skin```, ```Attachment```, ```Trail```, ```Visual Reload``` or when adding ```StatTrak``` point.  
 Note: You might want to use [variables](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Variable-feature-%7C%7C-Variables-are-used-with-update-lore-feature) with this node.  
-Note: Supports PlaceholderAPI.
+Note: Supports PlaceholderAPI.  
 
 ### Copy_Weapon_To_Off_Hand ###
 
