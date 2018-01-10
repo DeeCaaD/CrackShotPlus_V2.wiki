@@ -4,6 +4,7 @@
         Weapon_Weight: <Double>
         Hide_Attributes: <Boolean>
         Update_Lore:
+            Use_One_Line_For_Attachments: <Boolean>
             Maxium_Attachments_Per_Line: <Integer>
             New_Line_Format: <String>
             Lore:
