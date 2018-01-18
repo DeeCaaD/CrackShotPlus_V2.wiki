@@ -85,10 +85,24 @@ VisualReload:
         Action_Bar: <String>
         Title: <String>
         Subtitle: <String>
+        Exp: <Boolean>
+        Exp_Level: <Boolean>
+        Boss_Bar:
+            Progress: <Boolean>
+            Title: <String>
+            Settings:
+                Color: <String>
+                Style: <String>
     Reload_Complete_Message:
         Action_Bar: <String>
         Title: <String>
         Subtitle: <String>
+        Boss_Bar:
+            Title: <String>
+            Settings:
+                Time: <Integer>
+                Color: <String>
+                Style: <String>
     Item:
         Item_Type: <String>:<BYTE>
         Item_Name: <String>
@@ -99,7 +113,28 @@ VisualReload:
 ```
 
 This were an example of things which weapon can have using visual reload.  
-```Left_Color```, ```Right_Color```, ```Symbol```, ```Symbol_Amount``` and one of these ```Action_Bar```, ```Title``` and ```Subtitle``` is necessary under ```Reload_Message``` and ```Reload_Complete_Message```.  
+```Left_Color```, ```Right_Color```, ```Symbol```, ```Symbol_Amount``` are necessary for ```Action_Bar```, ```Title```, ```Subtitle``` and ```Boss_Bar.Title```.  
+Note:
+ * If ```Exp``` is true then visual reload will be showen in exp progress bar  
+ * If ```Exp_Level``` is true then visual reload will be showen as levels above exp progress bar  
+ * If ```Boss_Bar.Progress``` is true then visual reload will be showen in boss bar progress bar   
+
+ * Boss_Bar Settings
+   * Time (in reload complete)
+     * Time in ticks how long bossbar stays.
+     * Note: Recommended to have maxium of ```60``` ticks.
+   * ```Color``` can be one of these ```BLUE```, ```GREEN```, ```PINK```, ```PURPLE```, ```RED```, ```WHITE``` or ```YELLOW```.
+   * ```Style``` can be one of these.
+     * ```SEGMENTED_10```
+       * Splits the boss bar into 10 segments
+     * ```SEGMENTED_12```
+       * Splits the boss bar into 12 segments
+     * ```SEGMENTED_20```
+       * Splits the boss bar into 20 segments
+     * ```SEGMENTED_6```
+       * Splits the boss bar into 6 segments
+     * ```SOLID```
+       * Makes the boss bar solid (no segments)
 
 Note these in ```Reload_Message```(s):  
  * ```#WEAPON#``` is replaced to weapon's name.
@@ -109,17 +144,35 @@ Note these in ```Reload_Message```(s):
 Note this in ```Reload_Complete_Message```:
  * ```#WEAPON#``` is replaced to weapon's name.
 
-Example:
+Example where everything is used:
 ```
-Gray_Reload:
+Random:
     Left_Color: "&7"
     Right_Color: "&c"
     Symbol: "░"
     Symbol_Amount: 7
     Reload_Message:
         Action_Bar: "&7Reloading... #BAR# &7#TIME#s"
+        Title: "&7Reloading... #BAR# &7#TIME#s"
+        Subtitle: "&7Reloading... #BAR# &7#TIME#s"
+        Exp: true
+        Exp_Level: true
+        Boss_Bar:
+            Progress: true
+            Title: "&7Reloading... #BAR# &7#TIME#s"
+            Settings:
+                Color: "RED"
+                Style: "SEGMENTED_20"
     Reload_Complete_Message:
         Action_Bar: "&7Reload completed&c!"
+        Title: "&7Reload completed&c!"
+        Subtitle: "&7Reload completed&c!"
+        Boss_Bar:
+            Title: "&7Reload completed&c!"
+            Settings:
+                Time: 20
+                Color: "WHITE"
+                Style: "SEGMENTED_20"
     Item:
         Item_Type: "SHEARS"
         Item_Name: "&7Rel&coad"
