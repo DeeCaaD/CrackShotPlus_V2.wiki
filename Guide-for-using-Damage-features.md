@@ -2,6 +2,7 @@
     Damage:
         Damage_Hologram_Format: <String>
         Shooter_Knockback: <Double>
+        Life_Steal: <Double>
         Potions_Affect_Headshot: <String>-<Integer>-<Integer>,<String>-<Integer>-<Integer>,<etc.>
         Potions_Affect_Backstab: <String>-<Integer>-<Integer>,<String>-<Integer>-<Integer>,<etc.>
         Potions_Affect_Critical_Hit: <String>-<Integer>-<Integer>,<String>-<Integer>-<Integer>,<etc.>
@@ -100,6 +101,12 @@ Note: ```#DAMAGE#``` is replaced to damage amount.
 
 Knockback shooter on damage.  
 Note: Positive value makes damager go closer to victim and negative value makes shooter go backwards from victim
+
+### Life_Steal ###
+
+Determines how much of damage dealt shooter is healed.  
+Note: If life steal is negative percentage is negative then instead of healing, player takes damage to himself  
+Note: ```-0.2``` is ```-20%``` life steal, ```0.6``` is ```60%``` life steal, ```1.0``` is ```100%``` life steal, ```1.5``` is ```150%``` life steal. Basically shooter is healed by ```DAMAGE AMOUNT AFTER DAMAGE REDUCTIONS * LIFE STEAL PERCENTAGE```
 
 ### Potions_Affect ###
 
