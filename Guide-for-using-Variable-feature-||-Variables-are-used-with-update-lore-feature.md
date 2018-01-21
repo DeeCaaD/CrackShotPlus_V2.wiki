@@ -19,6 +19,7 @@
         Explosion_Radius: <String>~<Double>~<Double>
         Burst_Fire_Amount: <String>~<Double>~<Double>
         Bounce_Amount: <String>~<Double>~<Double>
+        Life_Steal: <String>~<Double>~<Double>
 ```
 
 Note: About this <String>~<Double>~<Double>  
@@ -55,5 +56,6 @@ Below is a list of variables you can use in ```Update_Lore```.
  * #BOUNCE_AMOUNT# - Returns weapon's bullet bounce amount.
  * #CAMERA_RECOIL_UPWARDS# - Returns weapon's camera recoil upwards.
  * #CAMERA_RECOIL_SIDEWAYS# - Returns weapon's camera recoil sideways.
+ * #LIFE_STEAL# - Returns weapon's life steal.
 
 ## **Take examples from default weapons!** ##
