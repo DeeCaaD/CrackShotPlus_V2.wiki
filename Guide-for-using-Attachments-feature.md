@@ -126,6 +126,7 @@ Attachment:
             Only_Player_Damage: <Boolean>
             Command: <String>,<String>,<etc.>
     Hit:
+        Life_Steal: <Double>
         Increase_Damage: <Double>
         Potions_Affect: <String>-<Integer>-<Integer>,<String>-<Integer>-<Integer>,<etc.>
         Run_Command:
