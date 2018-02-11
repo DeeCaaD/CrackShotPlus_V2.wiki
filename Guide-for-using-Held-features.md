@@ -32,6 +32,7 @@ Determines if weapon's attributes such as ```unbreakable``` tag should be hidden
 Example from ```AK-47```:
 ```
         Update_Lore:
+            Use_One_Line_For_Attachments: false
             Maxium_Attachments_Per_Line: 2
             New_Line_Format: "&7✴   &c➣ &7#ATTACHMENTS#"
             Lore:
