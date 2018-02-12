@@ -11,6 +11,9 @@
             - <String>
             - <etc.>
         Copy_Weapon_To_Off_Hand: <Boolean>
+        Soulbound:
+            Enable: <Boolean>
+            Allow_Owner_Change: <Boolean>
 ```
 
 ### Custom_Held_Sound ###
@@ -60,3 +63,9 @@ Note: Supports PlaceholderAPI.
 If true weapon is copied to offhand. I recommend to use [Require Both Hands](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#require_both_hands).  
 Note: Doesn't copy weapon to offhand if offhand has item.  
 Note: Used with dual wield weapons. Take example from default weapon Desert Eagle.  
+
+### Soulbound ###
+
+If ```Enable``` is ```true``` then if played dies having this weapon in invetory, weapon will not drop and will be given back to player when respawning.  
+Note: Soulbound is updated when changing held item slot to weapon  
+Note: If ```Allow_Owner_Change``` is ```true``` then weapon's owner can change if another player rehovers over item
