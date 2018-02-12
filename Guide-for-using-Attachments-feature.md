@@ -189,6 +189,9 @@ Attachment:
         Run_Command: <String>,<String>,<etc.>
     Shoot:
         Run_Command: <String>,<String>,<etc.>
+    Soulbound:
+        Enable: <Boolean>
+        Allow_Owner_Change: <Boolean>
     Crafting:
         Amount: <Integer>
         Shaped_Recipe: <Boolean>
@@ -338,3 +341,8 @@ Note: This attachment stacks with other same kind of attachments.
 
 Take example from [shoot features](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#shoot_run_command)  
 Note: This attachment stacks with other same kind of attachments.  
+
+## *Soulbound* ##
+
+Take example from [held features](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Held-features#soulbound)  
+Note: Don't let weapons have multiple this kind of attachments and if you do only last added this kind of attachment will work.  
