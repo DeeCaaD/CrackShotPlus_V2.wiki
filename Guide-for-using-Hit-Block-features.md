@@ -68,8 +68,9 @@ Note: ```<Sound>,<Volume>,<Pitch>```
    * Note: ```1000``` = 1 second.
  * Blocks_List
    * Determines blocks which can't be breaked or can be breaked.
-   * This ```- <Integer>:<Byte>~<Integer>``` means
-     * ```- ID:DATA~SHOTS REQUIRED TO DESTROY```
+   * This ```- <String>:<Byte>~<Integer>``` means
+     * ```- MATERIAL:DATA~SHOTS REQUIRED TO DESTROY```
+     * [Material list](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
      * Three examples:
        * ```- GLASS``` Destroys glass with one shot
        * ```- STAINED_GLASS_PANE:7``` Destroys gray glass panels with one shot
