@@ -129,7 +129,7 @@ permissions:
 
 # *CrackShotPlus API* #
 ```
-CSPAPI csp = new CSPAPI();
+CSPapi csp = new CSPapi();
 ```
 
  * ```getSkinItemStack(String WeaponTitle, String Skin)``` - Returns weapon's skin as itemstack.  
