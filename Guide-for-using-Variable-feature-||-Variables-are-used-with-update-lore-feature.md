@@ -57,5 +57,6 @@ Below is a list of variables you can use in ```Update_Lore```.
  * #CAMERA_RECOIL_UPWARDS# - Returns weapon's camera recoil upwards.
  * #CAMERA_RECOIL_SIDEWAYS# - Returns weapon's camera recoil sideways.
  * #LIFE_STEAL# - Returns weapon's life steal.
+ * #SOULBOUND# - Returns weapon's latest player for who weapon is bounded.
 
 ## **Take examples from default weapons!** ##
