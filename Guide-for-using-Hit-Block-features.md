@@ -119,3 +119,62 @@ Note: Player can only spawn one ```Temporary_Turret``` and it needs to disappear
    * Note: Only ```arrow```, ```egg```, ```fireball```, ```witherskull``` and ```snowball``` projectile types supported
  * Trail
    * Used like you would normally use trails for weapon ([Trails](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#trails))
+
+Example usage  
+
+```CrackShot folder```
+```
+Spawn_Turret:
+    Item_Information:
+        Item_Name: "&7Spawn Temporary Turret &c-&7"
+        Item_Type: 291
+        Sounds_Acquired: ENTITY_BAT_TAKEOFF-1-1-0
+        Remove_Unused_Tag: true
+    Shooting:
+        Right_Click_To_Shoot: true
+        Cancel_Left_Click_Block_Damage: true
+        Projectile_Amount: 1
+        Projectile_Type: arrow
+        Remove_Arrows_On_Impact: true
+        Projectile_Speed: 20
+        Delay_Between_Shots: 100
+    Extras:
+        Disable_Underwater: true
+
+Turret_Shooting:
+    Item_Information:
+        Item_Name: "Shooting turret"
+        Item_Type: 291
+        Sounds_Acquired: ENTITY_BAT_TAKEOFF-1-1-0
+        Remove_Unused_Tag: true
+    Shooting:
+        Right_Click_To_Shoot: true
+        Cancel_Left_Click_Block_Damage: true
+        Recoil_Amount: 1
+        Projectile_Amount: 1
+        Projectile_Type: arrow
+        Remove_Arrows_On_Impact: true
+        Projectile_Speed: 30
+        Projectile_Damage: 10
+    Headshot:
+        Enable: true
+        Bonus_Damage: 3
+    Backstab:
+        Enable: true
+        Bonus_Damage: 2
+    Abilities:
+        Reset_Hit_Cooldown: true
+```
+
+```CrackShotPlus folder```
+```
+Spawn_Turret:
+    Hit_Block:
+        Temporary_Turret:
+            Maxium_Shots: 20
+            Maxium_Alive_Time: 100
+            Fire_Rate: 10
+            Radius_To_Nearest_Entity: 32
+            Weapon_Used_To_Shoot: "Turret_Shooting"
+            Trail: "PiercedCrit,PiercedSmoke" # these are preset trails in CSP
+```
