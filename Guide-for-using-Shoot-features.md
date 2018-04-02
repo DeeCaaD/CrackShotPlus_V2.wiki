@@ -28,6 +28,8 @@
             Crosshair_To_Lock: <Boolean>
             Message_To_Shooter: <String>
             Message_To_Victim: <String>
+            Sound_To_Shooter: <String>-<Double>-<Double>,<etc.>
+            Sound_To_Victim: <String>-<Double>-<Double>,<etc.>
             Lose_Control_Time: <Integer>
             Lost_Control_Message: <String>
             Entity_Target_Blacklist: <Boolean>
@@ -342,6 +344,12 @@ Homing_Projectiles:
    * Note:
      * ```#SHOOTER#``` is replaced to shooter's name.
      * ```#VICTIM#``` is replaced to victim's name.
+ * Sound_To_Shooter
+   * Plays custom sound at player's location.  
+   * Note: ```<Sound>,<Volume>,<Pitch>```  
+ * Sound_To_Victim
+   * Plays custom sound at victim's location.  
+   * Note: ```<Sound>,<Volume>,<Pitch>```  
  * Lose_Control_Time
    * Determines after how many ticks homing projectile will stop chasing victim.
  * Lost_Control_Message
