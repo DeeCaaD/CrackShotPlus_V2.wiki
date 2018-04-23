@@ -109,19 +109,19 @@ permissions:
 
  * **csp.reload**
    * Reloading CrackShotPlus, getting notification from updates... etc.
- * **csp.use**
+ * **csp.use.(weaponName/all)**
    * Being able to use weapon's features.
- * **csp.attachment**
+ * **csp.attachment.(attachmentName/all)**
    * Being able to add attachments for weapon.
- * **csp.ammo**
+ * **csp.ammo.(weaponName/all)**
    * Being able to remove ammo for weapon.
- * **csp.visualreload**
+ * **csp.visualreload.(visualReloadName/all)**
    * Being able to change visual reload and use current one.
    * Note: If player doesn't have permissions for visual reload he will have ```Default_Visual_Reload``` visual reload.
- * **csp.trail**
+ * **csp.trail.(trailName/all)**
    * Being able to change trail and use current one.
    * Note: If player doesn't have permissions for trail he will have ```Default_Trail``` trail.
- * **csp.skin**
+ * **csp.skin.(skinName/all)**
    * Being able to change skin and use current one.
    * Note: If player doesn't have permissions for skin he will have ```Default_Skin``` skin.
  * **csp.see.killfeed**
