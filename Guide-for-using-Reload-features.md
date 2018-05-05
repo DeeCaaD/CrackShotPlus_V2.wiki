@@ -57,7 +57,7 @@ Note:
 
 ### Reload_All_Similar_Weapons_In_Inventory ###
 
-If ```true``` then all weapons which have same weapon title will be reloaded when completing reload.  
+If ```true``` then all weapons which have same weapon title will be reloaded when completing reload. Basically this node just copies weapon name to other weapons in inventory which have same weapon title.  
 Note: Does not support extended clip attachments and ammo item consuming!  
 
 ### Visual_Reload ###
