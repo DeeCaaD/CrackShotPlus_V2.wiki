@@ -58,7 +58,7 @@ Note:
 ### Reload_All_Similar_Weapons_In_Inventory ###
 
 If ```true``` then all weapons which have same weapon title will be reloaded when completing reload.  
-Note: Does not support extended clip attachments!  
+Note: Does not support extended clip attachments and ammo item consuming!  
 
 ### Visual_Reload ###
 
