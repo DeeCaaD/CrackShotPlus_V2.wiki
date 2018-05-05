@@ -6,6 +6,7 @@
         Reload_Skin: <Boolean>
         Reload_Run_Command: <String>,<String>,<etc.>
         Reload_Complete_Run_Command: <String>,<String>,<etc.>
+        Reload_All_Similar_Weapons_In_Inventory: <Boolean>
         Visual_Reload:
             GUI:
                 Use_GUI_To_Select_Visual_Reload: <Boolean>
@@ -53,6 +54,11 @@ Note: Start command with #P# (reloader) or #C# (console).
 Note:  
  * ```#PLAYER#``` is replaced to shooter's name.  
  * ```#WEAPON#``` is replaced to weapon's name which completed reload.  
+
+### Reload_All_Similar_Weapons_In_Inventory ###
+
+If ```true``` then all weapons which have same weapon title will be reloaded when completing reload.  
+Note: Does not support extended clip attachments!  
 
 ### Visual_Reload ###
 
