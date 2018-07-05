@@ -8,10 +8,7 @@
         Reload_Complete_Run_Command: <String>,<String>,<etc.>
         Reload_All_Similar_Weapons_In_Inventory: <Boolean>
         Visual_Reload:
-            GUI:
-                Use_GUI_To_Select_Visual_Reload: <Boolean>
-                Default_Visual_Reload: <String>
-                GUI_Name: <String>
+            Default_Visual_Reload: <String>
             Visual_Reload: <String>
         Ammo:
             Enable_Ammo_Removing: <Boolean>
@@ -62,22 +59,12 @@ Note: Does not support extended clip attachments and ammo item consuming!
 
 ### Visual_Reload ###
 
- * Use_GUI_To_Select_Visual_Reload
-   * If ```true``` visual reload will be ```Default_Visual_Reload``` if not changed.  
-   * Note: Using this node players can change weapon's visual reload using GUI.
-
  * Default_Visual_Reload
    * Determines weapon's default visual reload.  
    * Note: Visual Reload names are chosen inside visualreload folder.
 
- * GUI_Name
-   * Determines visual reload GUI's name.  
-   * Note: Don't never use same GUI name in any node expect in same.  
-   * **TIP;** You can change GUI names without making actual seeable change by changing this ```GUI_Name: "&c- &7Visual Reload &c-"``` to ```GUI_Name: "&c&c- &7Visual Reload &c-"```
-
  * Visual_Reload
    * Determines weapon's visual reload(s).  
-   * Note: If ```Use_GUI_To_Select_Visual_Reload``` is ```true``` then visual reloads listed in this node will be added into GUI to choosing.
 
 #### Visual Reload Folder ####
 
