@@ -11,10 +11,7 @@
         Potions_Affect_Spread: <String>-<Double>-<Integer>,<String>-<Double>-<Integer>,<etc.>
         Potions_Affect_Fire_Rate: <String>-<Integer>-<Integer>,<String>-<Integer>-<Integer>,<etc.>
         Trails:
-            GUI:
-                Use_GUI_To_Select_Trails: <Boolean>
-                Default_Trail: <String>
-                GUI_Name: <String>
+            Default_Trail: <String>
             Trail: <String>,<etc.>
         Projectile_Control:
             Velocity_Update_Interval: <Integer>
