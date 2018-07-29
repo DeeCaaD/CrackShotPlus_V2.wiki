@@ -151,23 +151,13 @@ Note: Potion amplifier check isn't much. This works like this also ```<Potion Ef
 
 ### Trails ###
 
- * Use_GUI_To_Select_Trails
-   * If ```true``` trail will be ```Default_Trail``` if not changed.  
-   * Note: Using this node players can change weapon's trail using GUI.
-
  * Default_Trail
    * Determines weapon's default trail.  
    * Note: Trail names are chosen inside trails folder.
 
- * GUI_Name
-   * Determines trail GUI's name.  
-   * Note: Don't never use same GUI name in any node expect in same.  
-   * **TIP;** You can change GUI names without making actual seeable change by changing this ```GUI_Name: "&c- &7Trail &c-"``` to ```GUI_Name: "&c&c- &7Trail &c-"```
-
  * Trail
    * Determines weapon's trail(s).  
    * Note: If you want to use multiple trails put ```,``` between them. For example ```Trail: "Trail1,Trail2,Trail3"```  
-   * Note: If ```Use_GUI_To_Select_Trails``` is ```true``` then trails listed in this node will be added into GUI to choosing.
 
 #### Trails Folder ####
 
