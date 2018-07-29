@@ -10,8 +10,6 @@ So you have now attachment item in your inventory, next thing you're going to do
     Attachment:
         Disable_Using_CS_Attachment_Without_CSP_Attachment: <Boolean>
         Unable_To_Change_To_CS_Attachment_Message: <String>
-        Add_Attachment_GUI_Name: <String>
-        Detach_Attachment_GUI_Name: <String>
         Attachments: <String>,<etc.>
         Maxium_Amount_Of_Attachments: <Integer>
 ```
@@ -25,8 +23,6 @@ Example weapon which has this kind of configuration for attachments.
 Attachment:
     Disable_Using_CS_Attachment_Without_CSP_Attachment: true
     Unable_To_Change_To_CS_Attachment_Message: "&7You have to add grenade launcher attachment&c!"
-    Add_Attachment_GUI_Name: "&c- &7Add Attachment &c-"
-    Detach_Attachment_GUI_Name: "&c- &7Detach Attachment &c-"
     Attachments: "Grenade_Launcher"
 ```
 
@@ -36,18 +32,6 @@ Then player needs to add attachment with ```Attachment_Toggle``` true for weapon
 
 Player gets this message when trying to change to CrackShot attachment while weapon doesn't have any attachment which ```Attachment_Toggle``` is ```true```.  
 ```Disable_Using_CS_Attachment_Without_CSP_Attachment``` must be enabled for this.  
-
-### Add_Attachment_GUI_Name ###
-
-Determines attachment add GUI's name.  
-Note: Don't never use same GUI name in any node expect in same.  
-**TIP;** You can change GUI names without making actual seeable change by changing this ```Add_Attachment_GUI_Name: "&c- &7Add Attachment &c-"``` to ```Add_Attachment_GUI_Name: "&c&c- &7Add Attachment &c-"```
-
-### Detach_Attachment_GUI_Name ###
-
-Determines attachment detach GUI's name.  
-Note: Don't never use same GUI name in any node expect in same.  
-**TIP;** You can change GUI names without making actual seeable change by changing this ```Detach_Attachment_GUI_Name: "&c- &7Detach Attachment &c-"``` to ```Detach_Attachment_GUI_Name: "&c&c- &7Detach Attachment &c-"```
 
 ### Attachments ###
 
