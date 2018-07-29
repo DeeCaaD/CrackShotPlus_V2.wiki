@@ -10,7 +10,6 @@ So you have now skin item in your inventory, next thing you're going to do is ``
 
 ```
     Skin:
-        GUI_Name: <String>
         Default_Skin: <String>
         Skins: <String>,<etc.>
         Change_Trail: <Boolean>
@@ -25,12 +24,6 @@ Best examples you get from CrackShotPlus's resource pack and CrackShotPlus's wea
 [Here is great tutorial to help you setupping your resource pack and skins in CrackShotPlus. Read this tutorial well, because this thing you need to get yourself. I wont help you with setupping resource packs.](https://www.spigotmc.org/wiki/custom-item-models-in-1-9-and-up/)  
 
 ```Change_Item_Type``` simply changes item type. Use that to either organize your resource pack or to use skins in 1.8. If you use skins in 1.8 don't use ```Durability```.  
-
-### GUI_Name ###
-
-Determines skin GUI's name.  
-Note: Don't never use same GUI name in any node expect in same.  
-**TIP;** You can change GUI names without making actual seeable change by changing this ```GUI_Name: "&c- &7Skin Inv &c-"``` to ```GUI_Name: "&c&c- &7Skin &c-"```
 
 ### Default_Skin ###
 
