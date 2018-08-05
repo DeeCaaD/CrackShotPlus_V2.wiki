@@ -46,6 +46,7 @@
                 Minium_Milliseconds: <Integer>
                 Maxium_Milliseconds: <Integer>
         Custom_Bullet_Spread:
+            Remove_Bullet_Drop: <Boolean>
             Maxium_Y_Spread_Lower: <Double>
             Maxium_Y_Spread_Higher: <Double>
             Minium_Starting_Y_Spread: <Double>
@@ -429,6 +430,8 @@ While_Not_Touching_Ground:
     Increase_Y_Spread_Per_Shot: 0.012
 ```
 
+ * Remove_Bullet_Drop
+   * Same as in CrackShot
  * Maxium_Y_Spread_Lower
    * Determines maxium amount of Y spread for lower value.
    * Note: This needs to be lower than ```Maxium_Y_Spread_Higher```.
