@@ -14,7 +14,8 @@
 ### Pumpkin_On_Zoom ###
 
 If ```true``` pumpkin will be placed on player's head on zoom.  
-Note: Used to make realistic scope using resource pack.
+Note: Used to make realistic scope using resource pack.  
+Note: If pumpkin disappears after shot then disable ```Cancel_Right_Click_Interactions``` from CrackShot configuration.
 
 ### Scope_Skin ###
 
