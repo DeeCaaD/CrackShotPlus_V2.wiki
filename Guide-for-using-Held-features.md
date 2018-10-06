@@ -3,6 +3,7 @@
         Custom_Held_Sound: <String>-<Double>-<Double>,<etc.>
         Weapon_Weight: <Double>
         Hide_Attributes: <Boolean>
+        Durability: <Integer>
         Update_Lore:
             Use_One_Line_For_Attachments: <Boolean>
             Maxium_Attachments_Per_Line: <Integer>
@@ -29,6 +30,11 @@ Note: Value between ```0.03``` and ```-0.03``` is recommended.
 ### Hide_Attributes ###
 
 Determines if weapon's attributes such as ```unbreakable``` tag should be hidden.  
+
+### Durability ###
+
+Changes weapon durability and adds unbreakable tag.  
+Note: Don't use skins when using this nor the other way around.  
 
 ### Update_Lore ###
 
