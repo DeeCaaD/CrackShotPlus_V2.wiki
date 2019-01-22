@@ -10,7 +10,6 @@
         Shoot_Run_Command: <String>,<String>,<etc.>
         Potions_Affect_Spread: <String>-<Double>-<Integer>,<String>-<Double>-<Integer>,<etc.>
         Potions_Affect_Fire_Rate: <String>-<Integer>-<Integer>,<String>-<Integer>-<Integer>,<etc.>
-        Shoot_Delay: <Integer>
         Trails:
             Default_Trail: <String>
             Trail: <String>,<etc.>
@@ -92,6 +91,9 @@
             Sideways:
                 Minium: <Double>
                 Maxium: <Double>
+        Shoot_Delay:
+            Time: <Integer>
+            Weapons: <String>,<String>,<etc.>
 ```
 
 #### Invisible_Projectiles ####
@@ -150,10 +152,6 @@ Note: Supports custom spread also
 Note: ```<Potion Effect Type>-<Change rate>-<Potion amplifier check>,<etc.>```  
 Note: Fire rate is CURRENT FIRE RATE + CHANGE RATE. So if value is ```+ (positive)``` then fire rate is ```increased``` and if value is ```- (negative)``` then fire rate is ```decreased```  
 Note: Potion amplifier check isn't much. This works like this also ```<Potion Effect Type>-<Change rate>,<etc.>```  
-
-#### Shoot_Delay ####
-
-This is same as [Delay_Between_Shots](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#delay_between_shots), but this denies all same type of weapons from shooting.
 
 ### Trails ###
 
@@ -489,3 +487,12 @@ This node is recommended to use with very slow firing weapons such as Bolt-Actio
  * Sideways
    * Determines how much after shot player's view is moved sideways (minium & maxium)
    * Negative value = left & positive value = right
+
+#### Shoot_Delay ####
+
+This is same as [Delay_Between_Shots](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#delay_between_shots), but for specific weapon types  
+
+ * Time
+   * Time in ticks the delay is active
+ * Weapons
+   * Weapons which can't shoot during this time
