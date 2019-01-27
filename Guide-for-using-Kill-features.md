@@ -10,6 +10,7 @@
             Title: <String>
             Subtitle: <String>
         Custom_Sounds:
+            Only_Player_Kill: <Boolean>
             Shooter_Location: <String>-<Double>-<Double>,<etc.>
             Victim_Location: <String>-<Double>-<Double>,<etc.>
         Killfeed:
@@ -68,6 +69,8 @@ Run_Command: "#K#minecraft:tell #KILLED# I killed you,#V#minecraft:tell #KILLER#
 			
 ### Custom_Sounds ###
 
+ * Only_Player_Kill
+   * If ```true``` then sound will be played only if killed is player.
  * Shooter_Location
    * Plays custom sound at shooter's location.  
    * Note: ```<Sound>,<Volume>,<Pitch>```  
