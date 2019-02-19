@@ -15,12 +15,6 @@
         Soulbound:
             Enable: <Boolean>
             Allow_Owner_Change: <Boolean>
-        Held_Particles:
-            Particle: <String>
-            Circle:
-                Amount: <Integer>
-                Size: <Double>
-                Distance_Between_Each_Other: <Double>
 ```
 
 ### Custom_Held_Sound ###
