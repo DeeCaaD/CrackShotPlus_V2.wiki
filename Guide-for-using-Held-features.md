@@ -15,6 +15,9 @@
         Soulbound:
             Enable: <Boolean>
             Allow_Owner_Change: <Boolean>
+        Held_Particle:
+            Particle: <String>
+            Shape: <String>
 ```
 
 ### Custom_Held_Sound ###
@@ -74,4 +77,10 @@ Note: Used with dual wield weapons. Take example from default weapon Desert Eagl
 
 If ```Enable``` is ```true``` then if played dies having this weapon in invetory, weapon will not drop and will be given back to player when respawning.  
 Note: Soulbound is updated when changing held item slot to weapon  
-Note: If ```Allow_Owner_Change``` is ```true``` then weapon's owner can change if another player rehovers over item
+Note: If ```Allow_Owner_Change``` is ```true``` then weapon's owner can change if another player rehovers over item  
+
+### Held_Particle ###
+
+Particle is the particle there should be used. Shape has to be ```multi_circle ``` or ```weird_circles ``` or ```multi_position_circles```.  
+
+Requested and paid by [RiZzerFX](https://www.spigotmc.org/members/rizzerfx.578502/) and [Dams678](https://www.spigotmc.org/members/dams678.530005/). Their server ip: **play.metrolia.fr**
