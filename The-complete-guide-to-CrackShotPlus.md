@@ -75,6 +75,7 @@ You can't. They're same weapons as CrackShot weapons. Basically if you add somet
 ### Where is CrackShotPlus's resource pack? ###
 
 CrackShotPlus's resource pack is inside CrackShotPlus.jar. It generates itself into CrackShotPlus folder if ```Generate_Resource_Pack``` is ```true``` in ```basic.yml```.  
+Resource pack is free and its included inside CrackShotPlus.jar. If you want the resource pack only you can just ask it from DeeCaaD. Resource pack is made by Nullblox.  
 
 # *Permissions* #
 
