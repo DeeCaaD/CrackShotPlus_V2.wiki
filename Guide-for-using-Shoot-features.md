@@ -94,6 +94,11 @@
         Shoot_Delay:
             Time: <Integer>
             Weapons: <String>,<String>,<etc.>
+        Weapon_Durability:
+            Maxium_Durability: <Integer>
+            Lose_Durability_Per_Shot: <Integer>
+            Weapon_Break_Message: <String>
+            Weapon_Break_Sound: <String>-<Double>-<Double>,<etc.>
 ```
 
 #### Invisible_Projectiles ####
@@ -496,3 +501,17 @@ This is same as [Delay_Between_Shots](https://github.com/Shampaggon/CrackShot/wi
    * Time in ticks the delay is active
  * Weapons
    * Weapons which can't shoot during this time
+
+#### Weapon_Durability ####
+
+This is custom durability using NBT tags. This doesn't modify Minecraft's actual durability levels.  
+
+ * Maxium_Durability
+   * Maxium durability set for weapon
+ * Lose_Durability_Per_Shot
+   * Amount of durability weapon loses per shot
+ * Weapon_Break_Message
+   * Message sent when weapon breaks because it ran out of durability
+ * Weapon_Break_Sound
+   * The sound played when weapon breaks
+   * This is only for custom sounds, but you can play Minecraft's own sounds also for ex. like this ```minecraft:entity.arrow.hit```
