@@ -515,6 +515,7 @@ This is custom durability using NBT tags. This doesn't modify Minecraft's actual
    * The message sent when weapon loses durability
    * First string means BAR, PERCENTAGE or NORMAL.
    * Second string means the actual message.
+     * There is one variable ```#WEAPON_DURABILITY#```
  * Weapon_Break_Message
    * Message sent when weapon breaks because it ran out of durability
  * Weapon_Break_Sound
