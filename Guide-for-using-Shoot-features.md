@@ -521,3 +521,5 @@ This is custom durability using NBT tags. This doesn't modify Minecraft's actual
  * Weapon_Break_Sound
    * The sound played when weapon breaks
    * This is only for custom sounds, but you can play Minecraft's own sounds also for ex. like this ```minecraft:entity.arrow.hit```
+
+Requested and paid by SpacePvP. Server ip: **play.spacepvp.fr**
