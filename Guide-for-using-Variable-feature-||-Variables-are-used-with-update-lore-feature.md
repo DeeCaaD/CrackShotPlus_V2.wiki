@@ -20,6 +20,7 @@
         Burst_Fire_Amount: <String>~<Double>~<Double>
         Bounce_Amount: <String>~<Double>~<Double>
         Life_Steal: <String>~<Double>~<Double>
+        Weapon_Durability: <String>~<Double>~<Double>
 ```
 
 Note: About this <String>~<Double>~<Double>  
@@ -58,5 +59,6 @@ Below is a list of variables you can use in ```Update_Lore```.
  * #CAMERA_RECOIL_SIDEWAYS# - Returns weapon's camera recoil sideways.
  * #LIFE_STEAL# - Returns weapon's life steal.
  * #SOULBOUND# - Returns weapon's latest player for who weapon is bounded.
+ * #WEAPON_DURABILITY# - Returns weapon's current durability.
 
 ## **Take examples from default weapons!** ##
