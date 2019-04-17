@@ -97,6 +97,7 @@
         Weapon_Durability:
             Maxium_Durability: <Integer>
             Lose_Durability_Per_Shot: <Integer>
+            Weapon_Lose_Durability_Message: <String>~<String>
             Weapon_Break_Message: <String>
             Weapon_Break_Sound: <String>-<Double>-<Double>,<etc.>
 ```
@@ -510,6 +511,10 @@ This is custom durability using NBT tags. This doesn't modify Minecraft's actual
    * Maxium durability set for weapon
  * Lose_Durability_Per_Shot
    * Amount of durability weapon loses per shot
+ * Weapon_Lose_Durability_Message
+   * The message sent when weapon loses durability
+   * First string means BAR, PERCENTAGE or NORMAL.
+   * Second string means the actual message.
  * Weapon_Break_Message
    * Message sent when weapon breaks because it ran out of durability
  * Weapon_Break_Sound
