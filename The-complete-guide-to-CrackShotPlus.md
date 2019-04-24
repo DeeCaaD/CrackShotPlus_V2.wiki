@@ -15,8 +15,7 @@
 * [Frequently Asked Questions](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#frequently-asked-questions)
 * [Permissions](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#permissions)
 * [CrackShotPlus API](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#crackshotplus-api)
-* [List Of Trails (effect)](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#list-of-effects)
-* [List Of Trails (particle)](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#list-of-particles)
+* [List Of Particles](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#list-of-particles)
 * [List Of Entity Types](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#list-of-entity-types)
 * [List Of Potion Effect Types](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#list-of-potion-effect-types)
 
@@ -243,201 +242,17 @@ CSPapi csp = new CSPapi();
  * getPlayer() - Returns event's player.
  * getItemStack() - Returns event's weapon as itemstack.
 
-# *List Of Effects* #
-
-Note: This is trail list for 1.11.  
-Note: Effects can be used in any version and can be enabled by changing ```Use_To_Spawn_Trails``` in ```basic.yml``` to  ```EFFECT```. Effects doesn't contain newest particles in minecraft.  
-
-```
-CLOUD
-COLOURED_DUST (Can be used with particleColor)
-CRIT
-ENDER_SIGNAL
-EXPLOSION
-EXPLOSION_HUGE
-EXPLOSION_LARGE
-FIREWORKS_SPARK
-FLAME
-FLYING_GLYPH
-FOOTSTEP
-HAPPY_VILLAGER
-HEART
-INSTANT_SPELL
-LARGE_SMOKE
-LAVA_POP
-LAVADRIP
-MAGIC_CRIT
-MOBSPAWNER_FLAMES
-NOTE
-PARTICLE_SMOKE
-PORTAL
-POTION_BREAK
-POTION_SWIRL
-POTION_SWIRL_TRANSPARENT
-SLIME
-SMALL_SMOKE
-SMOKE
-SNOW_SHOVEL
-SNOWBALL_BREAK
-SPELL
-SPLASH
-VILLAGER_THUNDERCLOUD
-VOID_FOG
-WATERDRIP
-WITCH_MAGIC
-```
-
 # *List Of Particles* #
 
-Note: This is trail list for 1.12.  
-Note: Particles can be used in 1.9 and above and can be enabled by changing ```Use_To_Spawn_Trails``` in ```basic.yml``` to  ```PARTICLE```  
-
-```
-BARRIER 
-BLOCK_DUST 
-CLOUD 
-CRIT 
-CRIT_MAGIC 
-DAMAGE_INDICATOR 
-DRAGON_BREATH 
-DRIP_LAVA 
-DRIP_WATER 
-ENCHANTMENT_TABLE 
-END_ROD 
-EXPLOSION_HUGE 
-EXPLOSION_LARGE 
-EXPLOSION_NORMAL 
-FALLING_DUST 
-FIREWORKS_SPARK 
-FLAME 
-FOOTSTEP 
-HEART 
-LAVA 
-MOB_APPEARANCE 
-NOTE 
-PORTAL 
-REDSTONE (Can be used with particleColor)
-SLIME 
-SMOKE_LARGE 
-SMOKE_NORMAL 
-SNOW_SHOVEL 
-SNOWBALL 
-SPELL 
-SPELL_INSTANT 
-SPELL_MOB 
-SPELL_MOB_AMBIENT 
-SPELL_WITCH 
-SPIT 
-SUSPENDED 
-SUSPENDED_DEPTH 
-SWEEP_ATTACK 
-TOWN_AURA 
-VILLAGER_ANGRY 
-VILLAGER_HAPPY 
-WATER_DROP 
-WATER_WAKE 
-```
+https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html  
+Note: Keep in mind that that is latest minecraft version's particle type list.
 
 # *List Of Entity Types* #
 
-Note: This is entity type list for 1.12.
-
-```
-BAT 
-BLAZE 
-CAVE_SPIDER 
-CHICKEN 
-COMPLEX_PART 
-COW 
-CREEPER 
-DONKEY 
-ELDER_GUARDIAN 
-ENDER_CRYSTAL 
-ENDER_DRAGON 
-ENDERMAN 
-ENDERMITE 
-EVOKER 
-EVOKER_FANGS 
-GHAST 
-GIANT 
-GUARDIAN 
-HORSE 
-HUSK 
-ILLUSIONER 
-IRON_GOLEM 
-LLAMA 
-LLAMA_SPIT 
-MAGMA_CUBE 
-MINECART 
-MINECART_CHEST 
-MINECART_COMMAND 
-MINECART_FURNACE 
-MINECART_HOPPER 
-MINECART_MOB_SPAWNER 
-MINECART_TNT 
-MULE 
-MUSHROOM_COW 
-OCELOT 
-PARROT 
-PIG 
-PIG_ZOMBIE 
-PLAYER 
-POLAR_BEAR 
-RABBIT 
-SHEEP 
-SHULKER 
-SILVERFISH 
-SKELETON 
-SKELETON_HORSE 
-SLIME 
-SNOWMAN 
-SPIDER 
-SQUID 
-STRAY 
-VEX 
-VILLAGER 
-VINDICATOR 
-WEATHER 
-WITCH 
-WITHER 
-WITHER_SKELETON 
-WITHER_SKULL
-WOLF 
-ZOMBIE 
-ZOMBIE_HORSE 
-ZOMBIE_VILLAGER 
-```
+https://hub.spigotmc.org/javadocs/spigot/org/bukkit/entity/EntityType.html  
+Note: Keep in mind that that is latest minecraft version's entity type list.
 
 # *List Of Potion Effect Types* #
 
-Note: This is potion effect type list for 1.12.
-
-```
-ABSORPTION
-BLINDNESS
-CONFUSION
-DAMAGE_RESISTANCE
-FAST_DIGGING
-FIRE_RESISTANCE
-GLOWING
-HARM
-HEAL
-HEALTH_BOOST
-HUNGER
-INCREASE_DAMAGE
-INVISIBILITY
-JUMP
-LEVITATION
-LUCK
-NIGHT_VISION
-POISON
-REGENERATION
-SATURATION
-SLOW
-SLOW_DIGGING
-SPEED
-UNLUCK
-WATER_BREATHING
-WEAKNESS
-WITHER
-```
+https://hub.spigotmc.org/javadocs/spigot/org/bukkit/potion/PotionEffectType.html  
+Note: Keep in mind that that is latest minecraft version's potion effect type list.
