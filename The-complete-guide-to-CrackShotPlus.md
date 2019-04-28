@@ -128,31 +128,6 @@ permissions:
    * Being able to see killfeed.
 
 # *CrackShotPlus API* #
-```
-CSPapi csp = new CSPapi();
-```
-
- * ```getSkinItemStack(String WeaponTitle, String Skin)``` - Returns weapon's skin as itemstack.  
- * ```getAttachmentItemStack(String Attachment)``` - Returns attachment's itemstack.  
- * ```changeTrail(ItemStack gun, String Trail)``` - Returns weapon with changed trail as itemstack.  
- * ```removeTrail(ItemStack gun)``` - Returns weapon with removed trail as itemstack.  
- * ```getTrail(ItemStack gun)``` - Returns weapon's trail as string.  
- * ```changeSkin(ItemStack gun, Player p, String WeaponTitle, String Skin)``` - Returns weapon with changed skin as itemstack.  
- * ```removeSkin(ItemStack gun, Player p, String WeaponTitle)``` - Returns weapon with removed skin as itemstack.  
- * ```getSkin(ItemStack gun)``` - Returns weapon's skin as string.  
- * ```addAttachment(ItemStack gun, String Attachment)``` - Returns weapon with added attachment as itemstack.  
- * ```removeAttachment(ItemStack gun, String Attachment)``` - Returns weapon with removed attachment as itemstack.  
- * ```getAttachments(ItemStack gun)``` - Returns weapon's attachments as string.  
- * ```changeVisualReload(ItemStack gun, String VisualReload)``` - Returns weapon with changed visual reload as itemstack.  
- * ```removeVisualReload(ItemStack gun)``` - Returns weapon with removed visual reload as itemstack.  
- * ```getVisualReload(ItemStack gun)``` - Returns weapon's visual reload as string.  
- * ```updateItemStackFeatures(String WeaponTitle, ItemStack Gun, Player p)``` - Returns weapon with updated CrackShotPlus features such as gun weight, skin, hide attributes... as itemstack.  
- * ```setWeaponAmmoAmount(ItemStack gun, int amount)``` - Returns weapon with changed amount of ammo as itemstack. **DOES NOT WORK FOR DUALWIELDED WEAPONS**
- * ```getAttachmentsForWeapon(String WeaponTitle)``` - Returns all configured attachments for weapon as string list. Null if not found.
- * ```getRandomAttachmentForWeapon(String WeaponTitle, Random Random)``` - Returns random attachment from weapon's configured attachments. Null if not found.
- * ```getSkinsForWeapon(String weaponName)``` - Returns all configured skins for weapon as string list. Null if not found.
- * ```getRandomSkinForWeapon(String WeaponTitle, Random Random)``` - Returns random skin from weapon's configured skins. Null if not found.
-
 
 ## *WeaponAttachmentEvent* ##
  * setCancelled() - Sets event's cancellation state.
