@@ -45,8 +45,9 @@ Determines the maxium amount of attachments which can be added for this gun.
 
 #### Attachments Folder ####
 
-Item is always necessary for attachments.  
-Crafting works like in [CrackShot](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#crafting):  
+Item or experience cost is always necessary for attachments so players can add them for weapons.  
+
+Crafting should be used for items and it works like in [CrackShot](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#crafting):  
  * Amount = Quantity  
  * Shaped_Recipe = Shaped  
  * Recipe = Ingredients  
@@ -60,6 +61,7 @@ Note: ```Maxium_Stack_Amount``` is used if you want to stack exactly same attach
 
 ```
 Attachment:
+    Experience_Cost: <Integer>
     Maxium_Stack_Amount: <Integer>
     Attachments_Which_Denies: <String>,<String>,<etc.>
     Attachment_Toggle: <Boolean>
