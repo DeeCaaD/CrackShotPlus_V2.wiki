@@ -1,11 +1,3 @@
-## *Applying Attachments* ##
-
-Each attachment has item configured for that specified attachment. That item is what you're going to need. I personally prefer adding Crafting Recipe for that attachment item, but some may not. If some doesn't want to add Crafting Recipe they can always use ```/attachment all``` command to take weapon's attachment items into inventory and then make Admin Shop ingame to sell those attachments.  
-
-After you have find your own way to get that attachment item then you can proceed.  
-
-So you have now attachment item in your inventory, next thing you're going to do is ```/attachment``` command (while holding weapon) which opens Attachment Crafting GUI which has 9 slots. At slot 3 is button which adds the attachment from slot 5 to weapon. At slot 5 you put that attachment item. At slot 7 is button which cancels attachment adding.  
-
 ```
     Attachment:
         Disable_Using_CS_Attachment_Without_CSP_Attachment: <Boolean>
@@ -13,6 +5,18 @@ So you have now attachment item in your inventory, next thing you're going to do
         Attachments: <String>,<etc.>
         Maxium_Amount_Of_Attachments: <Integer>
 ```
+
+## *Applying Attachments* ##
+
+**Each attachment requires item configured** for that specified attachment. That item is what you're going to need. I personally prefer adding **Crafting Recipe** for that attachment item, but some may not. If some doesn't want to add Crafting Recipe they can always use **/csp attachment all** command to take weapon's attachment items into inventory and then make Admin Shop ingame to sell those attachments. That command require csp.reload permission.  
+
+After you have find your own way to get that attachment item then you can proceed.  
+
+So you have now attachment item in your inventory, next thing you're going to do is simply click the attachment item and then click the weapon with that attachment. If the attachment is valid for the weapon it will be applied to it.  
+
+### **How about detaching the attachments?** ###
+
+Inside **attachment_gui.yml** is configured detach item. You'll have to just craft or get that item some other way and then do same thing you use to apply attachments. Which is that you click detach item and then click the weapon with that detach item.  
 
 ### Disable_Using_CS_Attachment_Without_CSP_Attachment ###
 
@@ -45,7 +49,7 @@ Determines the maxium amount of attachments which can be added for this gun.
 
 #### Attachments Folder ####
 
-Item or experience cost is always necessary for attachments so players can add them for weapons.  
+Item is always necessary for attachments so players can add them for weapons.  
 
 Crafting should be used for items and it works like in [CrackShot](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#crafting):  
  * Amount = Quantity  
@@ -61,7 +65,6 @@ Note: ```Maxium_Stack_Amount``` is used if you want to stack exactly same attach
 
 ```
 Attachment:
-    Experience_Cost: <Integer>
     Maxium_Stack_Amount: <Integer>
     Attachments_Which_Denies: <String>,<String>,<etc.>
     Attachment_Toggle: <Boolean>
