@@ -1,13 +1,3 @@
-## *Applying Skins* ##
-
-In case weapon has default skin it will be applied instantly when hovered over weapon slot in inventory.
-
-Each skin has item configured for that specified skin. That item is what you're going to need. I personally prefer adding Crafting Recipe for that skin item, but some may not. If some doesn't want to add Crafting Recipe they can always use ```/skin all``` command to take weapon's skin items into inventory and then make Admin Shop ingame to sell those skins.  
-
-After you have find your own way to get that skin item then you can proceed.  
-
-So you have now skin item in your inventory, next thing you're going to do is ```/skin``` command (while holding weapon) which opens Skin Crafting GUI which has 9 slots. At slot 3 is button which adds the skin from slot 5 to weapon. At slot 5 you put that skin item. At slot 7 is button which removes weapon current skin.  
-
 ```
     Skin:
         Default_Skin: <String>
@@ -22,6 +12,12 @@ Best examples you get from CrackShotPlus's resource pack and CrackShotPlus's wea
 [Here is great tutorial to help you setupping your resource pack and skins in CrackShotPlus. Read this tutorial well, because this thing you need to get yourself. I wont help you with setupping resource packs.](https://www.spigotmc.org/wiki/custom-item-models-in-1-9-and-up/)  
 
 ```Change_Item_Type``` simply changes item type. Use that to either organize your resource pack or to use skins in 1.8. If you use skins in 1.8 don't use ```Durability```.  
+
+## *Changing Skins* ##
+
+In case weapon has default skin it will be applied instantly when hovered over weapon slot in inventory.  
+
+Changing skins is made easy. As long as weapon's skins are properly configured, you'll only have to do command /skin to open main GUI and in that GUI click weapon which skin you want to change. Skin changeds are stored into database to be used later on. Make sure to check ```cosmetic_gui.yml```.  
 
 ### Default_Skin ###
 
