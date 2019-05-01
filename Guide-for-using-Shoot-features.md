@@ -259,7 +259,7 @@ Examples:
 
 ```
 PiercedMagic:
-    Trail: "WITCH_MAGIC"
+    Trail: "SPELL_WITCH"
     Trail_Radius: 29
     Trail_Go_Through: "entities"
     Space_Between_Trails: 1.5
@@ -270,9 +270,10 @@ PiercedMagic:
 ```
 
 ```Trail_Color``` uses RGB values. In this ```StraightRainbow``` example values are random because that random makes trail rainbow. For example ```Trail_Color: "0-0-0"``` would be black.
+
 ```
 Blue:
-    Trail: "COLOURED_DUST"
+    Trail: "REDSTONE"
     Trail_Radius: 30
     Trail_Go_Through: "entities"
     Space_Between_Trails: 0.5
