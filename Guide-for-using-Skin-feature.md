@@ -6,7 +6,7 @@
 
 ## Understading how skins work ##
 
-### When using durability ###
+#### When using durability ####
 Basically CrackShotPlus uses per durability texture feature in resource packs which came in 1.9 to minecraft. With this feature item can have as many textures for it as item has durability. For example wood hoe can have 60 different textures because it has 60 durability levels.  
 
 Best examples you get from CrackShotPlus's resource pack and CrackShotPlus's weapons.  
@@ -14,7 +14,7 @@ Best examples you get from CrackShotPlus's resource pack and CrackShotPlus's wea
 
 ```Change_Item_Type``` simply changes item type. Use that to either organize your resource pack or to use skins in 1.8. If you use skins in 1.8 don't use ```Durability```.  
 
-### When using Custom model Data? ###
+#### When using Custom model Data? ####
 Basically CrackShotPlus uses Custom Model Data feature which came in 1.14 to minecraft. With this feature ANY item can have as many textures you want.  
 
 For this you can't currently find examples from default weapons of resource pack of CrackShotPlus, but with quick googling you can find out how it works.  
