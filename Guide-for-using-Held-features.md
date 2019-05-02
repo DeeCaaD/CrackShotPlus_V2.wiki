@@ -4,6 +4,7 @@
         Weapon_Weight: <Double>
         Hide_Attributes: <Boolean>
         Durability: <Integer>
+        Custom_Model_Data: <Integer>
         Update_Lore:
             Use_One_Line_For_Attachments: <Boolean>
             Maxium_Attachments_Per_Line: <Integer>
@@ -38,6 +39,12 @@ Determines if weapon's attributes such as ```unbreakable``` tag should be hidden
 
 Changes weapon durability and adds unbreakable tag.  
 Note: Don't use skins when using this nor the other way around.  
+
+### Custom_Model_Data ###
+
+Changes weapon custom model data.  
+Note: Don't use skins when using this nor the other way around.  
+Note: This feature was added in Minecraft 1.9.  
 
 ### Update_Lore ###
 
