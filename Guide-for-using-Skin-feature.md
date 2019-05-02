@@ -4,14 +4,22 @@
         Skins: <String>,<etc.>
 ```
 
-## Understading how skins durability work ##
+## Understading how skins work ##
 
+### When using durability ###
 Basically CrackShotPlus uses per durability texture feature in resource packs which came in 1.9 to minecraft. With this feature item can have as many textures for it as item has durability. For example wood hoe can have 60 different textures because it has 60 durability levels.  
 
 Best examples you get from CrackShotPlus's resource pack and CrackShotPlus's weapons.  
 [Here is great tutorial to help you setupping your resource pack and skins in CrackShotPlus. Read this tutorial well, because this thing you need to get yourself. I wont help you with setupping resource packs.](https://www.spigotmc.org/wiki/custom-item-models-in-1-9-and-up/)  
 
 ```Change_Item_Type``` simply changes item type. Use that to either organize your resource pack or to use skins in 1.8. If you use skins in 1.8 don't use ```Durability```.  
+
+### When using Custom model Data? ###
+Basically CrackShotPlus uses Custom Model Data feature which came in 1.14 to minecraft. With this feature ANY item can have as many textures you want.  
+
+For this you can't currently find examples from default weapons of resource pack of CrackShotPlus, but with quick googling you can find out how it works.  
+
+It is recommended to not use ```Durability``` or ```Change_Item_Type``` when using this unless you know what you're doing.  
 
 ## *Changing Skins* ##
 
@@ -38,6 +46,7 @@ Note: Skin names are decided inside skins folder.
 ```
 Skins:
     Durability: <Integer>
+    Custom_Model_Data: <Integer>
     Change_Item_Type: <Integer>:<Byte>
     Crafting:
         Amount: <Integer>
@@ -54,6 +63,7 @@ Skins:
 
 This were an example of things which weapon can have using skins.  
 Note: ```Durability``` determines weapon's durability while using skin.  
+Note: ```Custom_Model_Data``` determines weapon's custom model data which was introduced in 1.14 while using skin.  
 Note: ```Change_Item_Type``` determines weapon's new item type while using skin.  
 Note: You can use both ```Durability``` and ```Change_Item_Type``` or just one of them, you choose. I personally prefer organizing stuff so I use both.  
 Crafting works like in [CrackShot](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#crafting):  
