@@ -65,8 +65,9 @@ Note: ```Maxium_Stack_Amount``` is used if you want to stack exactly same attach
 
 ```
 Attachment:
-    Durability: <amount>
-    Change_Item_Type: <material>
+    Durability: <Integer>
+    Custom_Model_Data: <Integer>
+    Change_Item_Type: <String>
     Maxium_Stack_Amount: <Integer>
     Attachments_Which_Denies: <String>,<String>,<etc.>
     Attachment_Toggle: <Boolean>
