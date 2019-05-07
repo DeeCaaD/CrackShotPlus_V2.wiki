@@ -27,6 +27,8 @@ In case weapon has default skin it will be applied instantly when hovered over w
 
 Changing skins is made easy. As long as weapon's skins are properly configured, you'll only have to do command /skin to open main GUI and in that GUI click weapon which skin you want to change. Skin changes are stored into database to be used later on. Make sure to check ```cosmetic_gui.yml```.  
 
+**This video shows how skin, trail and visual reload changing works. It also shows how to attach and detach attachments. Also it shows how to remove ammo from weapon. https://youtu.be/guSflC7MX4w**  
+
 ### Default_Skin ###
 
 Determines weapon's default skin.  
