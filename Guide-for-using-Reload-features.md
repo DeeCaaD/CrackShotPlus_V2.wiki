@@ -56,6 +56,8 @@ Note: Does not support extended clip attachments and ammo item consuming!
 
 ### Visual_Reload ###
 
+**This video shows how skin, trail and visual reload changing works. It also shows how to attach and detach attachments. Also it shows how to remove ammo from weapon. https://youtu.be/guSflC7MX4w**  
+
  * Default_Visual_Reload
    * Determines weapon's default visual reload.  
    * Note: Visual Reload names are chosen inside visualreload folder.
