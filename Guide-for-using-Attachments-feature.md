@@ -14,9 +14,13 @@ After you have find your own way to get that attachment item then you can procee
 
 So you have now attachment item in your inventory, next thing you're going to do is simply click the attachment item and then click the weapon with that attachment. If the attachment is valid for the weapon it will be applied to it.  
 
+**This video shows how skin, trail and visual reload changing works. It also shows how to attach and detach attachments. Also it shows how to remove ammo from weapon. https://youtu.be/guSflC7MX4w**  
+
 ### **How about detaching the attachments?** ###
 
 Inside **attachment_gui.yml** is configured detach item. You'll have to just craft or get that item some other way and then do same thing you use to apply attachments. Which is that you click detach item and then click the weapon with that detach item.  
+
+**This video shows how skin, trail and visual reload changing works. It also shows how to attach and detach attachments. Also it shows how to remove ammo from weapon. https://youtu.be/guSflC7MX4w**  
 
 ### Disable_Using_CS_Attachment_Without_CSP_Attachment ###
 
