@@ -161,6 +161,8 @@ Note: Potion amplifier check isn't much. This works like this also ```<Potion Ef
 
 ### Trails ###
 
+**This video shows how skin, trail and visual reload changing works. It also shows how to attach and detach attachments. Also it shows how to remove ammo from weapon. https://youtu.be/guSflC7MX4w**  
+
  * Default_Trail
    * Determines weapon's default trail.  
    * Note: Trail names are chosen inside trails folder.
