@@ -4,8 +4,6 @@
         Skins: <String>,<etc.>
 ```
 
-New GUI system requested and paid by [ultrapunisher97](https://www.spigotmc.org/members/152482/). Server ip: **mcaim.com**  
-
 ## Understading how skins work ##
 
 #### When using durability ####
@@ -28,6 +26,8 @@ It is recommended to not use ```Durability``` or ```Change_Item_Type``` when usi
 In case weapon has default skin it will be applied instantly when hovered over weapon slot in inventory.  
 
 Changing skins is made easy. As long as weapon's skins are properly configured, you'll only have to do command /skin to open main GUI and in that GUI click weapon which skin you want to change. Skin changes are stored into database to be used later on. Make sure to check ```cosmetic_gui.yml```.  
+
+New GUI system requested and paid by [ultrapunisher97](https://www.spigotmc.org/members/152482/). Server ip: **mcaim.com**  
 
 **This video shows how skin, trail and visual reload changing works. It also shows how to attach and detach attachments. Also it shows how to remove ammo from weapon. https://youtu.be/guSflC7MX4w**  
 
