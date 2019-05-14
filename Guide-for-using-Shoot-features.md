@@ -161,6 +161,8 @@ Note: Potion amplifier check isn't much. This works like this also ```<Potion Ef
 
 ### Trails ###
 
+New GUI system requested and paid by [ultrapunisher97](https://www.spigotmc.org/members/152482/). Server ip: **mcaim.com**  
+
 **This video shows how skin, trail and visual reload changing works. It also shows how to attach and detach attachments. Also it shows how to remove ammo from weapon. https://youtu.be/guSflC7MX4w**  
 
  * Default_Trail
@@ -526,4 +528,4 @@ This is custom durability using NBT tags. This doesn't modify Minecraft's actual
    * The sound played when weapon breaks
    * This is only for custom sounds, but you can play Minecraft's own sounds also for ex. like this ```minecraft:entity.arrow.hit```
 
-Requested and paid by SpacePvP. Server ip: **play.spacepvp.fr**
+Requested and paid by SpacePvP. Server ip: **play.spacepvp.fr**  
