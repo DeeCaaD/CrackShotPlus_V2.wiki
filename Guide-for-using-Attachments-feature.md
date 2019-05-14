@@ -6,6 +6,8 @@
         Maxium_Amount_Of_Attachments: <Integer>
 ```
 
+New GUI system requested and paid by [ultrapunisher97](https://www.spigotmc.org/members/152482/). Server ip: **mcaim.com**  
+
 ## *Applying Attachments* ##
 
 **Each attachment requires item configured** for that specified attachment. That item is what you're going to need. I personally prefer adding **Crafting Recipe** for that attachment item, but some may not. If some doesn't want to add Crafting Recipe they can always use **/csp attachment all** command to take weapon's attachment items into inventory and then make Admin Shop ingame to sell those attachments. That command require csp.reload permission.  
