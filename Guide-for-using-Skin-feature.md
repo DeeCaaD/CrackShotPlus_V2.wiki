@@ -4,6 +4,8 @@
         Skins: <String>,<etc.>
 ```
 
+New GUI system requested and paid by [ultrapunisher97](https://www.spigotmc.org/members/152482/). Server ip: **mcaim.com**  
+
 ## Understading how skins work ##
 
 #### When using durability ####
