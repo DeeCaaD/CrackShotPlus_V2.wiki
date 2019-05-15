@@ -87,7 +87,9 @@ Resource pack is free and its included inside CrackShotPlus.jar. If you want the
    * csp.trail.all
    * csp.skin.all
    * csp.see.killfeed
-
+   * csp.heldparticle.all
+   * csp.itemless.all
+  
  * **List of permissions granted by default**
    * csp.use.all
    * csp.attachment.all
@@ -96,6 +98,7 @@ Resource pack is free and its included inside CrackShotPlus.jar. If you want the
    * csp.trail.all
    * csp.skin.all
    * csp.see.killfeed
+   * csp.heldparticle.all
      * Because those permissions are granted by default you must negate them incase you want to specify which weapons your players can use.
 	 * Negating permissions is easy, simply add that same permission, but with dash. Ex. -csp.use.all
 	 
@@ -108,7 +111,7 @@ permissions:
 ```
 
  * **csp.reload**
-   * Reloading CrackShotPlus, getting notification from updates... etc.
+   * Reloading CrackShotPlus, getting notification from updates, reloading plugin (admin commands)... etc.
  * **csp.use.(weaponName/all)**
    * Being able to use weapon's features.
  * **csp.attachment.(attachmentName/all)**
@@ -126,6 +129,10 @@ permissions:
    * Note: If player doesn't have permissions for skin he will have ```Default_Skin``` skin.
  * **csp.see.killfeed**
    * Being able to see killfeed.
+ * **csp.heldparticle.all**
+   * Being able to use held particles
+ * **csp.itemless.all**
+   * Being able to detach, remove ammo and repair weapon using command
 
 # *CrackShotPlus API* #
 
