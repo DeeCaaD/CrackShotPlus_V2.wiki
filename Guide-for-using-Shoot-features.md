@@ -96,7 +96,7 @@
             Weapons: <String>,<String>,<etc.>
         Weapon_Durability:
             Maxium_Durability: <Integer>
-            Lose_Durability_Per_Shot: <Integer>
+            Lose_Durability_Per_Shot: <Double>
             Weapon_Lose_Durability_Message: <String>~<String>
             Weapon_Break_Message: <String>
             Weapon_Break_Sound: <String>-<Double>-<Double>,<etc.>
