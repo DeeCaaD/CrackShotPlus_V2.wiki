@@ -98,6 +98,7 @@
             Maxium_Durability: <Integer>
             Lose_Durability_Per_Shot: <Double>
             Weapon_Lose_Durability_Message: <String>~<String>
+            Deny_Weapon_Usage_Instead_Of_Breaking: <Boolean>
             Weapon_Break_Message: <String>
             Weapon_Break_Sound: <String>-<Double>-<Double>,<etc.>
 ```
@@ -522,6 +523,9 @@ This is custom durability using NBT tags. This doesn't modify Minecraft's actual
    * First string means BAR, PERCENTAGE or NORMAL.
    * Second string means the actual message.
      * There is one variable ```#WEAPON_DURABILITY#```
+ * Deny_Weapon_Usage_Instead_Of_Breaking
+   * If ```true``` then weapon can't be used to shoot when durability drops to 0
+   * Weapon break message and break sound will be sent and played when player tries to shoot with weapon which has durability 0 and this node true
  * Weapon_Break_Message
    * Message sent when weapon breaks because it ran out of durability
  * Weapon_Break_Sound
