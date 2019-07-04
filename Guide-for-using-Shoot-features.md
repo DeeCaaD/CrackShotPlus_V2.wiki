@@ -1,7 +1,6 @@
 ```
     Shoot:
         Invisible_Projectiles: <Boolean>
-        Disabled_Regions: <String>,<String>,<etc.>
         Custom_Prepare_Shoot_Sound: <String>-<Double>-<Double>,<etc.>
         Custom_Pre_Shoot_Sound: <String>-<Double>-<Double>,<etc.>
         Custom_Shoot_Sound: <String>-<Double>-<Double>,<etc.>
@@ -107,11 +106,6 @@
 
 If ```true``` shot projectiles will be hidden.  
 Note: Only works for projectiles such as ```arrow```, ```snowball```, ```egg```.  
-
-#### Disabled_Regions ####
-
-Determines in which regions weapon can't shoot.  
-Note: WorldGuard regions  
 
 #### Custom_Prepare_Shoot_Sound ####
 
