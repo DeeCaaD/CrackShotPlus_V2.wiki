@@ -19,6 +19,17 @@
         Held_Particle:
             Particle: <String>
             Shape: <String>
+        Firemode:
+            Next_Weapon: <String>
+            Change_Delay: <Integer>
+            Deny_Changing_While_Reloading: <Boolean>
+            Changed:
+                Sound: <String>-<Double>-<Double>,<etc.>
+                Message: <String>
+            Unable_To_Change:
+                Sound: <String>-<Double>-<Double>,<etc.>
+                Because_Of_Reload: <String>
+                Because_Of_Delay: <String>
 ```
 
 ### Custom_Held_Sound ###
@@ -91,3 +102,45 @@ Note: If ```Allow_Owner_Change``` is ```true``` then weapon's owner can change i
 Particle is the particle there should be used. Shape has to be ```multi_circle ``` or ```weird_circles ``` or ```multi_position_circles```.  
 
 Requested and paid by [RiZzerFX](https://www.spigotmc.org/members/rizzerfx.578502/) and [Dams678](https://www.spigotmc.org/members/dams678.530005/). Their server ip: **play.metrolia.fr**
+
+### Firemode ###
+
+This is intended to be used for changing weapon firemodes using F (hand item swap key) key. Try to use as similar weapons as possible when you look at weapon's item name. Try not to change firearm action or reload amount in firemode rotation because this may cause issues.
+
+```Next_Weapon``` determines the next weapon name in firemode rotation. It has to be some other CrackShot weapon.  
+```Change_Delay``` is the delay in ticks that player has to wait till changing is available again.  
+```Deny_Changing_While_Reloading``` is simply used to deny changing while reloading.  
+Rest options are simple messages in action bar or bukkit sound plays.  
+
+Example how this could be used:
+```
+Single_Weapon:
+    Held:
+        Firemode:
+            Next_Weapon: "Burst_Weapon"
+            Change_Delay: 20
+            Deny_Changing_While_Reloading: true
+            Changed:
+                Sound: "BLOCK_ANVIL_USE-1-1"
+                Message: "&7Burst mode activated"
+            Unable_To_Change:
+                Sound: "ENTITY_VILLAGER_NO-1-1"
+                Because_Of_Reload: "&7You can't switch firemode while reloading."
+                Because_Of_Delay: "&7Wait few moments till trying that again..."
+
+Burst_Weapon:
+    Held:
+        Firemode:
+            Next_Weapon: "Single_Weapon"
+            Change_Delay: 20
+            Deny_Changing_While_Reloading: true
+            Changed:
+                Sound: "BLOCK_ANVIL_USE-1-1"
+                Message: "&7Single mode activated"
+            Unable_To_Change:
+                Sound: "ENTITY_VILLAGER_NO-1-1"
+                Because_Of_Reload: "&7You can't switch firemode while reloading."
+                Because_Of_Delay: "&7Wait few moments till trying that again..."
+```
+
+Requested and paid by [Darkman_Bree](https://www.spigotmc.org/members/176925/). Server ip: **purpurmc.mygs.co**  
