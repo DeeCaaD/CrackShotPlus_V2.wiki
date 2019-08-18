@@ -3,6 +3,7 @@
         Pumpkin_On_Zoom: <Boolean>
         Scope_Skin: <Boolean>
         Custom_Scope_Sound: <String>-<Double>-<Double>,<etc.>
+        Custom_Scope_End_Sound: <String>-<Double>-<Double>,<etc.>
         Fog: <Boolean>
         Scope_Affect_Fire_Rate: <Integer>
         Second_Zoom:
@@ -25,7 +26,12 @@ For example player zooms with weapon named ```Hunting``` which has skin ```Red``
 
 ### Custom_Scope_Sound ###
 
-Plays custom sound at player's location.  
+Plays custom sound at player's location when zooming in.  
+Note: ```<Sound>,<Volume>,<Pitch>```  
+
+### Custom_Scope_End_Sound ###
+
+Plays custom sound at player's location when zooming out.  
 Note: ```<Sound>,<Volume>,<Pitch>```  
 
 ### Fog ###
