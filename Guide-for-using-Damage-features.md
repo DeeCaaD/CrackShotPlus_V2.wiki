@@ -90,6 +90,9 @@
             Hit:
                 Command: <String>,<String>,<etc.>
                 Only_Player_Damage: <Boolean>
+        Particles:
+            Shooter_Location: <String>,<etc.>
+            Projectile_Location: <String>,<etc.>
 ```
 
 ### Damage_Hologram_Format ###
@@ -220,3 +223,10 @@ Note:
  * ```#DAMAGED#``` is replaced to victim's name.  
  * ```#PLAYER#``` is replaced to damager's name.  
  * ```#WEAPON#``` is replaced to weapon's name which damaged victim.  
+
+### Particles ###
+
+```Projectile_Location``` plays particle(s) at damaged entity's location (projectile location).  
+```Shooter_Location``` plays particle(s) at shooter's location.  
+
+You use trails like you would normally use trails for weapon ([Trails](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#trails))  
