@@ -32,6 +32,9 @@
             Radius_To_Nearest_Entity: <Integer>
             Weapon_Used_To_Shoot: <String>
             Trail: <String>,<etc.>
+        Particles:
+            Shooter_Location: <String>,<etc.>
+            Projectile_Location: <String>,<etc.>
 ```
 
 #### Custom_Hit_Block_Sound ####
@@ -178,3 +181,12 @@ Spawn_Turret:
             Weapon_Used_To_Shoot: "Turret_Shooting"
             Trail: "PiercedCrit,PiercedSmoke" # these are preset trails in CSP
 ```
+
+### Particles ###
+
+```Projectile_Location``` plays particle(s) at hit block's location (projectile location).  
+```Shooter_Location``` plays particle(s) at shooter's location.  
+
+You use trails like you would normally use trails for weapon ([Trails](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#trails))  
+
+Requested and paid by **Lordinouille**. Server ip: **play.oppidanspillar.fr**  
