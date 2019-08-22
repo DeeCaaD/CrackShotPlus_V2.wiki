@@ -224,6 +224,13 @@ permissions:
  * getPlayer() - Returns event's player.
  * getItemStack() - Returns event's weapon as itemstack.
 
+## *WeaponBreakBlockEvent* ##
+ * setCancelled() - Sets event's cancellation state.
+ * isCancelled() - Returns event's cancellation state.
+ * getWeaponTitle() - Returns event's weapon's weapon title.
+ * getPlayer() - Returns event's player.
+ * getBlock() - Returns event's block being breaked as block.
+
 # *List Of Particles* #
 
 https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html  
