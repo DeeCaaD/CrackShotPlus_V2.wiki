@@ -316,7 +316,6 @@ Lost_Control_Message: "&7You have lost control to projectile!"
 Example taken from ```Homing_Projectiles``` attachment.
 ```
 Homing_Projectiles:
-    Attachments_Which_Denies: "Projectile_Control,Bouncing_Projectiles"
     Radius_To_Nearest_Entity: 48
     Projectile_Turn_Ratio: 0.16
     Crosshair_To_Lock: false
