@@ -355,7 +355,7 @@ Homing_Projectiles:
      * ```#SHOOTER#``` is replaced to shooter's name.
      * ```#VICTIM#``` is replaced to victim's name.
  * Entity_Target_Blacklist
-   * If ```false``` then entities listed in ```Entity_Target_List``` can only be targeted.
+   * If ```true``` then entities listed in ```Entity_Target_List``` can only be targeted.
  * Entity_Target_List
    * Choose which entities homing projectiles can target
    * Note: [Entity type list](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/The-complete-guide-to-CrackShotPlus#list-of-entity-types)
