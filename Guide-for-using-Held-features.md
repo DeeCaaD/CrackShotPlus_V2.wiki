@@ -55,7 +55,7 @@ Note: Don't use skins when using this nor the other way around.
 
 Changes weapon custom model data.  
 Note: Don't use skins when using this nor the other way around.  
-Note: This feature was added in Minecraft 1.9.  
+Note: This feature was added in Minecraft 1.14.  
 
 ### Update_Lore ###
 
