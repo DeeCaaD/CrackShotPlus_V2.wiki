@@ -506,6 +506,7 @@ This is same as [Delay_Between_Shots](https://github.com/Shampaggon/CrackShot/wi
  * Weapons
    * Weapons which can't shoot during this time
 
+
 #### Weapon_Durability ####
 
 This is custom durability using NBT tags. This doesn't modify Minecraft's actual durability levels.  
