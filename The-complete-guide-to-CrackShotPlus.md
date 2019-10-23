@@ -184,38 +184,12 @@ permissions:
  * isCancelled() - Returns event's cancellation state.
  * getWeaponTitle() - Returns event's weapon's weapon title.
  * getPlayer() - Returns event's player.
- * getItemStack() - Returns event's weapon as itemstack.
- * isAddingSkin() - Returns ```true``` if adding skin and ```false``` if detaching.
- * getNewSkin() - Returns event's new skin.
-
-## *WeaponSkinUpdateEvent* ##
- * setCancelled() - Sets event's cancellation state.
- * isCancelled() - Returns event's cancellation state.
- * getWeaponTitle() - Returns event's weapon's weapon title.
  * getSkin() - Returns event's skin.
- * setSkin() - Sets event's skin.
- * isAddingSkin() - Returns ```true``` if adding skin and ```false``` if detaching.
- * getNewSkin() - Returns event's new skin.
- * getPlayer() - Returns event's player.
- * getItemStack() - Returns event's weapon as itemstack.
-
-## *WeaponTrailEvent* ##
- * setCancelled() - Sets event's cancellation state.
- * isCancelled() - Returns event's cancellation state.
- * getWeaponTitle() - Returns event's weapon's weapon title.
- * getPlayer() - Returns event's player.
- * getItemStack() - Returns event's weapon as itemstack.
- * isAddingTrail() - Returns ```true``` if adding trail and ```false``` if detaching.
- * getNewTrail() - Returns event's new trail.
-
-## *WeaponVisualReloadEvent* ##
- * setCancelled() - Sets event's cancellation state.
- * isCancelled() - Returns event's cancellation state.
- * getWeaponTitle() - Returns event's weapon's weapon title.
- * getPlayer() - Returns event's player.
- * getItemStack() - Returns event's weapon as itemstack.
- * isAddingVisualReload() - Returns ```true``` if adding visual reload and ```false``` if detaching.
- * getNewVisualReload() - Returns event's new visual reload.
+   * getSkinType() - Returns skin type (NORMAL, SCOPE or RELOAD)
+   * getSkinName() - Returns skin name
+   * setItemType() - Set new item type for skin
+   * setDurability() - Set new durability for skin
+   * setCustomModelData() - Set new custom model data for skin
 
 ## *WeaponPickupEvent* ##
  * setCancelled() - Sets event's cancellation state.
