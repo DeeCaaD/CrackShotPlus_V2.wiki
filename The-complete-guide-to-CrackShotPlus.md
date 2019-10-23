@@ -190,6 +190,7 @@ permissions:
    * setItemType() - Set new item type for skin
    * setDurability() - Set new durability for skin
    * setCustomModelData() - Set new custom model data for skin
+ * getAttachments() - Returns attachments in weapon during skin update
 
 ## *WeaponPickupEvent* ##
  * setCancelled() - Sets event's cancellation state.
