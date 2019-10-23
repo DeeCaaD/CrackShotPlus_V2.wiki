@@ -108,7 +108,7 @@ Requested and paid by [RiZzerFX](https://www.spigotmc.org/members/rizzerfx.57850
 This is intended to be used for changing weapon firemodes using F (hand item swap key) key. Try to use as similar weapons as possible when you look at weapon's item name. Try not to change firearm action or reload amount in firemode rotation because this may cause issues.
 
 ```Next_Weapon``` determines the next weapon name in firemode rotation. It has to be some other CrackShot weapon.  
-```Change_Delay``` is the delay in ticks that player has to wait till changing is available again.  
+```Change_Delay``` is the delay in millis that player has to wait till changing is available again. ```1000 = 1 second```  
 ```Deny_Changing_While_Reloading``` is simply used to deny changing while reloading.  
 Rest options are simple messages in action bar or bukkit sound plays.  
 
@@ -118,7 +118,7 @@ Single_Weapon:
     Held:
         Firemode:
             Next_Weapon: "Burst_Weapon"
-            Change_Delay: 20
+            Change_Delay: 2000
             Deny_Changing_While_Reloading: true
             Changed:
                 Sound: "BLOCK_ANVIL_USE-1-1"
@@ -132,7 +132,7 @@ Burst_Weapon:
     Held:
         Firemode:
             Next_Weapon: "Single_Weapon"
-            Change_Delay: 20
+            Change_Delay: 2000
             Deny_Changing_While_Reloading: true
             Changed:
                 Sound: "BLOCK_ANVIL_USE-1-1"
