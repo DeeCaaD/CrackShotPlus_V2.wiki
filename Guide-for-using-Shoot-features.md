@@ -506,6 +506,7 @@ This is same as [Delay_Between_Shots](https://github.com/Shampaggon/CrackShot/wi
  * Weapons
    * Weapons which can't shoot during this time
 
+Requested and paid by CJCrafter. Server ip: **AtomicZombies.net**
 
 #### Weapon_Durability ####
 
