@@ -187,6 +187,7 @@ Attachment:
         Run_Command: <String>,<String>,<etc.>
     Shoot:
         Run_Command: <String>,<String>,<etc.>
+        Reduce_Weapon_Shoot_Delay: <ticks>
     Soulbound:
         Enable: <Boolean>
         Allow_Owner_Change: <Boolean>
@@ -337,7 +338,8 @@ Note: This attachment stacks with other same kind of attachments.
 
 ## *SHOOT* ##
 
-Take example from [shoot features](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#shoot_run_command)  
+```Reduce_Weapon_Shoot_Delay``` reduces CSP's own shoot delay ([this](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#shoot_delay))  
+Take example from [shoot features](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#shoot_run_command) for run command.  
 Note: This attachment stacks with other same kind of attachments.  
 
 ## *Soulbound* ##
