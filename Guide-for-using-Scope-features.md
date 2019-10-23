@@ -1,7 +1,6 @@
 ```
     Scope:
         Pumpkin_On_Zoom: <Boolean>
-        Scope_Skin: <Boolean>
         Custom_Scope_Sound: <String>-<Double>-<Double>,<etc.>
         Custom_Scope_End_Sound: <String>-<Double>-<Double>,<etc.>
         Fog: <Boolean>
@@ -17,12 +16,6 @@
 If ```true``` pumpkin will be placed on player's head on zoom.  
 Note: Used to make realistic scope using resource pack.  
 Note: If pumpkin disappears after shot then disable ```Cancel_Right_Click_Interactions``` from CrackShot configuration.
-
-### Scope_Skin ###
-
-If ```true``` weapon's skin will be changed on zoom.  
-Note: Durability is taken from skins folder from skin ```(WeaponTitle)_(Skin)_Scope```.  
-For example player zooms with weapon named ```Hunting``` which has skin ```Red``` then CSP takes new durability for weapon from skin ```Hunting_Red_Scope```.
 
 ### Custom_Scope_Sound ###
 
