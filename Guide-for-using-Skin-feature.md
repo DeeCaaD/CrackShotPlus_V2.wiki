@@ -37,7 +37,6 @@ Determines weapon's default skin.
 Note: Durability is taken from skins folder from skin ```(WeaponTitle)_(Skin)```.  
 
 Example ```Default_Skin``` is ```"NoSkin"``` and weapon's name is ```AK-47``` and weapon doesn't have skins added then CSP takes new durability for weapon from skin ```AK-47_NoSkin```.
-For example player zooms with weapon named ```Hunting``` which has skin ```Red``` then CSP takes new durability for weapon from skin ```Hunting_Red_Scope```.
 
 ### Skins ###
 
@@ -48,31 +47,67 @@ Note: Skin names are decided inside skins folder.
 #### Skin Folder ####
 
 ```
-Skins:
+WeaponName_Skin:
     Durability: <Integer>
     Custom_Model_Data: <Integer>
-    Change_Item_Type: <Integer>:<Byte>
-    Crafting:
-        Amount: <Integer>
-        Shaped_Recipe: <Boolean>
-        Recipe: <String>
+    Change_Item_Type: <String>
+    Scope:
+        Durability: <Integer>
+        Custom_Model_Data: <Integer>
+        Change_Item_Type: <String>
+    Reload:
+        Durability: <Integer>
+        Custom_Model_Data: <Integer>
+        Change_Item_Type: <String>
     Item:
-        Item_Type: <String>:<Byte>
         Item_Name: <String>
-        Item_Lore:
-        - <String>
-        - <etc.>
-        Item_Durability: <Integer>
 ```
 
 This were an example of things which weapon can have using skins.  
-Note: ```Durability``` determines weapon's durability while using skin.  
-Note: ```Custom_Model_Data``` determines weapon's custom model data which was introduced in 1.14 while using skin.  
-Note: ```Change_Item_Type``` determines weapon's new item type while using skin.  
-Note: You can use both ```Durability``` and ```Change_Item_Type``` or just one of them, you choose. I personally prefer organizing stuff so I use both.  
-Crafting works like in [CrackShot](https://github.com/Shampaggon/CrackShot/wiki/The-Complete-Guide-to-CrackShot#crafting):  
- * Amount = Quantity  
- * Shaped_Recipe = Shaped  
- * Recipe = Ingredients  
 
-Item is always necessary for skins. However ```Default_Skin```(s) doesn't need to have chosen Item. Only actual skins.  
+```Durability``` determines weapon's durability while using skin.  
+```Custom_Model_Data``` determines weapon's custom model data which was introduced in 1.14 while using skin.  
+```Change_Item_Type``` determines weapon's new item type while using skin.  
+```Item_Name``` can be modified to change skin's name in update lore for example.  
+
+## Example usage using custom model data ##  
+
+First read [understanding how skins work](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Skin-feature/_edit#understading-how-skins-work) if you don't know how to use custom model data or durability based textures
+
+Weapons folder  
+```
+MyWeapon:
+    Skin:
+        Default_Skin: "NoSkin"
+        Skins: "Red,Blue"
+```
+
+Skins folder
+```
+MyWeapon_NoSkin:
+    Custom_Model_Data: 1
+    Scope:
+        Custom_Model_Data: 2
+    Reload:
+        Custom_Model_Data: 3
+    Item:
+        Item_Name: "&7No skin"
+
+MyWeapon_Red:
+    Custom_Model_Data: 4
+    Scope:
+        Custom_Model_Data: 5
+    Reload:
+        Custom_Model_Data: 6
+    Item:
+        Item_Name: "&4Red"
+
+MyWeapon_Blue:
+    Custom_Model_Data: 7
+    Scope:
+        Custom_Model_Data: 8
+    Reload:
+        Custom_Model_Data: 9
+    Item:
+        Item_Name: "&bBlue"
+```
