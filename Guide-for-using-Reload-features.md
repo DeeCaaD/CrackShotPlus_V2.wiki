@@ -3,7 +3,6 @@
         Custom_Pre_Reload_Sound: <String>-<Double>-<Double>,<etc.>
         Custom_Reload_Sound: <String>-<Double>-<Double>,<etc.>
         Custom_Reload_Complete_Sound: <String>-<Double>-<Double>,<etc.>
-        Reload_Skin: <Boolean>
         Reload_Run_Command: <String>,<String>,<etc.>
         Reload_Complete_Run_Command: <String>,<String>,<etc.>
         Reload_All_Similar_Weapons_In_Inventory: <Boolean>
@@ -26,12 +25,6 @@ Note: ```<Sound>,<Volume>,<Pitch>```
 
 Plays custom sound at player's location.  
 Note: ```<Sound>,<Volume>,<Pitch>```  
-
-### Reload_Skin ###
-
-If ```true``` weapon's skin will be changed on reload.  
-Note: Durability is taken from skins folder from skin ```(WeaponTitle)_(Skin)_Reload```.  
-For example player zooms with weapon named ```Hunting``` which has skin ```Blue``` then CSP takes new durability for weapon from skin ```Hunting_Blue_Reload```.  
 
 ### Reload_Run_Command ###
 
