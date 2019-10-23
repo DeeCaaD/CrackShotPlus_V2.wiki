@@ -71,9 +71,18 @@ Note: ```Maxium_Stack_Amount``` is used if you want to stack exactly same attach
 
 ```
 Attachment:
-    Durability: <Integer>
-    Custom_Model_Data: <Integer>
-    Change_Item_Type: <String>
+    Skin:
+        Durability: <Integer>
+        Custom_Model_Data: <Integer>
+        Change_Item_Type: <String>
+        Scope:
+            Durability: <Integer>
+            Custom_Model_Data: <Integer>
+            Change_Item_Type: <String>
+        Reload:
+            Durability: <Integer>
+            Custom_Model_Data: <Integer>
+            Change_Item_Type: <String>
     Maxium_Stack_Amount: <Integer>
     Attachments_Which_Denies: <String>,<String>,<etc.>
     Attachment_Toggle: <Boolean>
@@ -203,6 +212,10 @@ Attachment:
         - <etc.>
         Item_Durability: <Integer>
 ```
+
+## *SKIN* ##
+
+Attachment skin overrides player chosen skins. Last attachment added to weapon has the final word.  
 
 ## *PROJECTILE_CONTROL* ##
 
