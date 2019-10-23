@@ -12,6 +12,7 @@
         Break_Blocks:
             Blacklist: <Boolean>
             Regen_Blocks_After_Milliseconds: <Integer>
+            Fire_Chance: <Double>
             Blocks_List:
             - <String>:<Byte>~<Integer>
             - <etc.>
@@ -69,6 +70,10 @@ Note: ```<Sound>,<Volume>,<Pitch>```
    * Determines time in milliseconds after blocks should be regenerated.
    * Note: From ```config.yml``` can be chosen how usually breaked blocks are checked using node ```Break_Blocks_Update_Interval```.
    * Note: ```1000``` = 1 second.
+ * Fire_Chance
+   * Chance to cause fire above block
+   * Works for Explosion also
+   * Note: Value between ```0``` and ```1```, for example ```0.5``` is ```50%```
  * Blocks_List
    * Determines blocks which can't be breaked or can be breaked.
    * This ```- <String>:<Byte>~<Integer>``` means
