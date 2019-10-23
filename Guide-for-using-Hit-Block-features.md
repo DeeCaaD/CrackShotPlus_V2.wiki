@@ -73,7 +73,7 @@ Note: ```<Sound>,<Volume>,<Pitch>```
  * Fire_Chance
    * Chance to cause fire above block
    * Works for Explosion also
-   * Note: Value between ```0``` and ```1```, for example ```0.5``` is ```50%```
+   * Note: Value between ```0``` and ```100```, for example ```50``` is ```50%```
  * Blocks_List
    * Determines blocks which can't be breaked or can be breaked.
    * This ```- <String>:<Byte>~<Integer>``` means
