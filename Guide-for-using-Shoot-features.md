@@ -92,6 +92,7 @@
                 Maxium: <Double>
         Shoot_Delay:
             Time: <Integer>
+            Blacklist: <Boolean>
             Weapons: <String>,<String>,<etc.>
         Weapon_Durability:
             Maxium_Durability: <Integer>
@@ -500,6 +501,8 @@ This is same as [Delay_Between_Shots](https://github.com/Shampaggon/CrackShot/wi
 
  * Time
    * Time in ticks the delay is active
+ * Blacklist
+   * ```false``` means that weapons in list can't be used during delay
  * Weapons
    * Weapons which can't shoot during this time
 
