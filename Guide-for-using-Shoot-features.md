@@ -487,7 +487,6 @@ Note these in ```End_Message```, ```End_Action_Bar```, ```End_Title``` and ```En
 
 ### Camera_Recoil ###
 
-This node is recommended to use with very slow firing weapons such as Bolt-Action Sniper Rifles, Pump-Action Shotguns or Single Bullet per mag weapons due to players can't run so well while firing weapons with camera recoil.
  * Upwards
    * Determines how much after shot player's view is moved up (minium & maxium)
    * Negative value = down & positive value = up
