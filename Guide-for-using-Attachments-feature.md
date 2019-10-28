@@ -211,6 +211,7 @@ Attachment:
         - <String>
         - <etc.>
         Item_Durability: <Integer>
+        Custom_Model_Data: <Integer>
 ```
 
 ## *SKIN* ##
