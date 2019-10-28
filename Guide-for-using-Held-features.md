@@ -23,6 +23,7 @@
             Next_Weapon: <String>
             Change_Delay: <Integer>
             Deny_Changing_While_Reloading: <Boolean>
+            Deny_Changing_While_Zooming: <Boolean>
             Changed:
                 Sound: <String>-<Double>-<Double>,<etc.>
                 Message: <String>
@@ -30,6 +31,7 @@
                 Sound: <String>-<Double>-<Double>,<etc.>
                 Because_Of_Reload: <String>
                 Because_Of_Delay: <String>
+                Because_Of_Zoom: <String>
 ```
 
 ### Custom_Held_Sound ###
@@ -110,6 +112,7 @@ This is intended to be used for changing weapon firemodes using F (hand item swa
 ```Next_Weapon``` determines the next weapon name in firemode rotation. It has to be some other CrackShot weapon.  
 ```Change_Delay``` is the delay in millis that player has to wait till changing is available again. ```1000 = 1 second```  
 ```Deny_Changing_While_Reloading``` is simply used to deny changing while reloading.  
+```Deny_Changing_While_Zooming``` denies changing firemode while zooming if ```true```.  
 Rest options are simple messages in action bar or bukkit sound plays.  
 
 Example how this could be used:
