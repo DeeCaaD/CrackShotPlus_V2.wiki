@@ -97,6 +97,7 @@ VisualReload:
         - <String>
         - <etc.>
         Item_Durability: <Integer>
+        Custom_Model_Data: <Integer>
 ```
 
 This were an example of things which weapon can have using visual reload.  
@@ -167,5 +168,3 @@ Random:
         - "&7Stats&c:"
         - "&c- &7Reload colors &c- &7this &7and &cthis"
 ```
-
-Item is only used and necessary if you are using Visual Reload GUI.
