@@ -27,6 +27,8 @@
  * Only_Player_Kills  
    * If ```true``` then ```Run_Command``` will only be ran if victim is player  
 
+Note: If command starts with #JSON# then command can be used as JSON  
+
 #### **Run_Command** ####  
 
 Make victim, killer or console run command when killer kills victim.  
