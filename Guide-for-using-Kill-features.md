@@ -27,12 +27,11 @@
  * Only_Player_Kills  
    * If ```true``` then ```Run_Command``` will only be ran if victim is player  
 
-Note: If command starts with #JSON# then command can be used as JSON  
-
 #### **Run_Command** ####  
 
 Make victim, killer or console run command when killer kills victim.  
-Note: Start command with #V# (victim), #K# (killer) or #C# (console).  
+Note: Start command with #V# (victim), #K# (killer) or #C# (console) (#JSON# is before these if used!).  
+Note: If command starts with #JSON# then command can be used as JSON  
 Note:  
  * ```#KILLED#``` is replaced to victim's name.  
  * ```#KILLER#``` is replaced to killer's name.  
