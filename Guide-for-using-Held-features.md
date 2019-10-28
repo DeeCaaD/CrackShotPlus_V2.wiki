@@ -123,6 +123,7 @@ Single_Weapon:
             Next_Weapon: "Burst_Weapon"
             Change_Delay: 2000
             Deny_Changing_While_Reloading: true
+            Deny_Changing_While_Zooming: true
             Changed:
                 Sound: "BLOCK_ANVIL_USE-1-1"
                 Message: "&7Burst mode activated"
@@ -130,6 +131,7 @@ Single_Weapon:
                 Sound: "ENTITY_VILLAGER_NO-1-1"
                 Because_Of_Reload: "&7You can't switch firemode while reloading."
                 Because_Of_Delay: "&7Wait few moments till trying that again..."
+                Because_Of_Zoom: "&7You can't switch firemode while zooming."
 
 Burst_Weapon:
     Held:
@@ -137,6 +139,7 @@ Burst_Weapon:
             Next_Weapon: "Single_Weapon"
             Change_Delay: 2000
             Deny_Changing_While_Reloading: true
+            Deny_Changing_While_Zooming: true
             Changed:
                 Sound: "BLOCK_ANVIL_USE-1-1"
                 Message: "&7Single mode activated"
@@ -144,6 +147,7 @@ Burst_Weapon:
                 Sound: "ENTITY_VILLAGER_NO-1-1"
                 Because_Of_Reload: "&7You can't switch firemode while reloading."
                 Because_Of_Delay: "&7Wait few moments till trying that again..."
+                Because_Of_Zoom: "&7You can't switch firemode while zooming."
 ```
 
 Requested and paid by [Darkman_Bree](https://www.spigotmc.org/members/176925/). Server ip: **purpurmc.mygs.co**  
