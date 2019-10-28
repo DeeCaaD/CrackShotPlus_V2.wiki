@@ -218,7 +218,8 @@ Boots:
 #### Command ####  
 
 Make victim, damager or console run command when damager damages victim based on circumstance.  
-Note: Start command with #V# (victim), #P# (damager) or #C# (console).  
+Note: Start command with #V# (victim), #P# (damager) or #C# (console) (#JSON# is before these if used!).  
+Note: If command starts with #JSON# then command can be used as JSON  
 Note:  
  * ```#DAMAGED#``` is replaced to victim's name.  
  * ```#PLAYER#``` is replaced to damager's name.  
