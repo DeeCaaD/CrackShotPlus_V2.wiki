@@ -13,6 +13,7 @@
             Blacklist: <Boolean>
             Regen_Blocks_After_Milliseconds: <Integer>
             Fire_Chance: <Double>
+            Path_To_Blocks_List: <String>
             Blocks_List:
             - <String>:<Byte>~<Integer>
             - <etc.>
@@ -74,6 +75,9 @@ Note: ```<Sound>,<Volume>,<Pitch>```
    * Chance to cause fire above block
    * Works for Explosion also
    * Note: Value between ```0``` and ```100```, for example ```50``` is ```50%```
+ * Path_To_Blocks_List
+   * Determines the path to blocks list, ```Blocks_List``` overrides this
+   * Given path has to containt list of blocks
  * Blocks_List
    * Determines blocks which can't be breaked or can be breaked.
    * This ```- <String>:<Byte>~<Integer>``` means
