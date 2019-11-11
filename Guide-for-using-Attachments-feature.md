@@ -216,7 +216,7 @@ Attachment:
 
 ## *SKIN* ##
 
-Attachment skin overrides player chosen skins. Last attachment added to weapon has the final word.  
+Attachment skin overrides player chosen skins. Last attachment added to weapon has the final word on which skins is going to be used.  
 
 ## *PROJECTILE_CONTROL* ##
 
