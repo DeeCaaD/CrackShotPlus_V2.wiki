@@ -136,6 +136,41 @@ permissions:
 
 # *CrackShotPlus API* #
 
+## *CSPapi class* ##
+
+Inside CSPapi class you'll find few usefull methods  
+```
+ItemStack getAttachmentItemStack(String attachment)
+
+ItemStack addAttachment(ItemStack gun, String attachment)
+
+ItemStack removeAttachment(ItemStack gun, String attachment)
+
+boolean isAttachment(ItemStack attachment)
+
+String[] getAttachmensAttachedToWeapon(ItemStack gun)
+
+String[] getAttachmentsForWeapon(String weaponTitle)
+
+double getWeaponCustomDurability(ItemStack gun)
+
+void setDataForPlayer(Player player, String weaponTitle, DataType dataType, String newValue)
+
+Integer getInteger(String configurationPath)
+
+Double getDouble(String configurationPath)
+
+String getString(String configurationPath)
+
+List<String> getList(String configurationPath)
+
+Boolean getBoolean(String configurationPath)
+
+ItemStack updateItemStackFeatures(String weaponTitle, ItemStack gun, Player p)
+
+ItemStack updateItemStackFeaturesNonPlayer(String weaponTitle, ItemStack gun)
+```
+
 ## *WeaponAttachmentEvent* ##
  * setCancelled() - Sets event's cancellation state.
  * isCancelled() - Returns event's cancellation state.
