@@ -21,6 +21,7 @@
         Bounce_Amount: <String>~<Double>~<Double>
         Life_Steal: <String>~<Double>~<Double>
         Weapon_Durability: <String>~<Double>~<Double>
+        Shoot_Delay: <String>~<Double>~<Double>
 ```
 
 Note: About this <String>~<Double>~<Double>  
@@ -60,5 +61,6 @@ Below is a list of variables you can use in ```Update_Lore```.
  * #LIFE_STEAL# - Returns weapon's life steal.
  * #SOULBOUND# - Returns weapon's latest player for who weapon is bounded.
  * #WEAPON_DURABILITY# - Returns weapon's current durability.
+ * #SHOOT_DELAY# - Returns weapon's shoot delay.
 
 ## **Take examples from default weapons!** ##
