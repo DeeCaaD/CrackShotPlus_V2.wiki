@@ -69,17 +69,17 @@ Note: ```<Sound>,<Volume>,<Pitch>```
    * Determines the path to break blocks configuration section
    * Given path has to contain at least ```Regen_Blocks_After_Milliseconds```
  * Blacklist
-   * If ```false``` then blocks listed in ```Blocks_List``` can only be breaked.
+   * If ```false``` then blocks listed in ```Blocks_List``` can only be broken.
  * Regen_Blocks_After_Milliseconds
    * Determines time in milliseconds after blocks should be regenerated.
-   * Note: From ```config.yml``` can be chosen how usually breaked blocks are checked using node ```Break_Blocks_Update_Interval```.
+   * Note: From ```config.yml``` can be chosen how usually broken blocks are checked using node ```Break_Blocks_Update_Interval```.
    * Note: ```1000``` = 1 second.
  * Fire_Chance
    * Chance to cause fire above block
    * Works for Explosion also
    * Note: Value between ```0``` and ```100```, for example ```50``` is ```50%```
  * Blocks_List
-   * Determines blocks which can't be breaked or can be breaked.
+   * Determines blocks which can't be broken or can be broken.
    * This ```- <String>:<Byte>~<Integer>``` means
      * ```- MATERIAL:DATA~SHOTS REQUIRED TO DESTROY```
      * [Material list](https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Material.html)
@@ -90,7 +90,7 @@ Note: ```<Sound>,<Volume>,<Pitch>```
  * Explosion
    * Radius
      * Determines explosion's radius.
-     * Use this if you want to specify which blocks can be breaked by this weapon.
+     * Use this if you want to specify which blocks can be broken by this weapon.
        * Let CrackShot explosions have ```Explosion_No_Grief: false``` and just use ```Regen_Blocks_After_Milliseconds``` if you want each block to be destroyed and regenerated.
 
 ### Monkey_Bomb ###
