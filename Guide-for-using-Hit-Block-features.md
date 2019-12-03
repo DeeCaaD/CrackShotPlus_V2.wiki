@@ -10,7 +10,7 @@
             - <String>:<Byte> -> <String>:<Byte>
             - <etc.>
         Break_Blocks:
-            Path_To_Break_Blocks: <String>
+            Path_To_Blocks_List: <String>
             Blacklist: <Boolean>
             Regen_Blocks_After_Milliseconds: <Integer>
             Fire_Chance: <Double>
@@ -65,9 +65,9 @@ Note: ```<Sound>,<Volume>,<Pitch>```
 
 ### Break_Blocks ###
 
- * Path_To_Break_Blocks
-   * Determines the path to break blocks configuration section
-   * Given path has to contain at least ```Regen_Blocks_After_Milliseconds```
+ * Path_To_Blocks_List
+   * Determines the path to blocks list
+   * Given path has to contain list of blocks
  * Blacklist
    * If ```false``` then blocks listed in ```Blocks_List``` can only be broken.
  * Regen_Blocks_After_Milliseconds
