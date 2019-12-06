@@ -243,6 +243,8 @@ ItemStack updateItemStackFeaturesNonPlayer(String weaponTitle, ItemStack gun)
 
 ## NBT tags used by CSP ##
 
+All NBT tags added by CSP are in string
+
 **CSP_Durability**
 * CSP custom durability (as string)
 
@@ -262,7 +264,7 @@ ItemStack updateItemStackFeaturesNonPlayer(String weaponTitle, ItemStack gun)
 * Its there if item can repair weapon (CSP custom durability) using it
 
 **StatTrak**
-* Contains amount of kills using that weapon
+* Contains amount of kills using that weapon (as string)
 
 **CSP_Soulbound**
 * Contains UUID (as string) of soulbounded player
