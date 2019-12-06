@@ -241,6 +241,32 @@ ItemStack updateItemStackFeaturesNonPlayer(String weaponTitle, ItemStack gun)
  * getPlayer() - Returns event's player.
  * getBlock() - Returns event's block being breaked as block.
 
+## NBT tags used by CSP ##
+
+**CSP_Durability**
+* CSP custom durability (as string)
+
+**Attachments**
+* List of attachments in string (attachment1,attachment2,attachment3,etc...,)
+
+**Identification**
+* Every CSP created item has this, basically using this you can identify what item it is from CSP (configuration name)
+
+**detachitem**
+* Its there if item can detach attachments using it
+
+**ammoremoveitem**
+* Its there if item can remove ammo using it
+
+**weaponrepairitem**
+* Its there if item can repair weapon (CSP custom durability) using it
+
+**StatTrak**
+* Contains amount of kills using that weapon
+
+**CSP_Soulbound**
+* Contains UUID (as string) of soulbounded player
+
 # *List Of Particles* #
 
 https://hub.spigotmc.org/javadocs/spigot/org/bukkit/Particle.html  
