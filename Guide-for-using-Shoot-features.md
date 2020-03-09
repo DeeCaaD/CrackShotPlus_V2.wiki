@@ -488,6 +488,7 @@ Note these in ```End_Message```, ```End_Action_Bar```, ```End_Title``` and ```En
 
 ### Camera_Recoil ###
 
+**Both upwards and sideways is required for this to work. If you don't want to use either one, then simply put value like ```0.001``` for it.**
  * Upwards
    * Determines how much after shot player's view is moved up (minium & maxium)
    * Negative value = down & positive value = up
