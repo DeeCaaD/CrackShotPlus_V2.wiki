@@ -232,4 +232,4 @@ Note:
 
 You use trails like you would normally use trails for weapon ([Trails](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Shoot-features#trails))  
 
-Requested and paid by **Lordinouille**. Server ip: **play.oppidanspillar.fr**  
+Requested and paid by **Lordinouille**. Server ip: **play.oppidans.net**  
