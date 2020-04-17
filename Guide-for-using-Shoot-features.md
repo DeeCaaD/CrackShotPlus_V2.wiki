@@ -513,6 +513,8 @@ Requested and paid by CJCrafter. Server ip: **AtomicZombies.net**
 
 This is custom durability using NBT tags. This doesn't modify Minecraft's actual durability levels.  
 
+To **repair** weapon you can either use weapon repair **item** or **command**. Find more about these inside **/plugins/CrackShotPlus/guis/weapon_repair_gui.yml**  
+
  * Maxium_Durability
    * Maxium durability set for weapon
  * Lose_Durability_Per_Shot
