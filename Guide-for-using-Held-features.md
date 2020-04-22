@@ -115,8 +115,10 @@ This is intended to be used for changing weapon firemodes using F (hand item swa
 ```Change_Delay``` is the delay in millis that player has to wait till changing is available again. ```1000 = 1 second```  
 ```Deny_Changing_While_Reloading``` is simply used to deny changing while reloading.  
 ```Deny_Changing_While_Zooming``` denies changing firemode while zooming if ```true```.  
-Rest options are simple messages in action bar or bukkit sound plays.  
 ```Deny_Changing_While_Weapon_Not_Empty``` denies changing firemodes while weapon has has ammo left. This is used to allow making different kind of ammo types (e.g. explosive rounds, normal rounds, incendiary rounds).  
+
+
+Rest of the options are simple messages in action bar or bukkit sound plays.  
 
 Example how this could be used:
 ```
