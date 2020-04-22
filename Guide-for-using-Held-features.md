@@ -24,6 +24,7 @@
             Change_Delay: <Integer>
             Deny_Changing_While_Reloading: <Boolean>
             Deny_Changing_While_Zooming: <Boolean>
+            Deny_Changing_While_Weapon_Not_Empty: <Boolean>
             Changed:
                 Sound: <String>-<Double>-<Double>,<etc.>
                 Message: <String>
@@ -32,6 +33,7 @@
                 Because_Of_Reload: <String>
                 Because_Of_Delay: <String>
                 Because_Of_Zoom: <String>
+                Because_of_Weapon_Not_Empty: <String>
 ```
 
 ### Custom_Held_Sound ###
@@ -114,6 +116,7 @@ This is intended to be used for changing weapon firemodes using F (hand item swa
 ```Deny_Changing_While_Reloading``` is simply used to deny changing while reloading.  
 ```Deny_Changing_While_Zooming``` denies changing firemode while zooming if ```true```.  
 Rest options are simple messages in action bar or bukkit sound plays.  
+```Deny_Changing_While_Weapon_Not_Empty``` denies changing firemodes while weapon has has ammo left. This is used to allow making different kind of ammo types (e.g. explosive rounds, normal rounds, incendiary rounds).  
 
 Example how this could be used:
 ```
@@ -124,6 +127,7 @@ Single_Weapon:
             Change_Delay: 2000
             Deny_Changing_While_Reloading: true
             Deny_Changing_While_Zooming: true
+            Deny_Changing_While_Weapon_Not_Empty: false
             Changed:
                 Sound: "BLOCK_ANVIL_USE-1-1"
                 Message: "&7Burst mode activated"
@@ -140,6 +144,7 @@ Burst_Weapon:
             Change_Delay: 2000
             Deny_Changing_While_Reloading: true
             Deny_Changing_While_Zooming: true
+            Deny_Changing_While_Weapon_Not_Empty: false
             Changed:
                 Sound: "BLOCK_ANVIL_USE-1-1"
                 Message: "&7Single mode activated"
