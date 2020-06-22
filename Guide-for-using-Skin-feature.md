@@ -72,7 +72,7 @@ This were an example of things which weapon can have using skins.
 
 ## Example usage using custom model data ##  
 
-First read [understanding how skins work](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Skin-feature/_edit#understading-how-skins-work) if you don't know how to use custom model data or durability based textures
+First read [understanding how skins work](https://github.com/DeeCaaD/CrackShotPlus_V2/wiki/Guide-for-using-Skin-feature#understading-how-skins-work) if you don't know how to use custom model data or durability based textures
 
 Weapons folder  
 ```
