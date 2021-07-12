@@ -157,4 +157,4 @@ Burst_Weapon:
                 Because_Of_Zoom: "&7You can't switch firemode while zooming."
 ```
 
-Requested and paid by [Darkman_Bree](https://www.spigotmc.org/members/176925/). Server ip: **purpurmc.mygs.co**  
+Requested and paid by [Darkman_Bree](https://www.spigotmc.org/members/176925/). Server ip: **purpurmc.enviromc.net**  
