@@ -17,7 +17,7 @@ Best examples you get from CrackShotPlus's resource pack and CrackShotPlus's wea
 #### When using Custom model Data? ####
 Basically CrackShotPlus uses Custom Model Data feature which came in 1.14 to minecraft. With this feature ANY item can have as many textures you want.  
 
-For this you can't currently find examples from default weapons of resource pack of CrackShotPlus, but with quick googling you can find out how it works.  
+For this you can't currently find examples from default weapons of resource pack of CrackShotPlus, but with quick googling you can find out how it works. Simply google something like "custom model data tutorial"  
 
 It is recommended to not use ```Durability``` or ```Change_Item_Type``` when using this unless you know what you're doing.  
 
